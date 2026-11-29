@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-27T22:10:59Z",
- "content_hash": "8aa72b06b5921bc8",
+ "generated_at": "2026-11-29T21:24:26Z",
+ "content_hash": "f2046fb273ce692d",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -20041,6 +20041,14 @@
    "card_id": null,
    "source_url": "https://www.doctorofcredit.com/rakuten-get-12x-on-dell/",
    "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "insight_new",
+   "title": "加航 Aeroplan 里程过期规则放宽：18 个月改为 36 个月无活动才过期（已确认）",
+   "card_id": "chase_aeroplan",
+   "source_url": "https://www.uscreditcardguide.com/prevent-aeroplan-from-expiration/",
+   "source_title": "美国信用卡指南"
   }
  ],
  "insights": [
@@ -20717,6 +20725,31 @@
      "url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
      "title": "Citi / AAdvantage Executive World Legend Mastercard",
      "accessed": "2026-11-19"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261129_1",
+   "kind": "rule_change",
+   "title": "加航 Aeroplan 里程过期规则放宽：18 个月改为 36 个月无活动才过期",
+   "summary": "加航官宣把里程过期政策从 18 个月改成 36 个月无活动才过期。文章另称加航有一个未明文写出的临时政策，2026.11.30 之后最早的过期日期可能推到 2029 年 11 月，但这只是论坛和社区的汇报，并非官方公告。",
+   "implication": "持有 Aeroplan 里程的人不必像之前那样每 18 个月做一次活动，也没必要为保里程专门转点、捐里程或做调查。仍建议把最早过期日期记入日历，不要完全依赖未经官方确认的临时说法。旧的“18 个月过期”判断（ins_20261124_2）已过时。",
+   "action": "info",
+   "cards": [
+    "chase_aeroplan"
+   ],
+   "confidence": "confirmed",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-11-29",
+   "updated": "2026-11-29",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/prevent-aeroplan-from-expiration/",
+     "title": "如何避免加拿大航空AC里程 (Aeroplan) 过期？【2026.11 更新：不必担心了，2029.11 之前加航里程不会过期了】",
+     "accessed": "2026-11-29"
     }
    ],
    "updated_by": "bot"
