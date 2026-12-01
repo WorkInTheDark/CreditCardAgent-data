@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T21:24:26Z",
- "content_hash": "f2046fb273ce692d",
+ "generated_at": "2026-12-01T04:00:19Z",
+ "content_hash": "e8f8239263905bd9",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -15347,13 +15347,13 @@
    "is_all_time_high": false,
    "is_elevated": true,
    "typical_amount": 75000,
-   "expires": null,
+   "expires": "2026-11-29",
    "first_seen": "2026-09-08",
    "last_seen": "2026-11-08",
    "estimated_value_usd": 1080,
    "source_url": "https://www.uscreditcardguide.com/chase-british-airways-ba/",
    "notes": "近期最高 100k；2026-01 也出现过 90k（2026-03 过期）。BA/IB/EI 的 Avios 可 1:1 互转。",
-   "updated_by": null
+   "updated_by": "bot"
   },
   {
    "id": "chase_aer_lingus_2026-09_90k",
@@ -15369,13 +15369,13 @@
    "is_all_time_high": false,
    "is_elevated": true,
    "typical_amount": 75000,
-   "expires": null,
+   "expires": "2026-11-29",
    "first_seen": "2026-09-08",
    "last_seen": "2026-11-08",
    "estimated_value_usd": 1080,
    "source_url": "https://www.uscreditcardguide.com/chase-aer-lingus/",
    "notes": "近期最高 100k；2026-01 也出现过 90k（2026-03 过期）。BA/IB/EI 的 Avios 可 1:1 互转。",
-   "updated_by": null
+   "updated_by": "bot"
   },
   {
    "id": "chase_iberia_2026-09_90k",
@@ -15569,7 +15569,7 @@
    "typical_amount": 90000,
    "expires": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-08",
+   "last_seen": "2026-11-30",
    "estimated_value_usd": 1080,
    "source_url": "https://www.uscreditcardguide.com/amex-platinum-delta-skymiles/",
    "notes": "2026-08 的 90k+$300 史高 offer 已于 2026-11-04 过期；2026-06 曾有 100k。",
@@ -15831,13 +15831,13 @@
    "is_all_time_high": true,
    "is_elevated": true,
    "typical_amount": 80000,
-   "expires": null,
+   "expires": "2026-11-29",
    "first_seen": "2026-10-22",
    "last_seen": "2026-11-08",
    "estimated_value_usd": 1600,
    "source_url": "https://www.uscreditcardguide.com/boa-alaska-atmos-summit/",
    "notes": "开卡 90 天内消费 $6,000；另送一张 25,000 点全球同伴票（估值未计入）。年费 $395。",
-   "updated_by": null
+   "updated_by": "bot"
   },
   {
    "id": "boa_alaska_atmos_ascent_2026-10_80k",
@@ -16185,7 +16185,7 @@
    "typical_amount": null,
    "expires": null,
    "first_seen": "2026-09-01",
-   "last_seen": "2026-11-08",
+   "last_seen": "2026-11-30",
    "estimated_value_usd": 900,
    "source_url": "https://www.uscreditcardguide.com/virgin-red-rewards/",
    "notes": "DoC 标题写 60,000 + 额外 credit，另有来源称额外 credit 是 $100、消费要求可能是 $4,000，待核实；额外 credit 未计入估值。",
@@ -16337,7 +16337,7 @@
    "is_all_time_high": false,
    "is_elevated": true,
    "typical_amount": 85000,
-   "expires": null,
+   "expires": "2026-11-29",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
    "estimated_value_usd": 875,
@@ -16430,6 +16430,94 @@
    "last_seen": "2026-11-27",
    "estimated_value_usd": 1500,
    "source_url": "https://www.doctorofcredit.com/ymmv-american-express-delta-offers-up-to-75000-miles-200-statement-credit-no-lifetime-language/",
+   "notes": "",
+   "updated_by": "bot"
+  },
+  {
+   "id": "chase_british_airways_2026-11_75k",
+   "card_id": "chase_british_airways",
+   "card_name": "British Airways Visa Signature Card",
+   "issuer": "chase",
+   "bonus_amount": 75000,
+   "bonus_currency": "avios",
+   "bonus_description": "75,000 Avios（英航/西班牙航/爱尔兰航）",
+   "min_spend": 5000,
+   "spend_months": 3,
+   "channel": "public",
+   "is_all_time_high": false,
+   "is_elevated": false,
+   "typical_amount": 75000,
+   "expires": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "estimated_value_usd": 900,
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
+   "notes": "",
+   "updated_by": "bot"
+  },
+  {
+   "id": "chase_aer_lingus_2026-11_75k",
+   "card_id": "chase_aer_lingus",
+   "card_name": "Aer Lingus Visa Signature Card",
+   "issuer": "chase",
+   "bonus_amount": 75000,
+   "bonus_currency": "avios",
+   "bonus_description": "75,000 Avios（英航/西班牙航/爱尔兰航）",
+   "min_spend": 5000,
+   "spend_months": 3,
+   "channel": "public",
+   "is_all_time_high": false,
+   "is_elevated": false,
+   "typical_amount": 75000,
+   "expires": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "estimated_value_usd": 900,
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
+   "notes": "",
+   "updated_by": "bot"
+  },
+  {
+   "id": "boa_alaska_atmos_summit_2026-11_80k",
+   "card_id": "boa_alaska_atmos_summit",
+   "card_name": "Atmos Rewards Summit Visa Infinite Card",
+   "issuer": "boa",
+   "bonus_amount": 80000,
+   "bonus_currency": "alaska",
+   "bonus_description": "80,000 阿拉斯加航空（Atmos）里程",
+   "min_spend": 4000,
+   "spend_months": 3,
+   "channel": "public",
+   "is_all_time_high": false,
+   "is_elevated": false,
+   "typical_amount": 80000,
+   "expires": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "estimated_value_usd": 1280,
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
+   "notes": "",
+   "updated_by": "bot"
+  },
+  {
+   "id": "amex_marriott_bevy_2026-11_150kb",
+   "card_id": "amex_marriott_bevy",
+   "card_name": "Marriott Bonvoy Bevy American Express Card",
+   "issuer": "amex",
+   "bonus_amount": 150000,
+   "bonus_currency": "marriott",
+   "bonus_description": "150,000 万豪点数",
+   "min_spend": 5000,
+   "spend_months": 6,
+   "channel": "public",
+   "is_all_time_high": false,
+   "is_elevated": true,
+   "typical_amount": 85000,
+   "expires": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "estimated_value_usd": 1050,
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
    "notes": "",
    "updated_by": "bot"
   }
@@ -16866,9 +16954,65 @@
    "bonus_currency": "delta",
    "note": "",
    "source_url": "https://www.doctorofcredit.com/ymmv-american-express-delta-offers-up-to-75000-miles-200-statement-credit-no-lifetime-language/"
+  },
+  {
+   "card_id": "chase_british_airways",
+   "date": "2026-09-08",
+   "bonus_amount": 90000,
+   "bonus_currency": "avios",
+   "note": "",
+   "source_url": "https://www.uscreditcardguide.com/chase-british-airways-ba/"
+  },
+  {
+   "card_id": "chase_british_airways",
+   "date": "2026-11-30",
+   "bonus_amount": 75000,
+   "bonus_currency": "avios",
+   "note": "",
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/"
+  },
+  {
+   "card_id": "chase_aer_lingus",
+   "date": "2026-09-08",
+   "bonus_amount": 90000,
+   "bonus_currency": "avios",
+   "note": "",
+   "source_url": "https://www.uscreditcardguide.com/chase-aer-lingus/"
+  },
+  {
+   "card_id": "chase_aer_lingus",
+   "date": "2026-11-30",
+   "bonus_amount": 75000,
+   "bonus_currency": "avios",
+   "note": "",
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/"
+  },
+  {
+   "card_id": "boa_alaska_atmos_summit",
+   "date": "2026-10-22",
+   "bonus_amount": 100000,
+   "bonus_currency": "alaska",
+   "note": "",
+   "source_url": "https://www.uscreditcardguide.com/boa-alaska-atmos-summit/"
+  },
+  {
+   "card_id": "boa_alaska_atmos_summit",
+   "date": "2026-11-30",
+   "bonus_amount": 80000,
+   "bonus_currency": "alaska",
+   "note": "",
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/"
+  },
+  {
+   "card_id": "amex_marriott_bevy",
+   "date": "2026-11-30",
+   "bonus_amount": 150000,
+   "bonus_currency": "marriott",
+   "note": "",
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/"
   }
  ],
- "offers_updated": "2026-11-27",
+ "offers_updated": "2026-11-30",
  "currencies": [
   {
    "id": "chase_ur",
@@ -19607,6 +19751,32 @@
    ],
    "last_verified": "2026-11-27",
    "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261130_1",
+   "title": "Capital One Venture X 里程兑换部分礼品卡打 75 折（限时）",
+   "category": "offers",
+   "description": "在 Capital One 账户里用 Venture X 的里程兑换指定品牌的礼品卡，兑换时享受 25% 折扣，例如 9,375 里程可换 $100 礼品卡，折合约 1.07 美分/里程，而平时礼品卡兑换通常只有约 0.8 美分/里程。可选品牌包括 Apple、DoorDash、Google Play、Sephora、Wayfair、Subway 等二十多个。门槛是需要持有 Venture X，且只能兑换文章列出的品牌。适合不想走旅行兑换、又想把里程换成日常礼品卡的人，成本是这部分里程的价值，相比转给航空/酒店伙伴或订旅行略低。文章还提到 Capital One 登录页上部分 Discover 卡也有折扣（如 Bath & Body Works 七折、Sephora 八折），但文章没说明是否涵盖 discover_it，需以账户页面为准。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "low",
+   "risk_notes": "折扣是限时活动，文章未写截止日期，可能随时结束。品牌和折扣幅度以兑换页面实际显示为准。兑换礼品卡通常不可撤销，买错品牌或面额无法退回里程。",
+   "applicable_cards": [
+    "capital_one_venture_x"
+   ],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-11-30",
+   "expires": null,
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/capital-one-discover-discount-on-select-gift-card-redemptions-apple-doordash-more/",
+     "title": "Capital One & Discover: Discount On Select Gift Card Redemptions (Apple, DoorDash & More)",
+     "accessed": "2026-11-30"
+    }
+   ],
+   "last_verified": "2026-11-30",
+   "updated_by": "bot"
   }
  ],
  "changelog": [
@@ -20048,6 +20218,46 @@
    "title": "加航 Aeroplan 里程过期规则放宽：18 个月改为 36 个月无活动才过期（已确认）",
    "card_id": "chase_aeroplan",
    "source_url": "https://www.uscreditcardguide.com/prevent-aeroplan-from-expiration/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "technique_new",
+   "title": "Capital One Venture X 里程兑换部分礼品卡打 75 折（限时）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/capital-one-discover-discount-on-select-gift-card-redemptions-apple-doordash-more/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "offer_update",
+   "title": "British Airways Visa Signature Card：75,000 Avios（英航/西班牙航/爱尔兰航）（之前 90,000 Avios（英航/西班牙航/爱尔兰航））",
+   "card_id": "chase_british_airways",
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "offer_update",
+   "title": "Aer Lingus Visa Signature Card：75,000 Avios（英航/西班牙航/爱尔兰航）（之前 90,000 Avios（英航/西班牙航/爱尔兰航））",
+   "card_id": "chase_aer_lingus",
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "offer_update",
+   "title": "Atmos Rewards Summit Visa Infinite Card：80,000 阿拉斯加航空（Atmos）里程（之前 100,000 阿拉斯加航空（Atmos）里程）",
+   "card_id": "boa_alaska_atmos_summit",
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "offer_update",
+   "title": "Marriott Bonvoy Bevy American Express Card：150,000 万豪点数（之前 125,000 万豪点数）",
+   "card_id": "amex_marriott_bevy",
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
    "source_title": "美国信用卡指南"
   }
  ],
