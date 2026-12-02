@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T04:00:19Z",
- "content_hash": "e8f8239263905bd9",
+ "generated_at": "2026-12-02T11:54:59Z",
+ "content_hash": "31c0cbd8882e15d8",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -18512,7 +18512,7 @@
    "id": "amazon_amex_offer_and_mr_points_discount",
    "title": "Amazon：Amex Offer 买 $150 送 1,200 MR ×3（12/5）+ 用 MR 付款 85 折（12/31）",
    "category": "offers",
-   "description": "① Amex Offers（targeted）：Amazon 消费 $150 送 1,200 MR，可做 3 次（另有 $50 送 500、$40 送 1,000 的版本），12/5 截止；稳妥起见分 3 笔，DoC 作者直接分 3 次充 Amazon 余额（reload）。② Amazon Shop with Points：MR 版本 15% off（最多减 $50，需至少使用 1,429 MR≈$10），截止 2026-12-31 5pm PT 或名额用完；只限 Amazon 自营商品，可买第三方礼品卡（Amazon 礼卡不行）。先在 Amazon 关联白金卡的 MR，再看活动页面是否被 target。两者可叠加：用 1,429 MR 付一小部分，余额刷同一张 Amex。",
+   "description": "① Amex Offers（targeted）：Amazon 消费 $150 送 1,200 MR，可做 3 次（另有 $50 送 500、$40 送 1,000 的版本），12/5 截止；稳妥起见分 3 笔，DoC 作者直接分 3 次充 Amazon 余额（reload）。② Amazon Shop with Points：MR 版本 15% off（最多减 $50，需至少使用 1,429 MR≈$10），截止 2026-12-31 5pm PT 或名额用完；只限 Amazon 自营商品，可买第三方礼品卡（Amazon 礼卡不行）。先在 Amazon 关联白金卡的 MR，再看活动页面是否被 target。两者可叠加：用 1,429 MR 付一小部分，余额刷同一张 Amex。\n（12/2 更新：2026-12-01 更新：Amazon Shop With Points 用 MR 积分结账可打 15%/30%/40%/50% 折（最高减 $15/$30/$60/$80），目前多为定向（targeted）；部分版本需至少兑换 1,429 点（$10 积分，约 $0 成本）才能享受折扣，促销按钮到期同步失效，且近期效果不如以前稳定。）",
    "cost_percent": 0,
    "status": "working",
    "risk": "low",
@@ -18544,10 +18544,15 @@
      "url": "https://www.uscreditcardguide.com/amazon-targeted-deals/",
      "title": "美国信用卡指南：Amazon 省钱折扣汇总（2026.10：MR/TYP 点数支付折扣）",
      "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/amazon-get-20-40-off-on-amazon-when-using-1-membership-rewards-point-max-30-40-discount/",
+     "title": "Amazon: Get 50% Off When Using Membership Rewards Points (Up To $80 In Discounts)",
+     "accessed": "2026-12-02"
     }
    ],
-   "last_verified": "2026-11-08",
-   "updated_by": null
+   "last_verified": "2026-12-02",
+   "updated_by": "bot"
   },
   {
    "id": "gift_card_deals_week_2026_11_08",
@@ -19777,6 +19782,58 @@
    ],
    "last_verified": "2026-11-30",
    "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261202_1",
+   "title": "Citi Strata Elite 经 Rakuten 申请加赠 $300，并跨年 triple dip 福利",
+   "category": "portal_stacking",
+   "description": "通过 Rakuten 链接申请 Citi Strata Elite，可额外拿到 $300 现金或 Bilt 积分（以 Rakuten 实际显示为准，作者提到可能只有 $225），与 75,000 ThankYou 点的开卡奖励叠加。若在 Rakuten 上通过 Membership Rewards 积分赚取，则看不到该加赠。跨年时，同一年费内可能拿到三次 $200 Splurge、三次 $300 酒店减免和 12 张 Admirals Club 通行证（3×4），以及四次 Blacklane 专车 $100，前提是在不同自然年内安排申请与年费入账时间。年费 $595，本身成本高，需按福利使用率计算是否划算。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "medium",
+   "risk_notes": "Rakuten 加赠额不固定，可能低于 $300；通过 Rakuten 获得 Membership Rewards 积分的人看不到该加赠。Citi 对开卡次数有 8 天 1 张、65 天 2 张的限制，并且对曾持有 Strata Elite 的人不再发放开卡奖励。Triple dip 依赖年费入账时间，时间安排错误会压缩可用福利的窗口。",
+   "applicable_cards": [
+    "citi_strata_elite"
+   ],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-02",
+   "expires": null,
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/citi-strata-elite-signup-bonus-75000-points-300-rakuten-cashback-triple-dip-opportunity/",
+     "title": "Citi Strata Elite Signup Bonus: 75,000 Points + $300 Rakuten Cashback + Triple Dip Opportunity",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "last_verified": "2026-12-02",
+   "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261202_2",
+   "title": "Discover it 2027 年第一季度 5% 类别：超市、家装、百货",
+   "category": "credit_usage",
+   "description": "在 Discover 账户里激活 2027 年第一季度类别后，超市、家装建材和百货商店消费可享 5% 现金返现，每季度上限 $1,500 消费（最多约 $75 返现）。激活时间为 1/1/27 或激活日（以较晚者为准），至 3/31/27 结束。超市类不含 Walmart 和 Target 的消费，批发会员店、便利店、折扣店可能不计入；家装类不含通过承包商而非零售店购买的服务；百货类不含 superstore（包括 Target 和 Walmart）、批发店、折扣店、电器店和专卖店。适合已有 Discover it 卡、且会在这三类消费的人，尤其适合季度内能集中在超市或家装上花满 $1,500 的人。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "low",
+   "risk_notes": "类别以 Discover 的条款为准，超市、家装、百货的判定范围较窄，Walmart、Target、批发会员店和部分商户可能不计入；需要先激活，未激活不返现；上限 $1,500 之外不返。",
+   "applicable_cards": [
+    "discover_it"
+   ],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-02",
+   "expires": "2027-03-31",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/discover-q1-2027-5-categories-grocery-stores-home-improvement-department-stores/",
+     "title": "Discover Q1 2027 5% Categories: Grocery Stores, Home Improvement, Department Stores",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "last_verified": "2026-12-02",
+   "updated_by": "bot"
   }
  ],
  "changelog": [
@@ -20259,6 +20316,30 @@
    "card_id": "amex_marriott_bevy",
    "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
    "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "technique_new",
+   "title": "Citi Strata Elite 经 Rakuten 申请加赠 $300，并跨年 triple dip 福利",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/citi-strata-elite-signup-bonus-75000-points-300-rakuten-cashback-triple-dip-opportunity/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "technique_new",
+   "title": "Discover it 2027 年第一季度 5% 类别：超市、家装、百货",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/discover-q1-2027-5-categories-grocery-stores-home-improvement-department-stores/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "technique_update",
+   "title": "「Amazon：Amex Offer 买 $150 送 1,200 MR ×3（12/5）+ 用 MR 付款 85 折（12/31）」：2026-12-01 更新：Amazon Shop With Points 用 MR 积分结账可打 15%/30%/40%/50% 折（最高减 $15/$30/$60/$80），目前多为定向（targeted）；部分版本需至少兑换 1,429 点（$10 积分，约 $0 成本）才能享受折扣，促销按钮到期同步失效，且近期效果不如以前稳定。",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/amazon-get-20-40-off-on-amazon-when-using-1-membership-rewards-point-max-30-40-discount/",
+   "source_title": "Doctor of Credit"
   }
  ],
  "insights": [
