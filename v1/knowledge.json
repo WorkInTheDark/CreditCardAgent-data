@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T16:00:08Z",
- "content_hash": "deaebcc65e09f7b6",
+ "generated_at": "2026-12-04T21:32:36Z",
+ "content_hash": "1bb85c6334cdc13b",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -3062,7 +3062,8 @@
     "待核实：SoulCycle At-Home Bike $300 报销（每次买车）是否仍有效——DoC 2025 改版文章写“不变”，但 Amex 2025 官方 fact sheet 和当前条款页未见。",
     "待核实：Airbnb Experiences 报销的确切上线日期（约 2026-10-22 前后）。",
     "自2027年1月6日起，Venue Collection 体育场馆餐饮 10% 返现（每年上限 $250）从 Amex Offers 移到权益（Benefits）栏，已注册的卡无需重新注册；附属卡不能注册，主卡可分别为每张主卡注册。（Doctor of Credit 2026-11-12，AI 自动整理，待核实）",
-    "自 2027-01-01 起，Platinum 的 FHR/THC 及 Airbnb Luxe 酒店报销要求所有预订至少 2 晚（此前 FHR 可订 1 晚）（Doctor of Credit 2026-12-03，AI 自动整理，待核实）"
+    "自 2027-01-01 起，Platinum 的 FHR/THC 及 Airbnb Luxe 酒店报销要求所有预订至少 2 晚（此前 FHR 可订 1 晚）（Doctor of Credit 2026-12-03，AI 自动整理，待核实）",
+    "自 2027-01-06 起，不包含在会员权益内的 Priority Pass 休息室访问（含付费客人）每人每次收费 $38；会员包含的免费次数不变（Doctor of Credit 2026-12-04，AI 自动整理，待核实）"
    ],
    "sources": [
     {
@@ -3139,6 +3140,11 @@
      "url": "https://www.doctorofcredit.com/year-end-credit-card-checklist-for-2026-travel-credits-spend-reset-application-strategy-more/",
      "title": "Year-End Credit Card Checklist for 2026: Travel Credits, Spend Reset, Application Strategy & More",
      "accessed": "2026-12-03"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/credit-cards-increasing-priority-pass-guest-fees-from-35-to-38/",
+     "title": "Credit Cards Increasing Priority Pass Guest Fees (From $35 To $38)",
+     "accessed": "2026-12-04"
     }
    ],
    "last_verified": "2026-11-08"
@@ -5724,7 +5730,8 @@
     "$300 travel credit 和 10,000 周年 miles 都按开卡周年年计算，不是自然年。",
     "2026-02-01 起休息室客人/副卡政策收紧（2025 年宣布）。有报道称年消费 $75,000 可恢复免费带客人，此条对个人版 Venture X 是否适用待核实。",
     "Venture X 曾计划 2024 年底取消 Hertz President's Circle，后撤回，2026 年仍可用；官网现在写作 Hertz Gold Plus Rewards 升级，具体等级以激活页为准。",
-    "开卡奖励：常规 75,000 miles（3 个月消费 $4,000）；100k 于 2025-11 出现、2026-01 结束。"
+    "开卡奖励：常规 75,000 miles（3 个月消费 $4,000）；100k 于 2025-11 出现、2026-01 结束。",
+    "自 2027-01-06 起，不包含在权益内的 Priority Pass 休息室访问（含付费客人）每人每次收费 $38（Doctor of Credit 2026-12-04，AI 自动整理，待核实）"
    ],
    "sources": [
     {
@@ -5746,6 +5753,11 @@
      "url": "https://awardwallet.com/credit-cards/capital-one-rewards/venture-x-travel-credit/",
      "title": "AwardWallet：Venture X travel credit",
      "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/credit-cards-increasing-priority-pass-guest-fees-from-35-to-38/",
+     "title": "Credit Cards Increasing Priority Pass Guest Fees (From $35 To $38)",
+     "accessed": "2026-12-04"
     }
    ],
    "last_verified": "2026-11-08"
@@ -15975,9 +15987,9 @@
    "is_all_time_high": false,
    "is_elevated": true,
    "typical_amount": 75000,
-   "expires": null,
+   "expires": "2026-12-07",
    "first_seen": "2026-09-08",
-   "last_seen": "2026-11-08",
+   "last_seen": "2026-12-04",
    "estimated_value_usd": 1500,
    "source_url": "https://www.uscreditcardguide.com/capital-one-venture/",
    "notes": "近期最高 100k。受 1/6、48 个月同卡（Venture 与 Venture X 合并计算）限制。 估值 = 75,000 × 1.6¢ + $300 Capital One Travel 额度（首个持卡年内有效）（$300）。",
@@ -17024,7 +17036,7 @@
    "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/"
   }
  ],
- "offers_updated": "2026-12-03",
+ "offers_updated": "2026-12-04",
  "currencies": [
   {
    "id": "chase_ur",
@@ -20453,6 +20465,30 @@
    "card_id": "citi_strata_elite",
    "source_url": "https://www.uscreditcardguide.com/citi-strata-elite/",
    "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "offer_update",
+   "title": "Capital One Venture Rewards Credit Card 的 75,000 Capital One 里程 offer 截止日更新为 2026-12-07",
+   "card_id": "capital_one_venture",
+   "source_url": "https://www.uscreditcardguide.com/capital-one-venture/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "card_note",
+   "title": "Capital One Venture X Rewards Credit Card：自 2027-01-06 起，不包含在权益内的 Priority Pass 休息室访问（含付费客人）每人每次收费 $38",
+   "card_id": "capital_one_venture_x",
+   "source_url": "https://www.doctorofcredit.com/credit-cards-increasing-priority-pass-guest-fees-from-35-to-38/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "card_note",
+   "title": "The Platinum Card from American Express：自 2027-01-06 起，不包含在会员权益内的 Priority Pass 休息室访问（含付费客人）每人每次收费 $38；会员包含的免费次数不变",
+   "card_id": "amex_platinum",
+   "source_url": "https://www.doctorofcredit.com/credit-cards-increasing-priority-pass-guest-fees-from-35-to-38/",
+   "source_title": "Doctor of Credit"
   }
  ],
  "insights": [
