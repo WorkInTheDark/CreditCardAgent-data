@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T21:32:36Z",
- "content_hash": "1bb85c6334cdc13b",
+ "generated_at": "2026-12-06T21:24:28Z",
+ "content_hash": "efd2a7ad85cab7e9",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -19863,17 +19863,37 @@
    ],
    "last_verified": "2026-12-02",
    "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261206_1",
+   "title": "Bilt 推荐好友：每成功推荐 2,500 点，终身最多 50 人",
+   "category": "referral",
+   "description": "Bilt 2.0 改版后，自 2026 年 4 月起可以推荐好友。只要有 Bilt 账户就能推荐，不需要持卡。推荐出来的开卡奖励与公开链接一致。每成功推荐一人奖励 2,500 点，终身上限 50 人。奖励额度低，适合顺手推荐而不是专门为此申请。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "low",
+   "risk_notes": "推荐奖励低，不值得为此改变申请计划。终身上限 50 人，规则可能随 Bilt 2027 改版调整。",
+   "applicable_cards": [
+    "bilt_blue",
+    "bilt_obsidian",
+    "bilt_palladium"
+   ],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-06",
+   "expires": null,
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/refer-a-friend/",
+     "title": "信用卡 Refer a Friend 福利介绍【2026.12 更新：Chase Refer 新的小限制】",
+     "accessed": "2026-12-06"
+    }
+   ],
+   "last_verified": "2026-12-06",
+   "updated_by": "bot"
   }
  ],
  "changelog": [
-  {
-   "date": "2026-11-12",
-   "kind": "technique_new",
-   "title": "经 Rakuten 申请 Citi Strata Premier 加赠 $170（2026-11 起）",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/citi-thankyou-premier/",
-   "source_title": "美国信用卡指南"
-  },
   {
    "date": "2026-11-12",
    "kind": "technique_new",
@@ -20488,6 +20508,30 @@
    "title": "The Platinum Card from American Express：自 2027-01-06 起，不包含在会员权益内的 Priority Pass 休息室访问（含付费客人）每人每次收费 $38；会员包含的免费次数不变",
    "card_id": "amex_platinum",
    "source_url": "https://www.doctorofcredit.com/credit-cards-increasing-priority-pass-guest-fees-from-35-to-38/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "insight_new",
+   "title": "Chase Sapphire 推荐限制：2027-01-07 起，被推荐人已有其他 Sapphire 卡时推荐人不拿奖励（很可能）",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/refer-a-friend/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "technique_new",
+   "title": "Bilt 推荐好友：每成功推荐 2,500 点，终身最多 50 人",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/refer-a-friend/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "insight_new",
+   "title": "传闻 Chase 将推出介于 CSP 与 CSR 之间的 Sapphire Vista 中端卡（传闻）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/rumor-chase-to-launch-new-card-chase-sapphire-vista-mid-tier/",
    "source_title": "Doctor of Credit"
   }
  ],
@@ -21323,6 +21367,58 @@
      "url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
      "title": "Rakuten Adds More Citi Cards To Portal (Up To $225)",
      "accessed": "2026-11-26"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261206_1",
+   "kind": "rule_change",
+   "title": "Chase Sapphire 推荐限制：2027-01-07 起，被推荐人已有其他 Sapphire 卡时推荐人不拿奖励",
+   "summary": "Chase 计划从 2027 年 1 月 7 日起，若申请人已持有其他 Sapphire 系列卡，推荐人将拿不到 refer 奖励；申请人自己的开卡奖励不受影响。文章提到 2026 年 1 月起两张 Sapphire 卡开卡奖励已互不影响，所以这种情况会出现。",
+   "implication": "夫妻或家人互相推荐拿 Sapphire 推荐奖励的玩法，要在 2027-01-07 前完成，之后已持有 Sapphire 卡的一方推荐另一方将拿不到奖励。",
+   "action": "apply_soon",
+   "cards": [
+    "chase_sapphire_preferred",
+    "chase_sapphire_reserve"
+   ],
+   "confidence": "likely",
+   "expect_by": "2027-01-07",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/refer-a-friend/",
+     "title": "信用卡 Refer a Friend 福利介绍【2026.12 更新：Chase Refer 新的小限制】",
+     "accessed": "2026-12-06"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261206_2",
+   "kind": "card_refresh",
+   "title": "传闻 Chase 将推出介于 CSP 与 CSR 之间的 Sapphire Vista 中端卡",
+   "summary": "Reddit 用户发现 Chase Sapphire 推荐条款列出了 Sapphire Vista，11 月又有多个含 Vista 的域名被注册。作者推测这是介于 CSP 和 CSR 之间、对标 Amex Gold 的中端卡，但文中没有官方确认。",
+   "implication": "目前只是传闻，没有官方的费用、奖励或申请规则，先不要因此改变 CSP 或 CSR 的申请计划。如果日后确认，再比较它与 CSP、CSR 的差异。",
+   "action": "info",
+   "cards": [
+    "chase_sapphire_preferred",
+    "chase_sapphire_reserve"
+   ],
+   "confidence": "rumor",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/rumor-chase-to-launch-new-card-chase-sapphire-vista-mid-tier/",
+     "title": "[Rumor] Chase To Launch New Card ‘Chase Sapphire Vista’ (Mid Tier)",
+     "accessed": "2026-12-06"
     }
    ],
    "updated_by": "bot"
