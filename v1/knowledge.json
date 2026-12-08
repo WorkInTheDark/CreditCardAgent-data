@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T21:24:28Z",
- "content_hash": "efd2a7ad85cab7e9",
+ "generated_at": "2026-12-08T03:05:18Z",
+ "content_hash": "dab2af1ce686830e",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -15791,7 +15791,7 @@
    "typical_amount": null,
    "expires": null,
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-07",
    "estimated_value_usd": 1200,
    "source_url": "https://www.uscreditcardguide.com/citi-aadvantage-platinum-select/",
    "notes": "需使用机上（in-flight）或机场 offer 链接，可填 000000 作为 offer code；部分链接已失效。此卡将于 2027-01-24 改版。",
@@ -17036,7 +17036,7 @@
    "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/"
   }
  ],
- "offers_updated": "2026-12-04",
+ "offers_updated": "2026-12-07",
  "currencies": [
   {
    "id": "chase_ur",
@@ -18088,7 +18088,7 @@
    "id": "chase_monthly_delivery_credits",
    "title": "Chase 每月小额：DoorDash $10、Instacart $10、打车 $5",
    "category": "credit_usage",
-   "description": "CSP：2029-12-31 前激活 DashPass，会员期间每个自然月可用一张 $10 DoorDash 非餐厅订单券（超市、便利店、药店、零售），只抵商品小计，不抵配送费/税/小费，必须用激活的那张卡付。Boundless：2027-12-31 前激活得 12 个月 DashPass；2026-09-01 后激活的每月 $10 非餐厅券，之前激活的是每季度一张。United Explorer：在 instacart.com/p/chase-united 激活 Instacart+，会员期间每月 $10 Instacart 额度（到 2027-12-31）；打车每月 $5 需要每个自然年重新 opt-in。技巧：DoorDash/Instacart 买牙膏纸巾等日用品，凑到略高于 $10 即可，基本白拿。",
+   "description": "CSP：2029-12-31 前激活 DashPass，会员期间每个自然月可用一张 $10 DoorDash 非餐厅订单券（超市、便利店、药店、零售），只抵商品小计，不抵配送费/税/小费，必须用激活的那张卡付。Boundless：2027-12-31 前激活得 12 个月 DashPass；2026-09-01 后激活的每月 $10 非餐厅券，之前激活的是每季度一张。United Explorer：在 instacart.com/p/chase-united 激活 Instacart+，会员期间每月 $10 Instacart 额度（到 2027-12-31）；打车每月 $5 需要每个自然年重新 opt-in。技巧：DoorDash/Instacart 买牙膏纸巾等日用品，凑到略高于 $10 即可，基本白拿。\n（12/7 更新：Chase 每月 $15 餐饮报销可选 DoorDash 配送，再用 DoorDash Double Dash 凑够 $60 起送门槛，同时还能用 $10 杂货报销（论坛用户描述，未经官方确认）。）",
    "cost_percent": 0,
    "status": "working",
    "risk": "low",
@@ -18123,10 +18123,15 @@
      "url": "https://www.uscreditcardguide.com/chase-united-mileageplus-explorer/",
      "title": "美国信用卡指南：Chase UA Explorer（2026.10 更新）",
      "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.uscardforum.com/t/topic/552071",
+     "title": "Costco × DoorDash 利益最大化玩法",
+     "accessed": "2026-12-07"
     }
    ],
-   "last_verified": "2026-11-08",
-   "updated_by": null
+   "last_verified": "2026-12-07",
+   "updated_by": "bot"
   },
   {
    "id": "csp_hotel_credit_and_apple_tv",
@@ -18491,7 +18496,7 @@
    "id": "amex_offers_hotel_q4_2026",
    "title": "Amex Offers 酒店大额返现：Marriott $300 返 $150（11/30）、Hilton $200 送 2 万分（12/31）",
    "category": "offers",
-   "description": "targeted，先逐张查看 Amex 卡的 Offers 并添加（多数 offer 只能加到一张卡）。① Marriott：在美国/加拿大/墨西哥/加勒比的 Marriott 酒店消费 $300 返 $150，或 $450 返 $200（另有 $375 返 $150 版本），须通过 Marriott.com、App 或官方电话预订，11/30 截止；不含礼品卡、积分购买和 Design Hotels 等品牌。用 Amex 付会少拿 Ritz/Boundless 的万豪倍数，但 $150 返现远高于这点差额。② Hilton：12/31 前在参与的 Hilton 酒店付房费及房内消费满 $200 送 20,000 Hilton 点（Hilton.com 预订）；用 Aspire 付还能拿 14x。",
+   "description": "targeted，先逐张查看 Amex 卡的 Offers 并添加（多数 offer 只能加到一张卡）。① Marriott：在美国/加拿大/墨西哥/加勒比的 Marriott 酒店消费 $300 返 $150，或 $450 返 $200（另有 $375 返 $150 版本），须通过 Marriott.com、App 或官方电话预订，11/30 截止；不含礼品卡、积分购买和 Design Hotels 等品牌。用 Amex 付会少拿 Ritz/Boundless 的万豪倍数，但 $150 返现远高于这点差额。② Hilton：12/31 前在参与的 Hilton 酒店付房费及房内消费满 $200 送 20,000 Hilton 点（Hilton.com 预订）；用 Aspire 付还能拿 14x。\n（12/7 更新：出现定向 Amex Offer：Marriott 消费满 $450 返 $200，属于另一档酒店大额返现。）",
    "cost_percent": 0,
    "status": "working",
    "risk": "low",
@@ -18527,16 +18532,21 @@
      "url": "https://www.uscreditcardguide.com/the-recent-good-amex-offers/",
      "title": "美国信用卡指南：最新 Amex Offers 汇总",
      "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/best-posts-last-week-virgin-red-75k-offer-triple-stack-citi-strata-elite-year-end-checklist-more/",
+     "title": "Best Posts Last Week: Virgin Red 75k Offer, Triple Stack Citi Strata Elite, Year End Checklist & More",
+     "accessed": "2026-12-07"
     }
    ],
-   "last_verified": "2026-11-08",
-   "updated_by": null
+   "last_verified": "2026-12-07",
+   "updated_by": "bot"
   },
   {
    "id": "amazon_amex_offer_and_mr_points_discount",
    "title": "Amazon：Amex Offer 买 $150 送 1,200 MR ×3（12/5）+ 用 MR 付款 85 折（12/31）",
    "category": "offers",
-   "description": "① Amex Offers（targeted）：Amazon 消费 $150 送 1,200 MR，可做 3 次（另有 $50 送 500、$40 送 1,000 的版本），12/5 截止；稳妥起见分 3 笔，DoC 作者直接分 3 次充 Amazon 余额（reload）。② Amazon Shop with Points：MR 版本 15% off（最多减 $50，需至少使用 1,429 MR≈$10），截止 2026-12-31 5pm PT 或名额用完；只限 Amazon 自营商品，可买第三方礼品卡（Amazon 礼卡不行）。先在 Amazon 关联白金卡的 MR，再看活动页面是否被 target。两者可叠加：用 1,429 MR 付一小部分，余额刷同一张 Amex。\n（12/2 更新：2026-12-01 更新：Amazon Shop With Points 用 MR 积分结账可打 15%/30%/40%/50% 折（最高减 $15/$30/$60/$80），目前多为定向（targeted）；部分版本需至少兑换 1,429 点（$10 积分，约 $0 成本）才能享受折扣，促销按钮到期同步失效，且近期效果不如以前稳定。）",
+   "description": "① Amex Offers（targeted）：Amazon 消费 $150 送 1,200 MR，可做 3 次（另有 $50 送 500、$40 送 1,000 的版本），12/5 截止；稳妥起见分 3 笔，DoC 作者直接分 3 次充 Amazon 余额（reload）。② Amazon Shop with Points：MR 版本 15% off（最多减 $50，需至少使用 1,429 MR≈$10），截止 2026-12-31 5pm PT 或名额用完；只限 Amazon 自营商品，可买第三方礼品卡（Amazon 礼卡不行）。先在 Amazon 关联白金卡的 MR，再看活动页面是否被 target。两者可叠加：用 1,429 MR 付一小部分，余额刷同一张 Amex。\n（12/2 更新：2026-12-01 更新：Amazon Shop With Points 用 MR 积分结账可打 15%/30%/40%/50% 折（最高减 $15/$30/$60/$80），目前多为定向（targeted）；部分版本需至少兑换 1,429 点（$10 积分，约 $0 成本）才能享受折扣，促销按钮到期同步失效，且近期效果不如以前稳定。）\n（12/7 更新：Amazon 用 Amex Membership Rewards 付款出现 50% 折扣（文章称最高优惠 $80），与原有 85 折的 MR 付款优惠并存。）",
    "cost_percent": 0,
    "status": "working",
    "risk": "low",
@@ -18573,9 +18583,14 @@
      "url": "https://www.doctorofcredit.com/amazon-get-20-40-off-on-amazon-when-using-1-membership-rewards-point-max-30-40-discount/",
      "title": "Amazon: Get 50% Off When Using Membership Rewards Points (Up To $80 In Discounts)",
      "accessed": "2026-12-02"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/best-posts-last-week-virgin-red-75k-offer-triple-stack-citi-strata-elite-year-end-checklist-more/",
+     "title": "Best Posts Last Week: Virgin Red 75k Offer, Triple Stack Citi Strata Elite, Year End Checklist & More",
+     "accessed": "2026-12-07"
     }
    ],
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-07",
    "updated_by": "bot"
   },
   {
@@ -19468,7 +19483,7 @@
    "id": "auto_20261112_1",
    "title": "经 Rakuten 申请 Citi Strata Premier 加赠 $170（2026-11 起）",
    "category": "offers",
-   "description": "通过 Rakuten 的专属链接申请 Citi Strata Premier，在 Citi 官方 60k TYP 开卡奖励之外，Rakuten 额外加赠现金，2026-11 起金额升至 $170。Citi 开卡奖励的门槛是开卡后 3 个月内消费满 $4,000，Rakuten 加赠需按其页面流程完成，并注意选择的返利方式会影响能否看到加赠。适合本来就打算申请 Citi Strata Premier 的人，不需要额外消费或成本。",
+   "description": "通过 Rakuten 的专属链接申请 Citi Strata Premier，在 Citi 官方 60k TYP 开卡奖励之外，Rakuten 额外加赠现金，2026-11 起金额升至 $170。Citi 开卡奖励的门槛是开卡后 3 个月内消费满 $4,000，Rakuten 加赠需按其页面流程完成，并注意选择的返利方式会影响能否看到加赠。适合本来就打算申请 Citi Strata Premier 的人，不需要额外消费或成本。\n（12/7 更新：2026-12-07 起，经 Rakuten 申请 Citi Strata Premier 的加赠涨到 $200，为历史最高。）",
    "cost_percent": null,
    "status": "working",
    "risk": "low",
@@ -19485,9 +19500,14 @@
      "url": "https://www.uscreditcardguide.com/citi-thankyou-premier/",
      "title": "Citi Strata Premier 信用卡【2026.11 更新：60k 开卡奖励 + $170 Rakuten 加赠】",
      "accessed": "2026-11-12"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/rakuten-100-bonus-for-citi-strata-premier-signup/",
+     "title": "Rakuten: $200 Bonus For Citi Strata Premier Signup",
+     "accessed": "2026-12-07"
     }
    ],
-   "last_verified": "2026-11-12",
+   "last_verified": "2026-12-07",
    "updated_by": "bot"
   },
   {
@@ -19816,7 +19836,7 @@
    "id": "auto_20261202_1",
    "title": "Citi Strata Elite 经 Rakuten 申请加赠 $300，并跨年 triple dip 福利",
    "category": "portal_stacking",
-   "description": "通过 Rakuten 链接申请 Citi Strata Elite，可额外拿到 $300 现金或 Bilt 积分（以 Rakuten 实际显示为准，作者提到可能只有 $225），与 75,000 ThankYou 点的开卡奖励叠加。若在 Rakuten 上通过 Membership Rewards 积分赚取，则看不到该加赠。跨年时，同一年费内可能拿到三次 $200 Splurge、三次 $300 酒店减免和 12 张 Admirals Club 通行证（3×4），以及四次 Blacklane 专车 $100，前提是在不同自然年内安排申请与年费入账时间。年费 $595，本身成本高，需按福利使用率计算是否划算。",
+   "description": "通过 Rakuten 链接申请 Citi Strata Elite，可额外拿到 $300 现金或 Bilt 积分（以 Rakuten 实际显示为准，作者提到可能只有 $225），与 75,000 ThankYou 点的开卡奖励叠加。若在 Rakuten 上通过 Membership Rewards 积分赚取，则看不到该加赠。跨年时，同一年费内可能拿到三次 $200 Splurge、三次 $300 酒店减免和 12 张 Admirals Club 通行证（3×4），以及四次 Blacklane 专车 $100，前提是在不同自然年内安排申请与年费入账时间。年费 $595，本身成本高，需按福利使用率计算是否划算。\n（12/7 更新：Rakuten 对 Citi Strata Elite 的加赠降到 $200（原为 $300），作者称仅为其个人账户所见；跨年 triple stack 机会仍在。）",
    "cost_percent": null,
    "status": "working",
    "risk": "medium",
@@ -19833,9 +19853,14 @@
      "url": "https://www.doctorofcredit.com/citi-strata-elite-signup-bonus-75000-points-300-rakuten-cashback-triple-dip-opportunity/",
      "title": "Citi Strata Elite Signup Bonus: 75,000 Points + $300 Rakuten Cashback + Triple Dip Opportunity",
      "accessed": "2026-12-02"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/best-posts-last-week-virgin-red-75k-offer-triple-stack-citi-strata-elite-year-end-checklist-more/",
+     "title": "Best Posts Last Week: Virgin Red 75k Offer, Triple Stack Citi Strata Elite, Year End Checklist & More",
+     "accessed": "2026-12-07"
     }
    ],
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-07",
    "updated_by": "bot"
   },
   {
@@ -19894,54 +19919,6 @@
   }
  ],
  "changelog": [
-  {
-   "date": "2026-11-12",
-   "kind": "technique_new",
-   "title": "Amex Offer 报销 Delta SkyMiles 账户间转点手续费（最高 $330，定向）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/targeted-amex-offers-delta-skymiles-transfer-fees-get-up-to-330-back/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "card_note",
-   "title": "The Platinum Card from American Express：自2027年1月6日起，Venue Collection 体育场馆餐饮 10% 返现（每年上限 $250）从 Amex Offers 移到权益（Benefits）栏，已注册的卡无需重新注册；附属卡不能注册，主卡可分别为每张主卡注册。",
-   "card_id": "amex_platinum",
-   "source_url": "https://www.doctorofcredit.com/american-express-makes-changes-to-10-venue-collection-benefit/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "insight_new",
-   "title": "Hilton Aspire 200,000 点是记录最高，2027-01-13 截止，符合资格的人别拖（已确认）",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/amex-hilton-aspire/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "insight_new",
-   "title": "西南航空三张卡 offer 高于常规，2026-12-02 截止（已确认）",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/chase-southwest-plus/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "insight_new",
-   "title": "IHG Premier Select 210,000 点 11-18 截止，同时 Chase 有 IHG 80% 转点奖励（已确认）",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/chase-ihg-premier-select/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "insight_new",
-   "title": "万豪卡当前 offer 低于 3 月高点，Chase Boundless 有过 200,000 点（很可能）",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/amex-marriott-bonvoy-bevy/",
-   "source_title": "AI 每周回顾"
-  },
   {
    "date": "2026-11-12",
    "kind": "insight_new",
@@ -20533,6 +20510,54 @@
    "card_id": null,
    "source_url": "https://www.doctorofcredit.com/rumor-chase-to-launch-new-card-chase-sapphire-vista-mid-tier/",
    "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "insight_new",
+   "title": "Chase Sapphire 推荐奖励 2027-01-07 起不再适用于已持有 Sapphire 卡的人（已确认）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/chase-to-restrict-referrals-across-chase-sapphire-products/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "technique_update",
+   "title": "「经 Rakuten 申请 Citi Strata Premier 加赠 $170（2026-11 起）」：2026-12-07 起，经 Rakuten 申请 Citi Strata Premier 的加赠涨到 $200，为历史最高。",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/rakuten-100-bonus-for-citi-strata-premier-signup/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "technique_update",
+   "title": "「Citi Strata Elite 经 Rakuten 申请加赠 $300，并跨年 triple dip 福利」：Rakuten 对 Citi Strata Elite 的加赠降到 $200（原为 $300），作者称仅为其个人账户所见；跨年 triple stack 机会仍在。",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/best-posts-last-week-virgin-red-75k-offer-triple-stack-citi-strata-elite-year-end-checklist-more/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "technique_update",
+   "title": "「Amex Offers 酒店大额返现：Marriott $300 返 $150（11/30）、Hilton $200 送 2 万分（12/31）」：出现定向 Amex Offer：Marriott 消费满 $450 返 $200，属于另一档酒店大额返现。",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/best-posts-last-week-virgin-red-75k-offer-triple-stack-citi-strata-elite-year-end-checklist-more/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "technique_update",
+   "title": "「Amazon：Amex Offer 买 $150 送 1,200 MR ×3（12/5）+ 用 MR 付款 85 折（12/31）」：Amazon 用 Amex Membership Rewards 付款出现 50% 折扣（文章称最高优惠 $80），与原有 85 折的 MR 付款优惠并存。",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/best-posts-last-week-virgin-red-75k-offer-triple-stack-citi-strata-elite-year-end-checklist-more/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "technique_update",
+   "title": "「Chase 每月小额：DoorDash $10、Instacart $10、打车 $5」：Chase 每月 $15 餐饮报销可选 DoorDash 配送，再用 DoorDash Double Dash 凑够 $60 起送门槛，同时还能用 $10 杂货报销（论坛用户描述，未经官方确认）。",
+   "card_id": null,
+   "source_url": "https://www.uscardforum.com/t/topic/552071",
+   "source_title": "美卡论坛"
   }
  ],
  "insights": [
@@ -21419,6 +21444,32 @@
      "url": "https://www.doctorofcredit.com/rumor-chase-to-launch-new-card-chase-sapphire-vista-mid-tier/",
      "title": "[Rumor] Chase To Launch New Card ‘Chase Sapphire Vista’ (Mid Tier)",
      "accessed": "2026-12-06"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261207_1",
+   "kind": "rule_change",
+   "title": "Chase Sapphire 推荐奖励 2027-01-07 起不再适用于已持有 Sapphire 卡的人",
+   "summary": "Chase 更新了 Sapphire 系列推荐页面：2027-01-07 起，被推荐人已有 Sapphire 卡（Preferred、Vista 或 Reserve）时，推荐人不再获得推荐奖励，奖励只给新开 Sapphire 卡的人。",
+   "implication": "想靠推荐拿 UR 点的人，要在 2027-01-07 前完成推荐。被推荐人若已持有任何 Sapphire 卡，推荐奖励就拿不到了，推荐前先确认对方的 Sapphire 持卡情况。",
+   "action": "apply_soon",
+   "cards": [
+    "chase_sapphire_preferred",
+    "chase_sapphire_reserve"
+   ],
+   "confidence": "confirmed",
+   "expect_by": "2027-01-07",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/chase-to-restrict-referrals-across-chase-sapphire-products/",
+     "title": "Chase To Restrict Referrals Across Chase Sapphire Products",
+     "accessed": "2026-12-07"
     }
    ],
    "updated_by": "bot"
