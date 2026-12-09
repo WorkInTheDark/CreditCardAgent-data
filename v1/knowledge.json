@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T03:05:18Z",
- "content_hash": "dab2af1ce686830e",
+ "generated_at": "2026-12-09T00:13:43Z",
+ "content_hash": "9f23c333f9c01569",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -3736,7 +3736,8 @@
    "notes": [
     "2026-06 新推出的卡。当前开卡奖励：90 天（DoC 写 120 天）内消费 $6,000 并付年费得 90,000 点，180 天内在 Hotels by Wyndham 消费 $750 再得 30,000 点。",
     "美国信用卡指南推荐降级到无年费 Earner；理论上也可转 Earner Plus（$95），待核实。Wyndham 称老卡人目前不能直接升级到 Premier。",
-    "网络：多数来源写作 Visa（Wyndham Rewards Earner Premier Visa），待核实。"
+    "网络：多数来源写作 Visa（Wyndham Rewards Earner Premier Visa），待核实。",
+    "2026-06-17 首发，年费 $395，位于 Earner Plus 之上（美国信用卡指南 2026-12-08，AI 自动整理，待核实）"
    ],
    "sources": [
     {
@@ -3753,6 +3754,11 @@
      "url": "https://awardwallet.com/news/credit-cards/wyndham-rewards-credit-card-refresh/",
      "title": "AwardWallet：Wyndham credit card refresh",
      "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.uscreditcardguide.com/recently-released-new-credit-cards/",
+     "title": "近期新发行的好信用卡列表【2026年更新】",
+     "accessed": "2026-12-08"
     }
    ],
    "last_verified": "2026-11-08"
@@ -16407,7 +16413,7 @@
    "typical_amount": 80000,
    "expires": "2027-01-27",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-08",
    "estimated_value_usd": 1080,
    "source_url": "https://www.doctorofcredit.com/ymmv-american-express-delta-offers-up-to-75000-miles-200-statement-credit-no-lifetime-language/",
    "notes": "",
@@ -17036,7 +17042,7 @@
    "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/"
   }
  ],
- "offers_updated": "2026-12-07",
+ "offers_updated": "2026-12-08",
  "currencies": [
   {
    "id": "chase_ur",
@@ -19916,41 +19922,89 @@
    ],
    "last_verified": "2026-12-06",
    "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261208_1",
+   "title": "Delta 系列 NLL 定向链接：以前拿过奖励也能再 churn",
+   "category": "offers",
+   "description": "Amex 偶尔会向部分用户推送无终身限制（NLL）的 Delta 定向 offer，或发出特殊申请链接。先用文章给的链接检查自己是否被 target 到，若出现“PLEASE VERIFY THE INFORMATION YOU ENTERED IS CORRECT AND TRY AGAIN.”说明没有被 target 到。申请前必须确认条款里没有“一辈子一次”的限制语句，有就不能拿。适合以前拿过 Delta Gold、Platinum 或 Reserve 开卡奖励、但想再开一张的人。文章称 2026.12 这波个人卡分别为 90k/100k/125k，过期 2027-01-27。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "medium",
+   "risk_notes": "只有被定向的账户能看到并申请；申请时若出现 NLL 之外的终身限制条款则拿不到奖励。文章提醒特殊链接风险自担，个别链接只能申请商业卡或会出现预填信息无法修改的问题。",
+   "applicable_cards": [
+    "amex_delta_gold",
+    "amex_delta_platinum",
+    "amex_delta_reserve"
+   ],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-08",
+   "expires": "2027-01-27",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/amex-delta-xiliexinyongka-churnable-targeted-offermeiyouyibeiziyicixianzhi/",
+     "title": "AmEx Delta 系列信用卡可Churn链接 (No Lifetime Language (NLL))【2026.12 更新：新一波 90k/100k/125k Offer】",
+     "accessed": "2026-12-08"
+    }
+   ],
+   "last_verified": "2026-12-08",
+   "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261208_2",
+   "title": "Amex Offer：Delta 直订航班满 $2,000 返 $250（定向，到 12/31）",
+   "category": "offers",
+   "description": "需要白金卡或 Centurion 卡，并且是定向 Amex Offer，要先在账户里看到并加入。在 delta.com、Fly Delta App 或 Delta 美国订票电话直接向达美消费，单笔或多笔累计满 $2,000 即可获得一次性 $250 对账单返现。文章页面标题写的是「通过 Amex Travel 预订」，但 12/8 更新说明这一版改为直接向达美订票，不走 Amex Travel。门槛：航班必须从美国或美属领土出发，只计达美作为商户的消费（机票、升舱、选座、行李费、候补费、Sky Club 会员等）。适合近期有飞行计划、本来就要向达美付钱的人，相当于在已有支出上返 12.5%。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "low",
+   "risk_notes": "定向 offer，只在部分账户可见，需要先加入。消费必须是达美作为商户的直接交易，经 Amex Travel 或第三方购买不计入。返现可能不到账，需要按 Amex Offer 的规则处理。",
+   "applicable_cards": [
+    "amex_platinum"
+   ],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-08",
+   "expires": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/amex-offer-delta-airlines-via-amex-travel-spend-2000-receive-250-statement-credit/",
+     "title": "AmEx Offer: Delta Airlines, Spend $2,000+ & Receive $250 Statement Credit",
+     "accessed": "2026-12-08"
+    }
+   ],
+   "last_verified": "2026-12-08",
+   "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261208_3",
+   "title": "Chase Ink / CSR for Business 推荐 40k UR，2026-12-31 前有效",
+   "category": "referral",
+   "description": "Chase Ink Business（Preferred、Cash、Unlimited、Premier）和 Sapphire Reserve for Business 的推荐奖励在 2026 年底前提高到每个成功推荐 40k UR，每年上限 200k UR。这是限时的推荐奖励，到 2026-12-31 结束。推荐人需要持有或能推荐的商业卡，并确认朋友申请的是商业卡且符合资格。申请前应比较 refer 链接和公开链接的开卡奖励，若 refer 更低就不要用来推荐朋友。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "low",
+   "risk_notes": "这是限时活动，过期后奖励会回到常规水平。推荐奖励到账较慢，可能需要一到两个月才显示在 earning on next statement 中。不要为了推荐奖励让朋友申请不合适的卡。",
+   "applicable_cards": [
+    "chase_sapphire_reserve"
+   ],
+   "requires_business": true,
+   "tags": [],
+   "first_seen": "2026-12-08",
+   "expires": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/refer-a-friend/",
+     "title": "信用卡 Refer a Friend 福利介绍【2026.12 更新：Chase Refer 新的小限制】",
+     "accessed": "2026-12-08"
+    }
+   ],
+   "last_verified": "2026-12-08",
+   "updated_by": "bot"
   }
  ],
  "changelog": [
-  {
-   "date": "2026-11-12",
-   "kind": "insight_new",
-   "title": "Aeroplan 与 IHG Premier 改版，老卡人续费前评估是否保留（很可能）",
-   "card_id": null,
-   "source_url": "https://media.chase.com/news/the-chase-air-canada-aeroplan-credit-card-refresh",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "insight_new",
-   "title": "Bilt 2027 改版，老卡人 2026-12-31 前要在 app 里选择（很可能）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "offer_update",
-   "title": "Chase IHG One Rewards Premier Select：200,000 IHG 点数（之前 210,000 IHG 点数）",
-   "card_id": "chase_ihg_premier_select",
-   "source_url": "https://www.doctorofcredit.com/chase-launches-new-premium-ihg-card-ihg-premier-select-350-annual-fee/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "insight_new",
-   "title": "Chase 推出 IHG Premier Select 时同步调整了 IHG 积分价值（很可能）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/chase-launches-new-premium-ihg-card-ihg-premier-select-350-annual-fee/",
-   "source_title": "Doctor of Credit"
-  },
   {
    "date": "2026-11-16",
    "kind": "offer_update",
@@ -20558,6 +20612,38 @@
    "card_id": null,
    "source_url": "https://www.uscardforum.com/t/topic/552071",
    "source_title": "美卡论坛"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "technique_new",
+   "title": "Delta 系列 NLL 定向链接：以前拿过奖励也能再 churn",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/amex-delta-xiliexinyongka-churnable-targeted-offermeiyouyibeiziyicixianzhi/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "technique_new",
+   "title": "Amex Offer：Delta 直订航班满 $2,000 返 $250（定向，到 12/31）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/amex-offer-delta-airlines-via-amex-travel-spend-2000-receive-250-statement-credit/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "technique_new",
+   "title": "Chase Ink / CSR for Business 推荐 40k UR，2026-12-31 前有效",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/refer-a-friend/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "card_note",
+   "title": "Wyndham Rewards Earner Premier Card：2026-06-17 首发，年费 $395，位于 Earner Plus 之上",
+   "card_id": "barclays_wyndham_earner_premier",
+   "source_url": "https://www.uscreditcardguide.com/recently-released-new-credit-cards/",
+   "source_title": "美国信用卡指南"
   }
  ],
  "insights": [
