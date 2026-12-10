@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T00:13:43Z",
- "content_hash": "9f23c333f9c01569",
+ "generated_at": "2026-12-10T04:22:10Z",
+ "content_hash": "d512b1e29a929ad1",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -20007,30 +20007,6 @@
  "changelog": [
   {
    "date": "2026-11-16",
-   "kind": "offer_update",
-   "title": "Marriott Bonvoy Bevy American Express Card：150,000 万豪点数（之前 125,000 万豪点数）",
-   "card_id": "amex_marriott_bevy",
-   "source_url": "https://www.uscreditcardguide.com/amex-marriott-bonvoy-bevy/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "technique_new",
-   "title": "Capital One 转点奖励：转到卡塔尔航空 Privilege Club 加赠 15%（到 12/14）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/capital-one-15-transfer-bonus-to-qatar-11-15/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "offer_expire",
-   "title": "Citi AAdvantage Executive 的 125,000 美航里程 offer已结束",
-   "card_id": "citi_aadvantage_executive",
-   "source_url": "https://www.doctorofcredit.com/best-posts-last-week-year-end-card-checklist-free-turkey-more/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-16",
    "kind": "technique_new",
    "title": "Chase Sapphire 持卡人 Simplisafe 消费返现（CSR $250 / CSP $150）",
    "card_id": null,
@@ -20643,6 +20619,30 @@
    "title": "Wyndham Rewards Earner Premier Card：2026-06-17 首发，年费 $395，位于 Earner Plus 之上",
    "card_id": "barclays_wyndham_earner_premier",
    "source_url": "https://www.uscreditcardguide.com/recently-released-new-credit-cards/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "insight_new",
+   "title": "Rewards Network 餐饮返利计划 2027 年起取消 VIP 高返利档，改按活跃度计算（已确认）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/changes-to-rewards-network-dining-programs/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "insight_new",
+   "title": "Rewards Network 餐饮联动计划 2027 年起取消 VIP 餐饮资格，基础回馈改为按活跃度计算（已确认）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/rewards-network-dining-card-link-program-including-airlines-announce-negative-changes/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "insight_new",
+   "title": "Citi Custom Cash 已于 2026 年 5 月绝版（已确认）",
+   "card_id": "citi_custom_cash",
+   "source_url": "https://www.uscreditcardguide.com/recently-discontinued-credit-cards/",
    "source_title": "美国信用卡指南"
   }
  ],
@@ -21556,6 +21556,77 @@
      "url": "https://www.doctorofcredit.com/chase-to-restrict-referrals-across-chase-sapphire-products/",
      "title": "Chase To Restrict Referrals Across Chase Sapphire Products",
      "accessed": "2026-12-07"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261209_1",
+   "kind": "other",
+   "title": "Rewards Network 餐饮返利计划 2027 年起取消 VIP 高返利档，改按活跃度计算",
+   "summary": "Rewards Network 旗下餐饮返利计划（Neighborhood Nosh、Atmos Rewards Dining）自 2027 年 1 月 1 日起取消 VIP 资格。Neighborhood Nosh 的 10% 返现 VIP 档 2026 年 12 月 31 日结束，新结构 2027 年 3 月开始；Atmos Rewards Dining 的现有 VIP 会员可保持 5x 到 2027 年 6 月，新结构 2027 年 6 月开始。新的基础返利取决于登录、搜索、收藏、预订、用餐、写评价、激活优惠等活动，具体细节尚未公布。",
+   "implication": "不要把餐饮返利的 VIP 高返利当作长期收益来算账。想靠这类计划赚餐饮返利的人，现在可以尽量在 2026 年内完成 VIP 资格并用满高返利；2027 年后要按新规则重新评估，并保持日常活跃度。",
+   "action": "info",
+   "cards": [],
+   "confidence": "confirmed",
+   "expect_by": "2027-01-01",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-09",
+   "updated": "2026-12-09",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/changes-to-rewards-network-dining-programs/",
+     "title": "Changes to Rewards Network Dining Programs",
+     "accessed": "2026-12-09"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261209_2",
+   "kind": "rule_change",
+   "title": "Rewards Network 餐饮联动计划 2027 年起取消 VIP 餐饮资格，基础回馈改为按活跃度计算",
+   "summary": "Atmos 餐饮计划 2026 年完成 11 次消费可得 VIP 资格，2027 年起不再能取得 VIP 餐饮资格，未取得者按是否退订营销邮件以 1 点/$2 或 3 点/$1 计积分；2027 年 6 月起基础回馈改为按账户活跃度决定。Neighborhood Nosh 2027 年起同样取消 VIP 资格，2027 年 3 月起基础回馈改为按活跃度决定。",
+   "implication": "依赖餐饮联动赚 Atmos 或 Neighborhood Nosh 积分的人，2026 年 12 月 31 日前完成 VIP 条件才有意义，之后餐饮联动的价值会明显下降。不要为 2027 年的餐饮联动专门开卡或花钱凑消费；如果原本就是靠 VIP 倍率吃饭，应在年底前把门槛完成。",
+   "action": "info",
+   "cards": [],
+   "confidence": "confirmed",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-09",
+   "updated": "2026-12-09",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/rewards-network-dining-card-link-program-including-airlines-announce-negative-changes/",
+     "title": "Rewards Network (Dining Card Link Program Including Airlines) Announce Negative Changes",
+     "accessed": "2026-12-09"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261209_3",
+   "kind": "card_refresh",
+   "title": "Citi Custom Cash 已于 2026 年 5 月绝版",
+   "summary": "文章列出 Citi Custom Cash 为 2026 年 5 月绝版。绝版指既不能直接申请，也不能通过转卡获得，老用户通常仍可继续使用。",
+   "implication": "这张卡不再能作为新申请选项。已持有的用户可继续用，不必为它单独规划；想要 Citi 无年费现金返现的人应改看 Citi Double Cash 等在售卡。",
+   "action": "info",
+   "cards": [
+    "citi_custom_cash"
+   ],
+   "confidence": "confirmed",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-09",
+   "updated": "2026-12-09",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/recently-discontinued-credit-cards/",
+     "title": "近期绝版的好信用卡列表【2026.12 更新】",
+     "accessed": "2026-12-09"
     }
    ],
    "updated_by": "bot"
