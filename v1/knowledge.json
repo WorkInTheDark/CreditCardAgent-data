@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T04:22:10Z",
- "content_hash": "d512b1e29a929ad1",
+ "generated_at": "2026-12-11T06:42:26Z",
+ "content_hash": "d7920f3af95f5053",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -11176,7 +11176,8 @@
     }
    ],
    "notes": [
-    "2025-03 改版：年费 $250 → $350，原来的 $125 United 报销和两张 5,000 里程折扣改为 $200 TravelBank + 10,000 里程折扣，并新增多项分期报销"
+    "2025-03 改版：年费 $250 → $350，原来的 $125 United 报销和两张 5,000 里程折扣改为 $200 TravelBank + 10,000 里程折扣，并新增多项分期报销",
+    "Instacart 福利（每月 $10 Instacart Credit 加 $5 福利，合计 $180）将于 2027 年底结束（美国信用卡指南 2026-12-11，AI 自动整理，待核实）"
    ],
    "sources": [
     {
@@ -11198,6 +11199,11 @@
      "url": "https://www.doctorofcredit.com/united-announces-elite-changes-for-2027/",
      "title": "DoC：United 2027 会籍规则变化",
      "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.uscreditcardguide.com/chase-ua-quest-xinyongkaxiangxifenxi/",
+     "title": "Chase UA Quest 信用卡详细分析",
+     "accessed": "2026-12-11"
     }
    ],
    "last_verified": "2026-11-08"
@@ -17970,7 +17976,7 @@
    "id": "amex_delta_stays_rideshare",
    "title": "Delta 卡：Delta Stays 年度报销 + 每月 $10 网约车",
    "category": "credit_usage",
-   "description": "Delta Platinum 每自然年 $150、Delta Reserve $200 的 Delta Stays 报销：在 delta.com/stays 用对应卡预付一笔新订单，12/31 截止，6–8 周到账；订一晚真实要住的酒店最容易用掉。两张卡各有一份，可以分两次出行用。网约车：注册后在美国用卡付 Uber/Lyft/Curb/Alto，每张卡每月最多 $10，当月不累计；两张 Delta 卡就是每月 $20，（Uber Cash 只要求付款卡是 Amex，理论上可先抵白金的 Uber Cash、余额由 Delta 卡付来触发网约车报销，待核实。）Resy 每月 $10/$20 见 Resy 条目。限时：DoC 报告部分卡有 targeted Amex Offer「Delta Stays 消费 $600 返 $100」，到 11/30，可与报销叠加。",
+   "description": "Delta Platinum 每自然年 $150、Delta Reserve $200 的 Delta Stays 报销：在 delta.com/stays 用对应卡预付一笔新订单，12/31 截止，6–8 周到账；订一晚真实要住的酒店最容易用掉。两张卡各有一份，可以分两次出行用。网约车：注册后在美国用卡付 Uber/Lyft/Curb/Alto，每张卡每月最多 $10，当月不累计；两张 Delta 卡就是每月 $20，（Uber Cash 只要求付款卡是 Amex，理论上可先抵白金的 Uber Cash、余额由 Delta 卡付来触发网约车报销，待核实。）Resy 每月 $10/$20 见 Resy 条目。限时：DoC 报告部分卡有 targeted Amex Offer「Delta Stays 消费 $600 返 $100」，到 11/30，可与报销叠加。\n（12/11 更新：Delta Stays 报销按扣款（charge）日期归属年份，不看入住/退房日期：12/31 前订并扣款算当年额度，跨年入住不影响；想用下一年额度需 1/1 之后再订。）",
    "cost_percent": 0,
    "status": "working",
    "risk": "low",
@@ -18003,10 +18009,15 @@
      "url": "https://www.uscardforum.com/t/topic/485866",
      "title": "美卡论坛：Amex Delta 所有卡比较+奇技淫巧",
      "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.uscardforum.com/t/topic/552862",
+     "title": "跨年房晚credit怎么算",
+     "accessed": "2026-12-11"
     }
    ],
-   "last_verified": "2026-11-08",
-   "updated_by": null
+   "last_verified": "2026-12-11",
+   "updated_by": "bot"
   },
   {
    "id": "ritz_airline_credit_secure_message",
@@ -20006,86 +20017,6 @@
  ],
  "changelog": [
   {
-   "date": "2026-11-16",
-   "kind": "technique_new",
-   "title": "Chase Sapphire 持卡人 Simplisafe 消费返现（CSR $250 / CSP $150）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/chase-sapphire-reserve-spend-250-on-simplisafe-get-250-back/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "insight_new",
-   "title": "Hyatt 与 Delta 合作：2027 年起里程碑奖励由 AA 改为 Delta（已确认）",
-   "card_id": "chase_world_of_hyatt",
-   "source_url": "https://www.uscreditcardguide.com/hyatt-he-delta-guanxuanhezuo/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "technique_new",
-   "title": "Amex Offer 酒店 $300 返 $75（Hyatt 实付房费，已延至 11/30）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/amex-offers-select-hyatt-properties-spend-300-get-75-back/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "insight_new",
-   "title": "Chase UR 新增 Qantas 和国泰两个 1:1 转点伙伴（已确认）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/chase-adds-qantas-cathay-pacific-as-11-transfer-partner/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "insight_new",
-   "title": "Chase UR 新增转点伙伴国泰（CX）和澳航（QF），均为 1:1（已确认）",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/wings-of-the-points-points-transfer-chart-amex-chase-citi-spg-marriott/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "insight_new",
-   "title": "Citi TYP 新增转点伙伴 JL（2026.9）和 Copa CM（2026.11），高阶卡 1:1，普通卡 1:0.7（已确认）",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/wings-of-the-points-points-transfer-chart-amex-chase-citi-spg-marriott/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "insight_new",
-   "title": "Capital One 新增转点伙伴 Copa（CM），比例仅 1:0.75（已确认）",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/wings-of-the-points-points-transfer-chart-amex-chase-citi-spg-marriott/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "insight_new",
-   "title": "2027 年起 World of Hyatt 免房券可与套房券或 GoH 叠加使用（已确认）",
-   "card_id": "chase_world_of_hyatt",
-   "source_url": "https://www.uscreditcardguide.com/world-of-hyatt-2027-changes/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "technique_update",
-   "title": "「白金 Oura $200 / Equinox $300：现在怎么用」：2026-11-19 Oura Ring 5 官网促销价 $299（银色/黑色），扣除白金 $200 Oura 报销后约 $99；须先在 Amex 注册该权益，只有戒指本体能触发报销，充电器、会员费、礼品卡和第三方零售商购买不计入。",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/american-express-personal-platinum-adds-200-oura-ring-credit/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "offer_new",
-   "title": "Citi / AAdvantage Executive World Legend Mastercard：125,000 美航里程",
-   "card_id": "citi_aadvantage_executive",
-   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
-   "source_title": "Doctor of Credit"
-  },
-  {
    "date": "2026-11-19",
    "kind": "offer_update",
    "title": "Bank of America Unlimited Cash Rewards Credit Card：$200 返现（之前 $250 返现）",
@@ -20644,6 +20575,86 @@
    "card_id": "citi_custom_cash",
    "source_url": "https://www.uscreditcardguide.com/recently-discontinued-credit-cards/",
    "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "insight_new",
+   "title": "Bilt 新增汉莎 Miles & More 为 1:1 转点伙伴（已确认）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/bilt-adds-lufthansa-as-11-transfer-partner/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "card_note",
+   "title": "United Quest Card：Instacart 福利（每月 $10 Instacart Credit 加 $5 福利，合计 $180）将于 2027 年底结束",
+   "card_id": "chase_united_quest",
+   "source_url": "https://www.uscreditcardguide.com/chase-ua-quest-xinyongkaxiangxifenxi/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "technique_update",
+   "title": "「Delta 卡：Delta Stays 年度报销 + 每月 $10 网约车」：Delta Stays 报销按扣款（charge）日期归属年份，不看入住/退房日期：12/31 前订并扣款算当年额度，跨年入住不影响；想用下一年额度需 1/1 之后再订。",
+   "card_id": null,
+   "source_url": "https://www.uscardforum.com/t/topic/552862",
+   "source_title": "美卡论坛"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "insight_new",
+   "title": "Delta Gold、Platinum 的高 offer 是定向的，先看自己 app 里有没有（很可能）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "insight_new",
+   "title": "Capital One Venture 的 75,000 offer 截止日是 2026-12-07，已过（很可能）",
+   "card_id": "capital_one_venture",
+   "source_url": "https://www.doctorofcredit.com/capital-one-adds-terms-combining-venture-venture-x-cards-signup-bonus-48-month-eligibility",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "insight_new",
+   "title": "Hilton 三张卡的 offer 都在 2027-01-13 截止，Hilton 点打算只申一张的先选好（很可能）",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/amex-hilton-aspire/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "insight_new",
+   "title": "Chase Sapphire 的 125,000 定向 offer 是史高，有的话别拖到推荐规则改之后（很可能）",
+   "card_id": "chase_sapphire_preferred",
+   "source_url": "https://www.uscreditcardguide.com/chase-sapphire-preferred/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "insight_update",
+   "title": "「Citi Strata Elite 经 Rakuten 加赠 $300，跨年有 triple dip」不再适用：2026-12-07 的新数据显示 Rakuten 对 Strata Elite 的加赠降到 $200（作者仅称个人账户所见），原来 $300 的说法已不能直接作为依据。",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/best-posts-last-week-virgin-red-75k-offer-triple-stack-citi-strata-elite-year-end-checklist-more/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "insight_update",
+   "title": "「万豪卡当前 offer 低于 3 月高点，Chase Boundless 有过 200,000 点」有更新",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "insight_update",
+   "title": "「西南航空三张卡 offer 高于常规，2026-12-02 截止」有更新",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/chase-southwest-plus/",
+   "source_title": "AI 每周回顾"
   }
  ],
  "insights": [
@@ -20688,8 +20699,8 @@
    "id": "ins_20261112_2",
    "kind": "offer_timing",
    "title": "西南航空三张卡 offer 高于常规，2026-12-02 截止",
-   "summary": "西南 Plus 现在 80,000 点（常规 50,000），Premier 85,000 点（常规 55,000），Priority 90,000 点（常规 60,000）。截止日已更新为 2026-12-14，距今约两周。三张卡 2026-05-28 的记录最高值与现在持平，并没有更高。",
-   "implication": "符合资格、打算申西南卡的人在 2026-12-14 前申请；过了截止日这个高于常规的 offer 不一定还在。",
+   "summary": "西南 Plus 现在 80,000 点（常规 50,000），Premier 85,000 点（常规 55,000），Priority 90,000 点（常规 60,000），截止 2026-12-14，距今只剩三天，且与 2026-05-28 的记录最高持平。",
+   "implication": "想申西南卡的人要在 2026-12-14 前提交，否则就要等下一轮。",
    "action": "apply_soon",
    "cards": [
     "chase_southwest_plus",
@@ -20701,7 +20712,7 @@
    "status": "open",
    "resolved_reason": null,
    "first_seen": "2026-11-12",
-   "updated": "2026-12-03",
+   "updated": "2026-12-11",
    "sources": [
     {
      "url": "https://www.uscreditcardguide.com/chase-southwest-plus/",
@@ -20771,8 +20782,8 @@
    "id": "ins_20261112_4",
    "kind": "offer_timing",
    "title": "万豪卡当前 offer 低于 3 月高点，Chase Boundless 有过 200,000 点",
-   "summary": "Bevy 现在 150,000 万豪点（常规 85,000，3 月最高 175,000）；11-16 曾到 150,000，11-19 回到 125,000，11-30 又回到 150,000，波动频繁。Brilliant 现在 150,000 点（常规 100,000，3 月最高 200,000）。Chase Boundless 在 2026-11-05 出现过 200,000 点，截止 2026-11-11，现在没有 offer。Brilliant 的 30 天规则条款有冲突，Amex 当前条款页仍显示覆盖所有 Chase 万豪卡。",
-   "implication": "Bevy 现在 150,000 已明显高于常规，但仍低于 3 月的 175,000，想要更高的可以观望；若急需万豪点，现在申也不亏。Brilliant 申请前先确认 30 天规则条款。",
+   "summary": "Bevy 现在 150,000 万豪点（常规 85,000，3 月最高 175,000），11 月在 125,000 和 150,000 之间反复变动。Brilliant 现在 150,000 点（常规 100,000，3 月最高 200,000）。Chase Boundless 在 2026-11-05 出现过 200,000 点，现在没有 offer。Brilliant 的 30 天规则条款有冲突。",
+   "implication": "Bevy 的 150,000 高于常规，但波动频繁，想申的人不必再等 3 月那种高点。Brilliant 申请前先核实 30 天规则对自己的影响。",
    "action": "wait",
    "cards": [
     "amex_marriott_bevy",
@@ -20784,7 +20795,7 @@
    "status": "open",
    "resolved_reason": null,
    "first_seen": "2026-11-12",
-   "updated": "2026-12-03",
+   "updated": "2026-12-11",
    "sources": [
     {
      "url": "https://www.uscreditcardguide.com/amex-marriott-bonvoy-bevy/",
@@ -21459,10 +21470,10 @@
    ],
    "confidence": "likely",
    "expect_by": null,
-   "status": "open",
-   "resolved_reason": null,
+   "status": "resolved",
+   "resolved_reason": "2026-12-07 的新数据显示 Rakuten 对 Strata Elite 的加赠降到 $200（作者仅称个人账户所见），原来 $300 的说法已不能直接作为依据。",
    "first_seen": "2026-12-03",
-   "updated": "2026-12-03",
+   "updated": "2026-12-11",
    "sources": [
     {
      "url": "https://www.uscreditcardguide.com/citi-strata-elite/",
@@ -21627,6 +21638,166 @@
      "url": "https://www.uscreditcardguide.com/recently-discontinued-credit-cards/",
      "title": "近期绝版的好信用卡列表【2026.12 更新】",
      "accessed": "2026-12-09"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261211_1",
+   "kind": "valuation",
+   "title": "Bilt 新增汉莎 Miles & More 为 1:1 转点伙伴",
+   "summary": "Bilt 官方宣布汉莎集团 Miles & More 成为 1:1 转点伙伴，Bilt 用户现在就可以转过去。文章同时提到 Bilt 今年早些时候加入了 JetBlue，但至今还没有见到 Bilt 的转点奖励。",
+   "implication": "Bilt 积分现在多了一个可以 1:1 转入的航司选项，持有 Bilt 卡的人可以把它当作汉莎兑换的渠道。作者还提到房租日（rent day）可能会有新的转点伙伴，但这只是猜测，目前没有依据，不要因此推迟转点。",
+   "action": "info",
+   "cards": [
+    "bilt_blue",
+    "bilt_obsidian",
+    "bilt_palladium"
+   ],
+   "confidence": "confirmed",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-11",
+   "updated": "2026-12-11",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/bilt-adds-lufthansa-as-11-transfer-partner/",
+     "title": "Bilt Adds Lufthansa As 1:1 Transfer Partner",
+     "accessed": "2026-12-11"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261211_2",
+   "kind": "offer_timing",
+   "title": "Delta Gold、Platinum 的高 offer 是定向的，先看自己 app 里有没有",
+   "summary": "Delta Gold 公开 offer 是 50,000 达美里程，定向版是 90,000（截止 2027-01-27），与 2026-06-01 记录最高持平，常规 80,000。Platinum 公开 90,000，定向 100,000，常规 90,000。",
+   "implication": "想申 Gold 或 Platinum，先查自己账户或定向链接有没有高档 offer，别直接用公开页的 50,000。有定向的话在 2027-01-27 前申请；没有就别急着用公开版。",
+   "action": "apply_soon",
+   "cards": [
+    "amex_delta_gold",
+    "amex_delta_platinum"
+   ],
+   "confidence": "likely",
+   "expect_by": "2027-01-27",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-11",
+   "updated": "2026-12-11",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
+     "title": "Delta SkyMiles Gold American Express Card",
+     "accessed": "2026-11-19"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/ymmv-american-express-delta-offers-up-to-75000-miles-200-statement-credit-no-lifetime-language/",
+     "title": "Delta SkyMiles Gold American Express Card",
+     "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://www.uscreditcardguide.com/amex-platinum-delta-skymiles/",
+     "title": "Delta SkyMiles Platinum American Express Card",
+     "accessed": "2026-11-30"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261211_3",
+   "kind": "offer_timing",
+   "title": "Capital One Venture 的 75,000 offer 截止日是 2026-12-07，已过",
+   "summary": "Venture Rewards 的 75,000 里程 offer 截止日在 2026-12-04 更新为 2026-12-07，今天是 2026-12-11。数据里现在没有这张卡的 offer，常规是 75,000。",
+   "implication": "不要再按 75,000 规划申请 Venture。要先确认申请页现在显示的数字，再决定申不申。",
+   "action": "info",
+   "cards": [
+    "capital_one_venture"
+   ],
+   "confidence": "likely",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-11",
+   "updated": "2026-12-11",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/capital-one-adds-terms-combining-venture-venture-x-cards-signup-bonus-48-month-eligibility",
+     "title": "Doctor of Credit：Capital One 48 month eligibility for Venture / Venture X",
+     "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://thepointsguy.com/credit-cards/capital-one-removes-lounge-access-venture-rewards-spark-miles",
+     "title": "The Points Guy：Capital One removes lounge access on Venture",
+     "accessed": "2026-11-08"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261211_4",
+   "kind": "offer_timing",
+   "title": "Hilton 三张卡的 offer 都在 2027-01-13 截止，Hilton 点打算只申一张的先选好",
+   "summary": "Aspire 200,000 点（史高）、Surpass 130,000 点、Honors 70,000 点，截止日都是 2027-01-13。Honors 的奖励资格条款原文没核实到，Hilton 家族限制只有 NerdWallet / 美卡指南的描述。",
+   "implication": "申请前先确认自己对应卡的资格限制。想拿多张 Hilton 卡的人，要按限制排好先后，并在 2027-01-13 前完成。",
+   "action": "apply_soon",
+   "cards": [
+    "amex_hilton_aspire",
+    "amex_hilton_surpass",
+    "amex_hilton_honors"
+   ],
+   "confidence": "likely",
+   "expect_by": "2027-01-13",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-11",
+   "updated": "2026-12-11",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/amex-hilton-aspire/",
+     "title": "Hilton Honors American Express Aspire Card",
+     "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.uscreditcardguide.com/amex-hilton-surpass/",
+     "title": "Hilton Honors American Express Surpass Card",
+     "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.uscreditcardguide.com/amex-hilton/",
+     "title": "Hilton Honors American Express Card",
+     "accessed": "2026-11-08"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261211_5",
+   "kind": "offer_timing",
+   "title": "Chase Sapphire 的 125,000 定向 offer 是史高，有的话别拖到推荐规则改之后",
+   "summary": "CSP 公开 75,000 Chase UR，定向（app 内 pre-approved）125,000，是记录最高，数据里没有截止日。2027-01-07 起被推荐人已有 Sapphire 卡时，推荐人不再拿推荐奖励。",
+   "implication": "在 app 里看到 125,000 的人值得尽早申请。打算让朋友通过推荐申请 Sapphire 的，要赶在 2027-01-07 前。",
+   "action": "apply_soon",
+   "cards": [
+    "chase_sapphire_preferred"
+   ],
+   "confidence": "likely",
+   "expect_by": "2027-01-07",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-11",
+   "updated": "2026-12-11",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/chase-sapphire-preferred/",
+     "title": "Chase Sapphire Preferred",
+     "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/chase-to-restrict-referrals-across-chase-sapphire-products/",
+     "title": "Chase To Restrict Referrals Across Chase Sapphire Products",
+     "accessed": "2026-12-07"
     }
    ],
    "updated_by": "bot"
