@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T06:42:26Z",
- "content_hash": "d7920f3af95f5053",
+ "generated_at": "2026-12-12T06:39:16Z",
+ "content_hash": "5554b7482096871c",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -20018,14 +20018,6 @@
  "changelog": [
   {
    "date": "2026-11-19",
-   "kind": "offer_update",
-   "title": "Bank of America Unlimited Cash Rewards Credit Card：$200 返现（之前 $250 返现）",
-   "card_id": "boa_unlimited_cash",
-   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-19",
    "kind": "offer_new",
    "title": "Chase Freedom Unlimited：$200 返现",
    "card_id": "chase_freedom_unlimited",
@@ -20655,6 +20647,14 @@
    "card_id": null,
    "source_url": "https://www.uscreditcardguide.com/chase-southwest-plus/",
    "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "insight_new",
+   "title": "Bilt 转 Hyatt 比例 2027 年起从 1:1 降为 4:3（很可能）",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/bilt-points/",
+   "source_title": "美国信用卡指南"
   }
  ],
  "insights": [
@@ -21798,6 +21798,33 @@
      "url": "https://www.doctorofcredit.com/chase-to-restrict-referrals-across-chase-sapphire-products/",
      "title": "Chase To Restrict Referrals Across Chase Sapphire Products",
      "accessed": "2026-12-07"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261212_1",
+   "kind": "valuation",
+   "title": "Bilt 转 Hyatt 比例 2027 年起从 1:1 降为 4:3",
+   "summary": "据 TPG 报道，2027 年起 Bilt Points 转到 World of Hyatt 的比例将从 1:1 降为 4:3。文章指出 Hyatt 曾是 Bilt 最好的转点对象之一，此前 CSP 转 Hyatt 也刚从 1:1 降为 4:3。",
+   "implication": "Bilt 点数转 Hyatt 的价值会明显下降。想用 Bilt 点数转 Hyatt 的人，应在 2026 年底前完成转点；2027 年之后按新比例评估是否还值得。",
+   "action": "info",
+   "cards": [
+    "bilt_blue",
+    "bilt_obsidian",
+    "bilt_palladium"
+   ],
+   "confidence": "likely",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-12",
+   "updated": "2026-12-12",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/bilt-points/",
+     "title": "Bilt Points 简介：能转点给Hyatt/AS/JL/UA等的点数系统【2026.12 更新：新增转点伙伴 Lufthansa 1:1】",
+     "accessed": "2026-12-12"
     }
    ],
    "updated_by": "bot"
