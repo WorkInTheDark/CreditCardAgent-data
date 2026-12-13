@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T06:39:16Z",
- "content_hash": "5554b7482096871c",
+ "generated_at": "2026-12-13T05:18:23Z",
+ "content_hash": "9eca2f3fab469758",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -16556,6 +16556,28 @@
    "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
    "notes": "",
    "updated_by": "bot"
+  },
+  {
+   "id": "citi_costco_anywhere_2026-12_75usd",
+   "card_id": "citi_costco_anywhere",
+   "card_name": "Costco Anywhere Visa Card by Citi",
+   "issuer": "citi",
+   "bonus_amount": 75,
+   "bonus_currency": "cash",
+   "bonus_description": "$75 返现",
+   "min_spend": 75,
+   "spend_months": 3,
+   "channel": "public",
+   "is_all_time_high": true,
+   "is_elevated": true,
+   "typical_amount": null,
+   "expires": "2027-01-05",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "estimated_value_usd": 75,
+   "source_url": "https://www.uscreditcardguide.com/citi-costco/",
+   "notes": "",
+   "updated_by": "bot"
   }
  ],
  "offer_history": [
@@ -17046,9 +17068,17 @@
    "bonus_currency": "marriott",
    "note": "",
    "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/"
+  },
+  {
+   "card_id": "citi_costco_anywhere",
+   "date": "2026-12-13",
+   "bonus_amount": 75,
+   "bonus_currency": "cash",
+   "note": "史高",
+   "source_url": "https://www.uscreditcardguide.com/citi-costco/"
   }
  ],
- "offers_updated": "2026-12-08",
+ "offers_updated": "2026-12-13",
  "currencies": [
   {
    "id": "chase_ur",
@@ -20018,22 +20048,6 @@
  "changelog": [
   {
    "date": "2026-11-19",
-   "kind": "offer_new",
-   "title": "Chase Freedom Unlimited：$200 返现",
-   "card_id": "chase_freedom_unlimited",
-   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "offer_update",
-   "title": "Marriott Bonvoy Bevy American Express Card：125,000 万豪点数（之前 150,000 万豪点数）",
-   "card_id": "amex_marriott_bevy",
-   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-19",
    "kind": "offer_update",
    "title": "Delta SkyMiles Gold American Express Card：50,000 达美里程（之前 80,000 达美里程）",
    "card_id": "amex_delta_gold",
@@ -20654,6 +20668,22 @@
    "title": "Bilt 转 Hyatt 比例 2027 年起从 1:1 降为 4:3（很可能）",
    "card_id": null,
    "source_url": "https://www.uscreditcardguide.com/bilt-points/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "insight_new",
+   "title": "Bilt 新增 JetBlue (B6) 为 1:1 转点伙伴（已确认）",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/bilt-points/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "offer_new",
+   "title": "Costco Anywhere Visa Card by Citi：$75 返现",
+   "card_id": "citi_costco_anywhere",
+   "source_url": "https://www.uscreditcardguide.com/citi-costco/",
    "source_title": "美国信用卡指南"
   }
  ],
@@ -21825,6 +21855,33 @@
      "url": "https://www.uscreditcardguide.com/bilt-points/",
      "title": "Bilt Points 简介：能转点给Hyatt/AS/JL/UA等的点数系统【2026.12 更新：新增转点伙伴 Lufthansa 1:1】",
      "accessed": "2026-12-12"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261213_1",
+   "kind": "other",
+   "title": "Bilt 新增 JetBlue (B6) 为 1:1 转点伙伴",
+   "summary": "Bilt Points 在 2026 年 10 月新增 JetBlue TrueBlue 为 1:1 转点伙伴。之后 Bilt 又新增了汉莎 Miles & More。Bilt 的转点伙伴列表仍在扩大。",
+   "implication": "持有 Bilt 点数的人多了一个 1:1 的航司里程去处，可以在 JetBlue 相关兑换中考虑 Bilt 点数。这只是转点伙伴的变化，不代表 Bilt 卡本身的价值变化。",
+   "action": "info",
+   "cards": [
+    "bilt_blue",
+    "bilt_obsidian",
+    "bilt_palladium"
+   ],
+   "confidence": "confirmed",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-13",
+   "updated": "2026-12-13",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/bilt-points/",
+     "title": "Bilt Points 简介：能转点给Hyatt/AS/JL/UA等的点数系统【2026.12 更新：新增转点伙伴 Lufthansa 1:1】",
+     "accessed": "2026-12-13"
     }
    ],
    "updated_by": "bot"
