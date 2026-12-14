@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T05:18:23Z",
- "content_hash": "9eca2f3fab469758",
+ "generated_at": "2026-12-14T04:30:04Z",
+ "content_hash": "b9e8de99f7e35944",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -15141,9 +15141,9 @@
    "is_all_time_high": false,
    "is_elevated": true,
    "typical_amount": null,
-   "expires": null,
+   "expires": "2026-12-17",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-08",
+   "last_seen": "2026-12-13",
    "estimated_value_usd": 800,
    "source_url": "https://www.uscreditcardguide.com/chase-world-of-hyatt/",
    "notes": "历史最好是 5 FN 或 60k 点数（5 FN 于 2026-03 前下架）；平时为 “up to 60k” 点数。估值按每张券约 $200。可配合 Hyatt Privé 促销使用。",
@@ -20048,22 +20048,6 @@
  "changelog": [
   {
    "date": "2026-11-19",
-   "kind": "offer_update",
-   "title": "Delta SkyMiles Gold American Express Card：50,000 达美里程（之前 80,000 达美里程）",
-   "card_id": "amex_delta_gold",
-   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "technique_new",
-   "title": "Resy Rewards：在参与餐厅消费额外 4x Amex MR（目前限纽约）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/american-express-resy-rolling-out-resy-rewards-4x-membership-rewards-on-purchases/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-19",
    "kind": "insight_new",
    "title": "Resy Rewards 计划将扩展到更多城市和 Tock 场馆（已确认）",
    "card_id": null,
@@ -20684,6 +20668,22 @@
    "title": "Costco Anywhere Visa Card by Citi：$75 返现",
    "card_id": "citi_costco_anywhere",
    "source_url": "https://www.uscreditcardguide.com/citi-costco/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "offer_update",
+   "title": "Chase World of Hyatt 的 4 凯悦 Cat 1-4 免房券 offer 截止日更新为 2026-12-17",
+   "card_id": "chase_world_of_hyatt",
+   "source_url": "https://www.uscreditcardguide.com/chase-world-of-hyatt/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "insight_new",
+   "title": "Aeroplan 兑换 UA 非 X 舱开始动态定价，伙伴兑换的动态定价趋势在扩大（已确认）",
+   "card_id": "chase_aeroplan",
+   "source_url": "https://www.uscreditcardguide.com/jiahangaeroplanduihuanuajingjicangfangkuankedongtaiduihuanbuzaizhixianxcang/",
    "source_title": "美国信用卡指南"
   }
  ],
@@ -21881,6 +21881,31 @@
     {
      "url": "https://www.uscreditcardguide.com/bilt-points/",
      "title": "Bilt Points 简介：能转点给Hyatt/AS/JL/UA等的点数系统【2026.12 更新：新增转点伙伴 Lufthansa 1:1】",
+     "accessed": "2026-12-13"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261213_2",
+   "kind": "valuation",
+   "title": "Aeroplan 兑换 UA 非 X 舱开始动态定价，伙伴兑换的动态定价趋势在扩大",
+   "summary": "2026-12-01 起，Aeroplan 兑换 UA 经济舱不再只限 X 舱 saver，X 舱没了可改用动态定价的 G/K/W 等非免票舱位，积分随余座和票价浮动。作者认为动态定价正从自家兑换渗透到伙伴兑换，UA 的 PlusPoints 升舱也将从 2027 年 2 月起改为动态定价。原有 X 舱和 I 舱的固定表格兑换未受影响。",
+   "implication": "Aeroplan 积分在短途 UA 接驳上多了一个可用选项，但动态价格可能很贵，出票前要和现金票比每分值。纯 UA 行程尚未开放，不要指望它来兑换。持有 Aeroplan 卡的人应留意伙伴兑换的动态定价趋势，减少对固定表格兑换的依赖。",
+   "action": "info",
+   "cards": [
+    "chase_aeroplan"
+   ],
+   "confidence": "confirmed",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-13",
+   "updated": "2026-12-13",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/jiahangaeroplanduihuanuajingjicangfangkuankedongtaiduihuanbuzaizhixianxcang/",
+     "title": "加航Aeroplan兑换UA经济舱放宽：可动态兑换不再只限X舱",
      "accessed": "2026-12-13"
     }
    ],
