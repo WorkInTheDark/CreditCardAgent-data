@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T04:30:04Z",
- "content_hash": "b9e8de99f7e35944",
+ "generated_at": "2026-12-15T10:54:46Z",
+ "content_hash": "7dfa1dbd19e5a9ff",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -20043,33 +20043,33 @@
    ],
    "last_verified": "2026-12-08",
    "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261215_1",
+   "title": "Amazon 购买 $100 实体 Visa 礼卡（面值 $100，免手续费）",
+   "category": "manufactured_spend",
+   "description": "在 Amazon 以 $100 购买一张面值 $100 的实体 Visa 礼卡，文章称 $5.95 购买手续费免除。用信用卡付款，可以把有 Amazon 类别加成的卡上的消费转成可当现金使用的 Visa 礼卡。文章的判断是：如果你有 Amazon 类别奖励，这笔交易划算；文章提示每单至少限购 1 张，具体限购数量未写明。适合有 Amazon 类别加成卡、想把消费转成通用礼卡的人。成本基本为零，主要收益来自卡片本身的 Amazon 类别奖励。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "medium",
+   "risk_notes": "文章没有说明发卡行对这类礼卡购买的编码和奖励处理方式，也没有说明限购的确切数量。用之前应先确认自己那张卡是否对这笔消费给 Amazon 类别奖励，以及是否会被当作非正常消费。",
+   "applicable_cards": [],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-15",
+   "expires": null,
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/amazon-prime-100-physical-visa-card-for-100/",
+     "title": "Amazon Prime: $100 Physical Visa Card For $100",
+     "accessed": "2026-12-15"
+    }
+   ],
+   "last_verified": "2026-12-15",
+   "updated_by": "bot"
   }
  ],
  "changelog": [
-  {
-   "date": "2026-11-19",
-   "kind": "insight_new",
-   "title": "Resy Rewards 计划将扩展到更多城市和 Tock 场馆（已确认）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/american-express-resy-rolling-out-resy-rewards-4x-membership-rewards-on-purchases/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "insight_update",
-   "title": "「IHG Premier Select 210,000 点 11-18 截止，同时 Chase 有 IHG 80% 转点奖励」不再适用：IHG Premier Select 的 210,000 点 offer 已于 2026-11-18 截止，11-16 已降到 200,000 点，数据里现在没有这张卡的 offer，原建议不再适用。",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/chase-launches-new-premium-ihg-card-ihg-premier-select-350-annual-fee/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "insight_update",
-   "title": "「万豪卡当前 offer 低于 3 月高点，Chase Boundless 有过 200,000 点」有更新",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
-   "source_title": "AI 每周回顾"
-  },
   {
    "date": "2026-11-19",
    "kind": "insight_update",
@@ -20685,6 +20685,30 @@
    "card_id": "chase_aeroplan",
    "source_url": "https://www.uscreditcardguide.com/jiahangaeroplanduihuanuajingjicangfangkuankedongtaiduihuanbuzaizhixianxcang/",
    "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "insight_new",
+   "title": "传闻 Chase 测试高端 Hyatt 卡（年费 $650），目前只是问卷阶段（传闻）",
+   "card_id": "chase_world_of_hyatt",
+   "source_url": "https://www.doctorofcredit.com/rumor-chase-sends-out-survey-regarding-premium-hyatt-card/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "insight_new",
+   "title": "西南航空伴飞权益的申请截止日已于 12/14 过去，2027 年新申请的卡拿不到 2027–2028 伴飞（已确认）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/should-i-apply-for-the-southwest-credit-card-now/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "technique_new",
+   "title": "Amazon 购买 $100 实体 Visa 礼卡（面值 $100，免手续费）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/amazon-prime-100-physical-visa-card-for-100/",
+   "source_title": "Doctor of Credit"
   }
  ],
  "insights": [
@@ -20739,10 +20763,10 @@
    ],
    "confidence": "confirmed",
    "expect_by": "2026-12-14",
-   "status": "open",
+   "status": "expired",
    "resolved_reason": null,
    "first_seen": "2026-11-12",
-   "updated": "2026-12-11",
+   "updated": "2026-12-15",
    "sources": [
     {
      "url": "https://www.uscreditcardguide.com/chase-southwest-plus/",
@@ -21268,10 +21292,10 @@
    ],
    "confidence": "likely",
    "expect_by": "2026-11-30",
-   "status": "open",
+   "status": "expired",
    "resolved_reason": null,
    "first_seen": "2026-11-24",
-   "updated": "2026-11-24",
+   "updated": "2026-12-15",
    "sources": [
     {
      "url": "https://www.uscreditcardguide.com/prevent-aeroplan-from-expiration/",
@@ -21907,6 +21931,58 @@
      "url": "https://www.uscreditcardguide.com/jiahangaeroplanduihuanuajingjicangfangkuankedongtaiduihuanbuzaizhixianxcang/",
      "title": "加航Aeroplan兑换UA经济舱放宽：可动态兑换不再只限X舱",
      "accessed": "2026-12-13"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261215_1",
+   "kind": "card_refresh",
+   "title": "传闻 Chase 测试高端 Hyatt 卡（年费 $650），目前只是问卷阶段",
+   "summary": "据称一位论坛用户收到了 Chase 关于高端 Hyatt 信用卡的问卷，问卷中列出年费 $650、酒店消费 10x、Peloton 10x 等设定。作者称只有这一位用户收到，且 2023 年也有过类似问卷但没有下文。",
+   "implication": "这只是未经证实的传闻，不能当作已确定的新卡。现在不必为此改变申请计划；如果你在考虑 World of Hyatt 卡，可以继续按现有 offer 判断，等 Chase 或 Hyatt 正式公布后再重新评估。",
+   "action": "info",
+   "cards": [
+    "chase_world_of_hyatt"
+   ],
+   "confidence": "rumor",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-15",
+   "updated": "2026-12-15",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/rumor-chase-sends-out-survey-regarding-premium-hyatt-card/",
+     "title": "[Rumor] Chase Sends Out Survey Regarding Premium Hyatt Card",
+     "accessed": "2026-12-15"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261215_2",
+   "kind": "rule_change",
+   "title": "西南航空伴飞权益的申请截止日已于 12/14 过去，2027 年新申请的卡拿不到 2027–2028 伴飞",
+   "summary": "西南航空更新条款：12/14/26 前申请的开卡奖励积分可计入伴飞资格，即使批核晚于此日期也算。伴飞只在 12/31/27 前有效，不到 2028 年底。Chase 西南卡 80k–90k 的开卡奖励也在 12/14 结束。",
+   "implication": "12/15 起申请西南卡，开卡积分不计入伴飞，只能拿到 2027 年内剩余时间的伴飞（作者认为价值已明显下降）。想要 2026 年底和 2027 年伴飞的人已经错过窗口；其他人不必为伴飞仓促申请。",
+   "action": "info",
+   "cards": [
+    "chase_southwest_plus",
+    "chase_southwest_premier",
+    "chase_southwest_priority"
+   ],
+   "confidence": "confirmed",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-15",
+   "updated": "2026-12-15",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/should-i-apply-for-the-southwest-credit-card-now/",
+     "title": "(Update) Should I Apply For The Southwest Credit Card Now? [Last Day To Apply]",
+     "accessed": "2026-12-15"
     }
    ],
    "updated_by": "bot"
