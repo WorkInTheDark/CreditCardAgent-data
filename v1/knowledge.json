@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T10:54:46Z",
- "content_hash": "7dfa1dbd19e5a9ff",
+ "generated_at": "2026-12-16T06:41:55Z",
+ "content_hash": "99e01d94e7d666bc",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -20067,41 +20067,93 @@
    ],
    "last_verified": "2026-12-15",
    "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261216_1",
+   "title": "Chase Freedom Flex 2027 年第二季度 5% 类别：加油站、电动车充电、公共交通、现场娱乐",
+   "category": "credit_usage",
+   "description": "2027 年 4–6 月，Chase Freedom Flex 的季度 5% 类别为加油站、电动车充电、公共交通和现场娱乐，按季度消费时直接刷这张卡即可，不需要额外激活。加油站有时会把旁边的便利店编码为加油站，结果不确定；公共交通的具体口径文章也不确定，一般包括火车、公交、地铁等。文章作者认为加油类别有消费上限，且整体类别价值一般，所以更适合已经有固定加油、充电或观演需求的人。收益按 5% 计算，成本只是正常的消费本身，没有年费或激活费。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "low",
+   "risk_notes": "类别编码可能因商户而异，便利店、停车场或其他商户可能不计入类别；公共交通的覆盖范围不明确；加油可能存在消费上限，超过部分按普通 1% 计算。",
+   "applicable_cards": [
+    "chase_freedom_flex"
+   ],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-16",
+   "expires": null,
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/chase-freedom-5-categories-for-q2-2027-gas-stations-ev-transit-entertainment/",
+     "title": "Chase Freedom 5% Categories for Q2 2027: Gas Stations, EV, Transit, Entertainment",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "last_verified": "2026-12-16",
+   "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261216_2",
+   "title": "Walmart.com 银行优惠：5%/10% 返现（最高 $8，至 12/20）",
+   "category": "offers",
+   "description": "在银行的 Offers 页面激活 U.S. Bank 或 Wells Fargo 的 Walmart.com 优惠，然后在 walmart.com 或 App 上下单付款，可拿 5% 或 10% 返现，封顶 $8。付款需在优惠截止日前完成。门槛和限制：仅限 walmart.com 线上和 App 订单，不含门店、加油、药房、超市取货和配送，不含礼品卡，不能用第三方支付或先买后付。Wells Fargo 的优惠加入后 3 天内会过期，U.S. Bank 的按文章说法可用到 12/20。适合本来就要在 Walmart.com 买东西的人，费用为零。能否看到优惠取决于账户，文章没有说明是否定向。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "low",
+   "risk_notes": "优惠只在特定银行账户的 Offers 中出现，不一定每人都有。Wells Fargo 版本加入后 3 天内过期，需要尽快下单。若用了第三方支付、礼品卡或门店购买，返现可能不生效。文章是编辑转载的限时信息，以银行 app 显示为准。",
+   "applicable_cards": [
+    "us_bank_altitude_connect",
+    "wells_fargo_active_cash",
+    "wells_fargo_autograph_journey"
+   ],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-16",
+   "expires": "2026-12-20",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/chase-offers-walmart-com-get-5-cashback-max-7-50/",
+     "title": "U.S. Bank Offer: Walmart.com, Get 5%-10% Cashback (Max $8 Cashback)",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "last_verified": "2026-12-16",
+   "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261216_3",
+   "title": "Marriott 酒店卡绑优惠 10% 返现（Chase/Citi/BofA 等 Offer，到 12/31）",
+   "category": "offers",
+   "description": "在 Chase Offers、BofA Amerideals 等卡绑优惠中领取 Marriott 返现 Offer（标题所示为 Citi Offer 版本），在 Marriott 多个品牌酒店消费满 $100 即返 10%。建议只在最后结账时使用，以免预授权占用优惠额度。部分人看到的版本封顶 $80，标题版本封顶 $30，入住前先在 app 里核对自己账户的具体条件。该优惠为定向，需账户内能看到才能用，有效期到 2026-12-31。",
+   "cost_percent": 0,
+   "status": "working",
+   "risk": "low",
+   "risk_notes": "优惠是定向的，只有部分账户能看到；封顶金额因版本而异（$30 或 $80）。若在预授权后又取消订单，可能占用优惠额度导致无法再用，因此建议在最终结账时才使用。",
+   "applicable_cards": [
+    "amex_marriott_bevy",
+    "amex_marriott_brilliant",
+    "chase_marriott_bold",
+    "chase_marriott_boundless",
+    "chase_ritz_carlton"
+   ],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-16",
+   "expires": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/targeted-chase-offers-save-15-on-marriott-hotels-max-85-savings/",
+     "title": "[Targeted] Citi Offers: Save 10%/$30 At Marriott Hotels",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "last_verified": "2026-12-16",
+   "updated_by": "bot"
   }
  ],
  "changelog": [
-  {
-   "date": "2026-11-19",
-   "kind": "insight_update",
-   "title": "「Chase UR 新增 Qantas 和国泰两个 1:1 转点伙伴」不再适用：内容与 ins_20261118_2 重复：国泰和澳航转点已确认，作者对转点奖励的猜测没有数据支持。",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/wings-of-the-points-points-transfer-chart-amex-chase-citi-spg-marriott/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "insight_new",
-   "title": "Delta Gold 的 offer 降到 50,000，不急的话先等（很可能）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "insight_new",
-   "title": "BoA Unlimited Cash 从 $250 降到 $200，官网信息仍有冲突（传闻）",
-   "card_id": "boa_unlimited_cash",
-   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "technique_new",
-   "title": "Bilt 12.1 JetBlue Mosaic 90 天会籍挑战",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/bilt-rent-day/",
-   "source_title": "美国信用卡指南"
-  },
   {
    "date": "2026-11-23",
    "kind": "technique_new",
@@ -20708,6 +20760,38 @@
    "title": "Amazon 购买 $100 实体 Visa 礼卡（面值 $100，免手续费）",
    "card_id": null,
    "source_url": "https://www.doctorofcredit.com/amazon-prime-100-physical-visa-card-for-100/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "technique_new",
+   "title": "Chase Freedom Flex 2027 年第二季度 5% 类别：加油站、电动车充电、公共交通、现场娱乐",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/chase-freedom-5-categories-for-q2-2027-gas-stations-ev-transit-entertainment/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "insight_new",
+   "title": "Chase 提前三个月公布下一季度 Freedom 5% 类别（已确认）",
+   "card_id": "chase_freedom_flex",
+   "source_url": "https://www.doctorofcredit.com/chase-freedom-5-categories-for-q2-2027-gas-stations-ev-transit-entertainment/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "technique_new",
+   "title": "Walmart.com 银行优惠：5%/10% 返现（最高 $8，至 12/20）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/chase-offers-walmart-com-get-5-cashback-max-7-50/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "technique_new",
+   "title": "Marriott 酒店卡绑优惠 10% 返现（Chase/Citi/BofA 等 Offer，到 12/31）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/targeted-chase-offers-save-15-on-marriott-hotels-max-85-savings/",
    "source_title": "Doctor of Credit"
   }
  ],
@@ -21983,6 +22067,31 @@
      "url": "https://www.doctorofcredit.com/should-i-apply-for-the-southwest-credit-card-now/",
      "title": "(Update) Should I Apply For The Southwest Credit Card Now? [Last Day To Apply]",
      "accessed": "2026-12-15"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261216_1",
+   "kind": "issuer_behavior",
+   "title": "Chase 提前三个月公布下一季度 Freedom 5% 类别",
+   "summary": "Chase 现在会在当前季度类别生效的同一份新闻稿中，公布三个月后的下一季度类别。",
+   "implication": "可以提前三个月看到 Freedom 下一季度的 5% 类别，据此安排加油、充电、交通或观演等大额消费的时间，不必临时追着类别跑。",
+   "action": "info",
+   "cards": [
+    "chase_freedom_flex"
+   ],
+   "confidence": "confirmed",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/chase-freedom-5-categories-for-q2-2027-gas-stations-ev-transit-entertainment/",
+     "title": "Chase Freedom 5% Categories for Q2 2027: Gas Stations, EV, Transit, Entertainment",
+     "accessed": "2026-12-16"
     }
    ],
    "updated_by": "bot"
