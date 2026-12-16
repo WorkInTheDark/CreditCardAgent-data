@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T06:41:55Z",
- "content_hash": "99e01d94e7d666bc",
+ "generated_at": "2026-12-16T21:52:08Z",
+ "content_hash": "ab1a85a7bc5ef73d",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -16578,6 +16578,28 @@
    "source_url": "https://www.uscreditcardguide.com/citi-costco/",
    "notes": "",
    "updated_by": "bot"
+  },
+  {
+   "id": "capital_one_venture_2026-12_75k",
+   "card_id": "capital_one_venture",
+   "card_name": "Capital One Venture Rewards Credit Card",
+   "issuer": "capital_one",
+   "bonus_amount": 75000,
+   "bonus_currency": "capital_one_miles",
+   "bonus_description": "75,000 Capital One 里程",
+   "min_spend": 4000,
+   "spend_months": 3,
+   "channel": "public",
+   "is_all_time_high": false,
+   "is_elevated": false,
+   "typical_amount": 75000,
+   "expires": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "estimated_value_usd": 1200,
+   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
+   "notes": "",
+   "updated_by": "bot"
   }
  ],
  "offer_history": [
@@ -17076,9 +17098,17 @@
    "bonus_currency": "cash",
    "note": "史高",
    "source_url": "https://www.uscreditcardguide.com/citi-costco/"
+  },
+  {
+   "card_id": "capital_one_venture",
+   "date": "2026-12-16",
+   "bonus_amount": 75000,
+   "bonus_currency": "capital_one_miles",
+   "note": "",
+   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/"
   }
  ],
- "offers_updated": "2026-12-13",
+ "offers_updated": "2026-12-16",
  "currencies": [
   {
    "id": "chase_ur",
@@ -19883,7 +19913,7 @@
    "id": "auto_20261202_1",
    "title": "Citi Strata Elite 经 Rakuten 申请加赠 $300，并跨年 triple dip 福利",
    "category": "portal_stacking",
-   "description": "通过 Rakuten 链接申请 Citi Strata Elite，可额外拿到 $300 现金或 Bilt 积分（以 Rakuten 实际显示为准，作者提到可能只有 $225），与 75,000 ThankYou 点的开卡奖励叠加。若在 Rakuten 上通过 Membership Rewards 积分赚取，则看不到该加赠。跨年时，同一年费内可能拿到三次 $200 Splurge、三次 $300 酒店减免和 12 张 Admirals Club 通行证（3×4），以及四次 Blacklane 专车 $100，前提是在不同自然年内安排申请与年费入账时间。年费 $595，本身成本高，需按福利使用率计算是否划算。\n（12/7 更新：Rakuten 对 Citi Strata Elite 的加赠降到 $200（原为 $300），作者称仅为其个人账户所见；跨年 triple stack 机会仍在。）",
+   "description": "通过 Rakuten 链接申请 Citi Strata Elite，可额外拿到 $300 现金或 Bilt 积分（以 Rakuten 实际显示为准，作者提到可能只有 $225），与 75,000 ThankYou 点的开卡奖励叠加。若在 Rakuten 上通过 Membership Rewards 积分赚取，则看不到该加赠。跨年时，同一年费内可能拿到三次 $200 Splurge、三次 $300 酒店减免和 12 张 Admirals Club 通行证（3×4），以及四次 Blacklane 专车 $100，前提是在不同自然年内安排申请与年费入账时间。年费 $595，本身成本高，需按福利使用率计算是否划算。\n（12/7 更新：Rakuten 对 Citi Strata Elite 的加赠降到 $200（原为 $300），作者称仅为其个人账户所见；跨年 triple stack 机会仍在。）\n（12/16 更新：2026-12-16 起，经 Rakuten 申请 Citi Strata Elite 的加赠为 $300，与历史新高持平。原文注明返现比例因人而异，且对 Rakuten 账户赚 MR 积分的人无效。）",
    "cost_percent": null,
    "status": "working",
    "risk": "medium",
@@ -19905,9 +19935,14 @@
      "url": "https://www.doctorofcredit.com/best-posts-last-week-virgin-red-75k-offer-triple-stack-citi-strata-elite-year-end-checklist-more/",
      "title": "Best Posts Last Week: Virgin Red 75k Offer, Triple Stack Citi Strata Elite, Year End Checklist & More",
      "accessed": "2026-12-07"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
+     "title": "Rakuten Adds More Citi Cards To Portal (Up To $300)",
+     "accessed": "2026-12-16"
     }
    ],
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-16",
    "updated_by": "bot"
   },
   {
@@ -20151,33 +20186,36 @@
    ],
    "last_verified": "2026-12-16",
    "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261216_4",
+   "title": "Capital One Offers：CVS 21%、Walgreens 10% 门店返现（至 12/23）",
+   "category": "offers",
+   "description": "在 Capital One 账户的 Offers 页面激活对应优惠，然后到门店用绑定的 Capital One 卡消费，即可获得返现。12/16 更新：CVS 门店 21%、Walgreens 门店 10%、7-Eleven 与 McDonald's 门店 10%，另有 Nordstrom 门店满 $200 减 $50；均需在 12/23 前使用。原文没有写明 12/16 版各优惠的单笔和总额上限；此前 18% CVS 版的条款是每笔最多 $20 返现、每 30 天总计最多 $250，是否沿用需在激活页核实。文章提到有人用这类优惠买礼卡后返现，但原文也说条款可能排除礼卡和处方药，不要默认可以这样操作。适合已持有 Capital One 卡、且近期会在这些门店消费的人。返现成本为零，属于消费返现。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "medium",
+   "risk_notes": "优惠条款可能排除礼卡、处方药等品类，买礼卡可能拿不到返现；门店 offer 的单笔和累计上限需要以激活页为准；优惠可能随时被撤回或只对部分账户显示。",
+   "applicable_cards": [
+    "capital_one_venture_x",
+    "capital_one_venture"
+   ],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-16",
+   "expires": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/capital-one-offers-18-back-at-cvs-10-back-at-walgreens/",
+     "title": "Capital One Offers: 10%-21% Back at Popular Stores (CVS, Walgreens, McDonald’s, 7-Eleven & More)",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "last_verified": "2026-12-16",
+   "updated_by": "bot"
   }
  ],
  "changelog": [
-  {
-   "date": "2026-11-23",
-   "kind": "technique_new",
-   "title": "Altitude Connect 免费 GigSky 5GB eSIM：11/30 前领取",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/u-s-bank-adding-new-benefits-to-altitude-connect-card-with-gigsky-mobile-data-in-125-countries/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "insight_new",
-   "title": "BoA 会员加成调整：老卡可保留到 2027–2028，新卡直接按低档（很可能）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/existing-bank-of-america-relationship-customers-will-keep-status-longer-than-expected-into-2028-for-some/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "insight_new",
-   "title": "Aeroplan 积分 18 个月过期规则 2026-11-30 起恢复（很可能）",
-   "card_id": "chase_aeroplan",
-   "source_url": "https://www.uscreditcardguide.com/prevent-aeroplan-from-expiration/",
-   "source_title": "美国信用卡指南"
-  },
   {
    "date": "2026-11-25",
    "kind": "offer_update",
@@ -20792,6 +20830,30 @@
    "title": "Marriott 酒店卡绑优惠 10% 返现（Chase/Citi/BofA 等 Offer，到 12/31）",
    "card_id": null,
    "source_url": "https://www.doctorofcredit.com/targeted-chase-offers-save-15-on-marriott-hotels-max-85-savings/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "technique_update",
+   "title": "「Citi Strata Elite 经 Rakuten 申请加赠 $300，并跨年 triple dip 福利」：2026-12-16 起，经 Rakuten 申请 Citi Strata Elite 的加赠为 $300，与历史新高持平。原文注明返现比例因人而异，且对 Rakuten 账户赚 MR 积分的人无效。",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "offer_new",
+   "title": "Capital One Venture Rewards Credit Card：75,000 Capital One 里程",
+   "card_id": "capital_one_venture",
+   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "technique_new",
+   "title": "Capital One Offers：CVS 21%、Walgreens 10% 门店返现（至 12/23）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/capital-one-offers-18-back-at-cvs-10-back-at-walgreens/",
    "source_title": "Doctor of Credit"
   }
  ],
