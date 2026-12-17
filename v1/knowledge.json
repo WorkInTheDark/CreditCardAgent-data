@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T21:52:08Z",
- "content_hash": "ab1a85a7bc5ef73d",
+ "generated_at": "2026-12-17T18:32:58Z",
+ "content_hash": "a9a3482d5b6df8fd",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -20217,38 +20217,6 @@
  ],
  "changelog": [
   {
-   "date": "2026-11-25",
-   "kind": "offer_update",
-   "title": "Southwest Rapid Rewards Plus Credit Card 的 80,000 西南航空点数 offer 截止日更新为 2026-12-14",
-   "card_id": "chase_southwest_plus",
-   "source_url": "https://www.doctorofcredit.com/chase-southwest-personal-cards-80000-90000-points-signup-bonus-2/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-25",
-   "kind": "offer_update",
-   "title": "Southwest Rapid Rewards Premier Credit Card 的 85,000 西南航空点数 offer 截止日更新为 2026-12-14",
-   "card_id": "chase_southwest_premier",
-   "source_url": "https://www.doctorofcredit.com/chase-southwest-personal-cards-80000-90000-points-signup-bonus-2/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-25",
-   "kind": "offer_update",
-   "title": "Southwest Rapid Rewards Priority Credit Card 的 90,000 西南航空点数 offer 截止日更新为 2026-12-14",
-   "card_id": "chase_southwest_priority",
-   "source_url": "https://www.doctorofcredit.com/chase-southwest-personal-cards-80000-90000-points-signup-bonus-2/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "technique_new",
-   "title": "Chase Marriott 卡：11/30 前注册，消费满 $500 返 $50 万豪礼卡",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/ymmv-chase-marriott-bonvoy-cards-spend-500-get-50-egiftcard/",
-   "source_title": "Doctor of Credit"
-  },
-  {
    "date": "2026-11-26",
    "kind": "insight_new",
    "title": "Rakuten 对 Citi 卡的加赠额在持续上调，作者建议等到更高再申请（很可能）",
@@ -20855,6 +20823,38 @@
    "card_id": null,
    "source_url": "https://www.doctorofcredit.com/capital-one-offers-18-back-at-cvs-10-back-at-walgreens/",
    "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "insight_new",
+   "title": "2027-05-04 起 Citi AA 卡持有人可获得 Silverbird 等级（每刀 6 倍），非精英白板买票里程减半（已确认）",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/meihangaa-2027huiyuandiaozhengxinzengsilverbirddengjibaojimenkanxiaofushangzhangbaibanjifenleijiai/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "insight_new",
+   "title": "AA 白金及以上等级 2027 年保级/升级门槛上调（金卡不变）（已确认）",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/meihangaa-2027huiyuandiaozhengxinzengsilverbirddengjibaojimenkanxiaofushangzhangbaibanjifenleijiai/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "insight_new",
+   "title": "Uber 正在与银行洽谈推出新的 Uber 联名信用卡（仅限 Uber One 会员）（传闻）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/uber-planning-on-launching-new-credit-card/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "insight_new",
+   "title": "United PlusPoints 升舱 2027 年 2 月起改为动态定价（很可能）",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/jiahangaeroplanduihuanuajingjicangfangkuankedongtaiduihuanbuzaizhixianxcang/",
+   "source_title": "美国信用卡指南"
   }
  ],
  "insights": [
@@ -22154,6 +22154,107 @@
      "url": "https://www.doctorofcredit.com/chase-freedom-5-categories-for-q2-2027-gas-stations-ev-transit-entertainment/",
      "title": "Chase Freedom 5% Categories for Q2 2027: Gas Stations, EV, Transit, Entertainment",
      "accessed": "2026-12-16"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261217_1",
+   "kind": "rule_change",
+   "title": "2027-05-04 起 Citi AA 卡持有人可获得 Silverbird 等级（每刀 6 倍），非精英白板买票里程减半",
+   "summary": "AA 公布 2027 年会员调整：2027-02-16 起购买、2027-05-04 起出行的机票，白板会员每刀只赚 3 倍里程（原 5 倍）。新增 Silverbird 等级，2027-05-04 上线，持任一 Citi AA 联名卡主卡即可获得，每刀 6 倍。",
+   "implication": "没有精英身份又不打算攒 1 万 LP 的人，2027 年起 AA 机票里程明显变少，持有 Citi AA 卡的收益相对更高。2027-02-16 前购买的机票仍按老表（5 倍）。计划 2027 年下半年后乘坐 AA 的人，可以考虑提前办 Citi AA 卡。",
+   "action": "apply_soon",
+   "cards": [
+    "citi_aadvantage_platinum_select",
+    "citi_aadvantage_globe",
+    "citi_aadvantage_executive"
+   ],
+   "confidence": "confirmed",
+   "expect_by": "2027-05-04",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-17",
+   "updated": "2026-12-17",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/meihangaa-2027huiyuandiaozhengxinzengsilverbirddengjibaojimenkanxiaofushangzhangbaibanjifenleijiai/",
+     "title": "美航AA 2027会员调整：新增Silverbird等级，保级门槛小幅上涨，白板积分累积变弱",
+     "accessed": "2026-12-17"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261217_2",
+   "kind": "rule_change",
+   "title": "AA 白金及以上等级 2027 年保级/升级门槛上调（金卡不变）",
+   "summary": "AA 2027 年度门槛：Gold 40,000 LP 不变，Platinum 由 75,000 涨到 80,000 LP，Platinum Pro 由 125,000 涨到 140,000 LP，Executive Platinum 由 200,000 涨到 225,000 LP。",
+   "implication": "想靠刷卡或飞行达到白金及以上的人，2027 年需要攒的 LP 比 2026 年多。若主要目标是白金以上而不是 Gold，应提早规划，并计算刷卡 LP 是否够用。",
+   "action": "info",
+   "cards": [],
+   "confidence": "confirmed",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-17",
+   "updated": "2026-12-17",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/meihangaa-2027huiyuandiaozhengxinzengsilverbirddengjibaojimenkanxiaofushangzhangbaibanjifenleijiai/",
+     "title": "美航AA 2027会员调整：新增Silverbird等级，保级门槛小幅上涨，白板积分累积变弱",
+     "accessed": "2026-12-17"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261217_3",
+   "kind": "other",
+   "title": "Uber 正在与银行洽谈推出新的 Uber 联名信用卡（仅限 Uber One 会员）",
+   "summary": "据 WSJ 看到的文件，Uber 正与银行洽谈新的 Uber 信用卡，只面向 Uber One 会员，返现形式为 Uber Cash 和�somewhat 乘车、外卖、租车及酒店消费的奖励。目前接触的机构包括 Synchrony、Capital One 和 Cardless，尚无定论。",
+   "implication": "卡片、奖励和上线时间都未确定，知识库里也没有 Uber 卡，目前不需要为此等待或改变申请计划，关注后续官方公布即可。",
+   "action": "info",
+   "cards": [],
+   "confidence": "rumor",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-17",
+   "updated": "2026-12-17",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/uber-planning-on-launching-new-credit-card/",
+     "title": "Uber Planning On Launching New Credit Card",
+     "accessed": "2026-12-17"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261217_4",
+   "kind": "valuation",
+   "title": "United PlusPoints 升舱 2027 年 2 月起改为动态定价",
+   "summary": "文章称美联航已宣布 PlusPoints 升舱从 2027 年 2 月起改成动态定价。这与 Aeroplan 兑换 UA 非 X 舱的动态定价趋势一致，伙伴兑换的动态定价正在扩大。",
+   "implication": "持有 United 系列卡的人如果打算用 PlusPoints 升舱，2027 年 2 月前升舱成本可能更划算，之后要按余座和需求浮动计算。文章来自二手转述，具体以 United 官方公告为准。",
+   "action": "info",
+   "cards": [
+    "chase_united_explorer",
+    "chase_united_quest",
+    "chase_united_club",
+    "chase_united_gateway"
+   ],
+   "confidence": "likely",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-17",
+   "updated": "2026-12-17",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/jiahangaeroplanduihuanuajingjicangfangkuankedongtaiduihuanbuzaizhixianxcang/",
+     "title": "加航Aeroplan兑换UA经济舱放宽：可动态兑换不再只限X舱",
+     "accessed": "2026-12-17"
     }
    ],
    "updated_by": "bot"
