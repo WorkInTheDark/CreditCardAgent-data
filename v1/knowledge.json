@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T18:32:58Z",
- "content_hash": "a9a3482d5b6df8fd",
+ "generated_at": "2026-12-18T18:14:21Z",
+ "content_hash": "4dfadeda10869c1e",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -18833,7 +18833,7 @@
    "id": "bilt_rent_flexible_cash_deadline",
    "title": "Bilt 付房租：12/31 前决定是否保留 4% Bilt Cash 模式；Bilt→Hyatt 1:1 只到年底",
    "category": "bill_pay",
-   "description": "Bilt 2.0（Blue/Obsidian/Palladium）付房租/房贷无手续费，两种模式：① Housing-Only：按当期非房租消费占房租的比例，房租最高 1.25x；② Flexible Bilt Cash：日常消费返 4% Bilt Cash，房租本身不给分，可用 $3 Bilt Cash 换 100 点（上限=房租金额）。2026-10-27 Bilt 宣布：2027 起新卡只有 Housing-Only；老卡人想保留 Flexible 要在 2026-12-31 前在 App「Manage card > Bonus rewards > Moving to > Flexible Bilt Cash」手动选（DoC；另有说法是到卡周年日前一天，按早的做）。2027 起切到 Housing 就不能再切回。Bilt Cash 现在获得后滚动 12 个月有效。另：Bilt 转 Hyatt 2027-01-01 起从 1:1 变 4:3，有明确 Hyatt 计划的点数年底前转。\n（12/3 更新：Bilt Cash 不再于 12/31 过期，改为滚动一年有效；但 12/31 前仍需手动选择是否保留旧版 Flexible Bilt Cash 选项）",
+   "description": "Bilt 2.0（Blue/Obsidian/Palladium）付房租/房贷无手续费，两种模式：① Housing-Only：按当期非房租消费占房租的比例，房租最高 1.25x；② Flexible Bilt Cash：日常消费返 4% Bilt Cash，房租本身不给分，可用 $3 Bilt Cash 换 100 点（上限=房租金额）。2026-10-27 Bilt 宣布：2027 起新卡只有 Housing-Only；老卡人想保留 Flexible 要在 2026-12-31 前在 App「Manage card > Bonus rewards > Moving to > Flexible Bilt Cash」手动选（DoC；另有说法是到卡周年日前一天，按早的做）。2027 起切到 Housing 就不能再切回。Bilt Cash 现在获得后滚动 12 个月有效。另：Bilt 转 Hyatt 2027-01-01 起从 1:1 变 4:3，有明确 Hyatt 计划的点数年底前转。\n（12/3 更新：Bilt Cash 不再于 12/31 过期，改为滚动一年有效；但 12/31 前仍需手动选择是否保留旧版 Flexible Bilt Cash 选项）\n（12/18 更新：2027-01-01 起新开的 Bilt Blue、Obsidian、Palladium 取消日常消费攒 4% Bilt Cash，付房租只剩无手续费的选项一；2026 年开的老卡 anniversary 前可选择攒点方式为 Flexible Bilt Cash 并在 Bilt App 主动 opt out 新版福利以保留 4%，留旧版后可反悔换新版，但换新版后不可回退。）",
    "cost_percent": 0,
    "status": "working",
    "risk": "low",
@@ -18868,9 +18868,14 @@
      "url": "https://www.doctorofcredit.com/year-end-credit-card-checklist-for-2026-travel-credits-spend-reset-application-strategy-more/",
      "title": "Year-End Credit Card Checklist for 2026: Travel Credits, Spend Reset, Application Strategy & More",
      "accessed": "2026-12-03"
+    },
+    {
+     "url": "https://www.uscreditcardguide.com/bilt-xinyongka-2027-nianfuligaidong/",
+     "title": "Bilt 信用卡 2027 年福利改动",
+     "accessed": "2026-12-18"
     }
    ],
-   "last_verified": "2026-12-03",
+   "last_verified": "2026-12-18",
    "updated_by": "bot"
   },
   {
@@ -20217,102 +20222,6 @@
  ],
  "changelog": [
   {
-   "date": "2026-11-26",
-   "kind": "insight_new",
-   "title": "Rakuten 对 Citi 卡的加赠额在持续上调，作者建议等到更高再申请（很可能）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "technique_new",
-   "title": "11/27 Dollar General 买 Lowe's 礼卡 15% 折扣（可叠 Amex Offer）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/dollar-general-save-10-on-lowes-giftcards/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "insight_update",
-   "title": "「西南航空三张卡 offer 高于常规，2026-12-02 截止」有更新",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/chase-southwest-plus/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "insight_update",
-   "title": "「BoA Unlimited Cash 从 $250 降到 $200，官网信息仍有冲突」不再适用：2026-11-19 这个 200 美元的记录与官网冲突，且这条传闻没有后续新证据，不足以影响申请决定。",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "insight_new",
-   "title": "Delta 三张卡里只有 Gold 的 offer 在 11 月被下调（很可能）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "insight_new",
-   "title": "Citi AAdvantage Executive 125,000 美航里程是记录最高，不要因为一条过期消息放弃（很可能）",
-   "card_id": "citi_aadvantage_executive",
-   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "offer_new",
-   "title": "Delta SkyMiles Gold American Express Card：90,000 达美里程",
-   "card_id": "amex_delta_gold",
-   "source_url": "https://www.doctorofcredit.com/ymmv-american-express-delta-offers-up-to-75000-miles-200-statement-credit-no-lifetime-language/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "offer_new",
-   "title": "Delta SkyMiles Platinum American Express Card：100,000 达美里程",
-   "card_id": "amex_delta_platinum",
-   "source_url": "https://www.doctorofcredit.com/ymmv-american-express-delta-offers-up-to-75000-miles-200-statement-credit-no-lifetime-language/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "offer_new",
-   "title": "Delta SkyMiles Reserve American Express Card：125,000 达美里程",
-   "card_id": "amex_delta_reserve",
-   "source_url": "https://www.doctorofcredit.com/ymmv-american-express-delta-offers-up-to-75000-miles-200-statement-credit-no-lifetime-language/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "technique_new",
-   "title": "Amazon TYP 点数支付满减：20%/25%/40% off（2026.11，targeted）",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/amazon-targeted-deals/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "technique_new",
-   "title": "Dell 经 Rakuten 购物 12x 返利：年底用掉商务白金 $150 Dell 报销",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/rakuten-get-12x-on-dell/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "insight_new",
-   "title": "加航 Aeroplan 里程过期规则放宽：18 个月改为 36 个月无活动才过期（已确认）",
-   "card_id": "chase_aeroplan",
-   "source_url": "https://www.uscreditcardguide.com/prevent-aeroplan-from-expiration/",
-   "source_title": "美国信用卡指南"
-  },
-  {
    "date": "2026-11-30",
    "kind": "technique_new",
    "title": "Capital One Venture X 里程兑换部分礼品卡打 75 折（限时）",
@@ -20855,6 +20764,102 @@
    "card_id": null,
    "source_url": "https://www.uscreditcardguide.com/jiahangaeroplanduihuanuajingjicangfangkuankedongtaiduihuanbuzaizhixianxcang/",
    "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "technique_update",
+   "title": "「Bilt 付房租：12/31 前决定是否保留 4% Bilt Cash 模式；Bilt→Hyatt 1:1 只到年底」：2027-01-01 起新开的 Bilt Blue、Obsidian、Palladium 取消日常消费攒 4% Bilt Cash，付房租只剩无手续费的选项一；2026 年开的老卡 anniversary 前可选择攒点方式为 Flexible Bilt Cash 并在 Bilt App 主动 opt out 新版福利以保留 4%，留旧版后可反悔换新版，但换新版后不可回退。",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/bilt-xinyongka-2027-nianfuligaidong/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "insight_new",
+   "title": "Bilt Cash 过期规则改为按获得时间满 12 个月后的月底过期（已确认）",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/bilt-xinyongka-2027-nianfuligaidong/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "insight_new",
+   "title": "2027 年起新开 Bilt Blue、Obsidian、Palladium 不再有 4% Bilt Cash 攒点（已确认）",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/bilt-xinyongka-2027-nianfuligaidong/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "insight_update",
+   "title": "「Capital One Venture 的 75,000 offer 截止日是 2026-12-07，已过」不再适用：2026-12-16 数据显示 Capital One Venture 的 75,000 里程 offer 已重新出现，现在可以申请，「已过、没有 offer」的说法不再成立。",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "insight_update",
+   "title": "「万豪卡当前 offer 低于 3 月高点，Chase Boundless 有过 200,000 点」不再适用：Bevy 11-30 回到 150,000，Boundless 的 200,000 点 offer 已于 2026-11-11 截止，Brilliant 仍是 150,000，原来「低于 3 月高点、先等」的描述已过时。",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "insight_update",
+   "title": "「Atmos Summit 11-30 从 100,000 降到 80,000，持有人不必再等」不再适用：Atmos Summit 现在 80,000，与常规 80,000 相同，这条「持有人不必再等」没有具体申请决定可指导。",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "insight_update",
+   "title": "「Rakuten 对 Citi 卡的加赠额在持续上调，作者建议等到更高再申请」不再适用：12-07 起 Rakuten 对 Strata Premier 的加赠是 $200，12-16 起对 Strata Elite 的加赠是 $300，均为历史最高或与历史新高持平；「等到更高再申请」缺乏依据，不应再建议继续等。",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "insight_update",
+   "title": "「Chase Sapphire 推荐奖励 2027-01-07 起不再适用于已持有 Sapphire 卡的人」有更新",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/chase-to-restrict-referrals-across-chase-sapphire-products/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "insight_new",
+   "title": "Hilton 三张卡 offer 2027-01-13 截止，只剩不到一个月，Aspire 是史高（已确认）",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/amex-hilton-aspire/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "insight_new",
+   "title": "Delta 三张卡高 offer 现状：Gold 定向版 2027-01-27 截止，Reserve 公开版即为 125,000（很可能）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "insight_new",
+   "title": "Citi Costco 75 美元返现是史高，2027-01-05 截止（已确认）",
+   "card_id": "citi_costco_anywhere",
+   "source_url": "https://www.uscreditcardguide.com/citi-costco/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "insight_new",
+   "title": "Chase Aeroplan 福利 2026-12-31 后取消，续费前评估是否留卡（很可能）",
+   "card_id": "chase_aeroplan",
+   "source_url": "https://media.chase.com/news/the-chase-air-canada-aeroplan-credit-card-refresh",
+   "source_title": "AI 每周回顾"
   }
  ],
  "insights": [
@@ -20992,10 +20997,10 @@
    ],
    "confidence": "likely",
    "expect_by": null,
-   "status": "open",
-   "resolved_reason": null,
+   "status": "resolved",
+   "resolved_reason": "Bevy 11-30 回到 150,000，Boundless 的 200,000 点 offer 已于 2026-11-11 截止，Brilliant 仍是 150,000，原来「低于 3 月高点、先等」的描述已过时。",
    "first_seen": "2026-11-12",
-   "updated": "2026-12-11",
+   "updated": "2026-12-18",
    "sources": [
     {
      "url": "https://www.uscreditcardguide.com/amex-marriott-bonvoy-bevy/",
@@ -21465,10 +21470,10 @@
    ],
    "confidence": "likely",
    "expect_by": null,
-   "status": "open",
-   "resolved_reason": null,
+   "status": "resolved",
+   "resolved_reason": "12-07 起 Rakuten 对 Strata Premier 的加赠是 $200，12-16 起对 Strata Elite 的加赠是 $300，均为历史最高或与历史新高持平；「等到更高再申请」缺乏依据，不应再建议继续等。",
    "first_seen": "2026-11-26",
-   "updated": "2026-11-26",
+   "updated": "2026-12-18",
    "sources": [
     {
      "url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
@@ -21640,10 +21645,10 @@
    ],
    "confidence": "likely",
    "expect_by": null,
-   "status": "open",
-   "resolved_reason": null,
+   "status": "resolved",
+   "resolved_reason": "Atmos Summit 现在 80,000，与常规 80,000 相同，这条「持有人不必再等」没有具体申请决定可指导。",
    "first_seen": "2026-12-03",
-   "updated": "2026-12-03",
+   "updated": "2026-12-18",
    "sources": [
     {
      "url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
@@ -21750,7 +21755,7 @@
    "kind": "rule_change",
    "title": "Chase Sapphire 推荐奖励 2027-01-07 起不再适用于已持有 Sapphire 卡的人",
    "summary": "Chase 更新了 Sapphire 系列推荐页面：2027-01-07 起，被推荐人已有 Sapphire 卡（Preferred、Vista 或 Reserve）时，推荐人不再获得推荐奖励，奖励只给新开 Sapphire 卡的人。",
-   "implication": "想靠推荐拿 UR 点的人，要在 2027-01-07 前完成推荐。被推荐人若已持有任何 Sapphire 卡，推荐奖励就拿不到了，推荐前先确认对方的 Sapphire 持卡情况。",
+   "implication": "Chase 的 Sapphire 推荐奖励在 2027-01-07 前才有效，打算让朋友或自己通过推荐开 Sapphire 的，要在这个日期前完成。",
    "action": "apply_soon",
    "cards": [
     "chase_sapphire_preferred",
@@ -21761,7 +21766,7 @@
    "status": "open",
    "resolved_reason": null,
    "first_seen": "2026-12-07",
-   "updated": "2026-12-07",
+   "updated": "2026-12-18",
    "sources": [
     {
      "url": "https://www.doctorofcredit.com/chase-to-restrict-referrals-across-chase-sapphire-products/",
@@ -21917,10 +21922,10 @@
    ],
    "confidence": "likely",
    "expect_by": null,
-   "status": "open",
-   "resolved_reason": null,
+   "status": "resolved",
+   "resolved_reason": "2026-12-16 数据显示 Capital One Venture 的 75,000 里程 offer 已重新出现，现在可以申请，「已过、没有 offer」的说法不再成立。",
    "first_seen": "2026-12-11",
-   "updated": "2026-12-11",
+   "updated": "2026-12-18",
    "sources": [
     {
      "url": "https://www.doctorofcredit.com/capital-one-adds-terms-combining-venture-venture-x-cards-signup-bonus-48-month-eligibility",
@@ -22255,6 +22260,199 @@
      "url": "https://www.uscreditcardguide.com/jiahangaeroplanduihuanuajingjicangfangkuankedongtaiduihuanbuzaizhixianxcang/",
      "title": "加航Aeroplan兑换UA经济舱放宽：可动态兑换不再只限X舱",
      "accessed": "2026-12-17"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261218_1",
+   "kind": "rule_change",
+   "title": "Bilt Cash 过期规则改为按获得时间满 12 个月后的月底过期",
+   "summary": "2026-10-27 起 Bilt Cash 过期政策由每年 12/31 统一过期改为每笔在获得满 12 个月的月底过期，已攒的 Bilt Cash 也适用。",
+   "implication": "攒了 Bilt Cash 的持卡人不用再担心年底统一清零，但要按每笔获得日期记住过期时间；规划用 Bilt Cash 订酒店或付房租时可以更从容。",
+   "action": "info",
+   "cards": [
+    "bilt_blue",
+    "bilt_obsidian",
+    "bilt_palladium"
+   ],
+   "confidence": "confirmed",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-18",
+   "updated": "2026-12-18",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/bilt-xinyongka-2027-nianfuligaidong/",
+     "title": "Bilt 信用卡 2027 年福利改动",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261218_2",
+   "kind": "card_refresh",
+   "title": "2027 年起新开 Bilt Blue、Obsidian、Palladium 不再有 4% Bilt Cash 攒点",
+   "summary": "2027.1.1 起新开的三张 Bilt 卡取消日常消费 4% Bilt Cash 选项，房租只剩无手续费的倍数模式；2026 年开的老卡 anniversary 前可自行选择保留旧版。",
+   "implication": "想靠 4% Bilt Cash 和 Point Accelerator 攒点的人，应在 2026 年内申请对应卡；已持卡的要在 anniversary 前决定是否保留旧版。",
+   "action": "apply_soon",
+   "cards": [
+    "bilt_blue",
+    "bilt_obsidian",
+    "bilt_palladium"
+   ],
+   "confidence": "confirmed",
+   "expect_by": "2027-01-01",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-18",
+   "updated": "2026-12-18",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/bilt-xinyongka-2027-nianfuligaidong/",
+     "title": "Bilt 信用卡 2027 年福利改动",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261218_3",
+   "kind": "offer_timing",
+   "title": "Hilton 三张卡 offer 2027-01-13 截止，只剩不到一个月，Aspire 是史高",
+   "summary": "Aspire 现在 200,000 希尔顿点（史高），Surpass 130,000，Honors 70,000，截止日都是 2027-01-13。Aspire 年费 $550，Surpass 年费 $150，Honors 年费 $0。数据里没有显示常规 offer 水平。",
+   "implication": "打算申 Hilton 卡的，要在 2027-01-13 前提交申请；Aspire 的 200,000 是记录最高，能接受 $550 年费就选它。Honors 的资格条款原文未核实，Hilton 家族限制只能参考 NerdWallet 和美卡指南的描述，申请前先确认自己是否符合。",
+   "action": "apply_soon",
+   "cards": [
+    "amex_hilton_aspire",
+    "amex_hilton_surpass",
+    "amex_hilton_honors"
+   ],
+   "confidence": "confirmed",
+   "expect_by": "2027-01-13",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-18",
+   "updated": "2026-12-18",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/amex-hilton-aspire/",
+     "title": "Hilton Honors American Express Aspire Card",
+     "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.uscreditcardguide.com/amex-hilton-surpass/",
+     "title": "Hilton Honors American Express Surpass Card",
+     "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.uscreditcardguide.com/amex-hilton/",
+     "title": "Hilton Honors American Express Card",
+     "accessed": "2026-11-08"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261218_4",
+   "kind": "offer_timing",
+   "title": "Delta 三张卡高 offer 现状：Gold 定向版 2027-01-27 截止，Reserve 公开版即为 125,000",
+   "summary": "Delta Gold 公开 50,000，定向 90,000（截止 2027-01-27）。Platinum 公开 90,000，定向 100,000，未标截止日。Reserve 公开和定向都是 125,000（常规 100,000，记录最高 125,000）。",
+   "implication": "想申 Gold 的，先看自己 app 或定向链接里有没有 90,000，有的话在 2027-01-27 前申请，不要用公开 50,000 版本。Reserve 不需要定向就能拿到 125,000，目标是 Reserve 的不必再找链接。",
+   "action": "apply_soon",
+   "cards": [
+    "amex_delta_gold",
+    "amex_delta_platinum",
+    "amex_delta_reserve"
+   ],
+   "confidence": "likely",
+   "expect_by": "2027-01-27",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-18",
+   "updated": "2026-12-18",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
+     "title": "Delta SkyMiles Gold American Express Card",
+     "accessed": "2026-11-19"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/ymmv-american-express-delta-offers-up-to-75000-miles-200-statement-credit-no-lifetime-language/",
+     "title": "Delta SkyMiles Gold American Express Card",
+     "accessed": "2026-12-08"
+    },
+    {
+     "url": "https://www.uscreditcardguide.com/amex-platinum-delta-skymiles/",
+     "title": "Delta SkyMiles Platinum American Express Card",
+     "accessed": "2026-11-30"
+    },
+    {
+     "url": "https://www.uscreditcardguide.com/amex-delta-reserve/",
+     "title": "Delta SkyMiles Reserve American Express Card",
+     "accessed": "2026-11-08"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261218_5",
+   "kind": "offer_timing",
+   "title": "Citi Costco 75 美元返现是史高，2027-01-05 截止",
+   "summary": "Costco Anywhere Visa 当前 offer 是 $75 返现，数据中为史高，2026-12-13 出现，截止 2027-01-05。该卡年费 $0。",
+   "implication": "本来就打算办 Costco 卡的，在 2027-01-05 前申请，可以拿到这个记录最高的奖励。",
+   "action": "apply_soon",
+   "cards": [
+    "citi_costco_anywhere"
+   ],
+   "confidence": "confirmed",
+   "expect_by": "2027-01-05",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-18",
+   "updated": "2026-12-18",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/citi-costco/",
+     "title": "Costco Anywhere Visa Card by Citi",
+     "accessed": "2026-12-13"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261218_6",
+   "kind": "rule_change",
+   "title": "Chase Aeroplan 福利 2026-12-31 后取消，续费前评估是否留卡",
+   "summary": "Aeroplan 卡 2026-09-10 改版，年费 $95 升到 $195，超市/餐饮 3x、月消费奖励、UR 转点 10% 奖励 2026-12-31 后取消。老卡人何时开始收 $195 有两种说法：2026-12-01 起的续费，或 2027 年周年日。目前公开 offer 是 75,000 加航 Aeroplan。",
+   "implication": "老卡持有人在下次续费前看账单上的年费是多少；如果主要靠超市/餐饮 3x，2026-12-31 后价值会下降，续费前要比较新福利和 $195 是否划算。新申请人需要把 $195 年费计入成本。",
+   "action": "hold",
+   "cards": [
+    "chase_aeroplan"
+   ],
+   "confidence": "likely",
+   "expect_by": "2026-12-31",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-18",
+   "updated": "2026-12-18",
+   "sources": [
+    {
+     "url": "https://media.chase.com/news/the-chase-air-canada-aeroplan-credit-card-refresh",
+     "title": "Chase 新闻稿：Air Canada Aeroplan 卡改版",
+     "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://thepointsguy.com/credit-cards/reviews/chase-aeroplan-world-elite-mastercard-review/",
+     "title": "TPG：Chase Aeroplan World Elite Mastercard（卡组织）",
+     "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.uscreditcardguide.com/chase-aeroplan/",
+     "title": "Air Canada Aeroplan Card",
+     "accessed": "2026-11-08"
     }
    ],
    "updated_by": "bot"
