@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T17:44:17Z",
- "content_hash": "9008942b94b3df0f",
+ "generated_at": "2026-12-21T21:46:08Z",
+ "content_hash": "a4db19ba2ed839fa",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -20218,41 +20218,57 @@
    ],
    "last_verified": "2026-12-16",
    "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261221_1",
+   "title": "Staples 购买 Visa 礼卡免手续费（11/15–1/2）",
+   "category": "manufactured_spend",
+   "description": "在 Staples 店内购买 Visa 礼卡（面额 $200 等）时不收购卡手续费，可以用信用卡买入后当普通消费入账。门槛和限制以 Staples 门店和活动条款为准，活动期间为 2026-11-15 至 2027-01-02。适合有闲置信用卡消费额度、想凑开卡消费或冲刺最低消费的人。成本主要是礼卡变现时的损耗，文章未给出具体数字，因此无法估算收益。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "medium",
+   "risk_notes": "活动条款可能随时变化；礼卡变现和卡组织风控可能导致额度被压或交易被撤回。",
+   "applicable_cards": [],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-21",
+   "expires": "2027-01-02",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/best-posts-last-week-premium-hyatt-card-best-credit-card-bonuses-more/",
+     "title": "Best Posts Last Week: Premium Hyatt Card? Best Credit Card Bonuses & More",
+     "accessed": "2026-12-21"
+    }
+   ],
+   "last_verified": "2026-12-21",
+   "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261221_2",
+   "title": "Office Depot/Max 购买 $300 Visa/MC 礼卡返 $15（12/20–12/26）",
+   "category": "manufactured_spend",
+   "description": "在 Office Depot/Max 门店购买满 $300 的 Visa 或 Mastercard 礼卡，可立减 $15。活动窗口为 2026-12-20 至 12-26，属于短期活动。适合在有闲置消费额度、需要冲刺消费的人。收益约为 $15 减去礼卡变现损耗，具体以门店条款为准。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "medium",
+   "risk_notes": "活动期短，门店可能限量或停止；礼卡变现和风控可能带来损耗或被追回。",
+   "applicable_cards": [],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-21",
+   "expires": "2026-12-26",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/best-posts-last-week-premium-hyatt-card-best-credit-card-bonuses-more/",
+     "title": "Best Posts Last Week: Premium Hyatt Card? Best Credit Card Bonuses & More",
+     "accessed": "2026-12-21"
+    }
+   ],
+   "last_verified": "2026-12-21",
+   "updated_by": "bot"
   }
  ],
  "changelog": [
-  {
-   "date": "2026-11-30",
-   "kind": "offer_update",
-   "title": "British Airways Visa Signature Card：75,000 Avios（英航/西班牙航/爱尔兰航）（之前 90,000 Avios（英航/西班牙航/爱尔兰航））",
-   "card_id": "chase_british_airways",
-   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "offer_update",
-   "title": "Aer Lingus Visa Signature Card：75,000 Avios（英航/西班牙航/爱尔兰航）（之前 90,000 Avios（英航/西班牙航/爱尔兰航））",
-   "card_id": "chase_aer_lingus",
-   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "offer_update",
-   "title": "Atmos Rewards Summit Visa Infinite Card：80,000 阿拉斯加航空（Atmos）里程（之前 100,000 阿拉斯加航空（Atmos）里程）",
-   "card_id": "boa_alaska_atmos_summit",
-   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "offer_update",
-   "title": "Marriott Bonvoy Bevy American Express Card：150,000 万豪点数（之前 125,000 万豪点数）",
-   "card_id": "amex_marriott_bevy",
-   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
-   "source_title": "美国信用卡指南"
-  },
   {
    "date": "2026-12-02",
    "kind": "technique_new",
@@ -20860,6 +20876,38 @@
    "card_id": "citi_strata_premier",
    "source_url": "https://www.uscreditcardguide.com/citi-thankyou-premier/",
    "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "insight_new",
+   "title": "BoA 老 75% 加成可能被延长到 2027 年，但未确认是否为错误（很可能）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/existing-bank-of-america-relationship-customers-will-keep-status-longer-than-expected-into-2028-for-some/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "insight_new",
+   "title": "Amex 白金酒店报销 2027 年起要求至少 2 晚入住（已确认）",
+   "card_id": "amex_platinum",
+   "source_url": "https://www.doctorofcredit.com/year-end-credit-card-checklist-for-2026-travel-credits-spend-reset-application-strategy-more/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "technique_new",
+   "title": "Staples 购买 Visa 礼卡免手续费（11/15–1/2）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/best-posts-last-week-premium-hyatt-card-best-credit-card-bonuses-more/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "technique_new",
+   "title": "Office Depot/Max 购买 $300 Visa/MC 礼卡返 $15（12/20–12/26）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/best-posts-last-week-premium-hyatt-card-best-credit-card-bonuses-more/",
+   "source_title": "Doctor of Credit"
   }
  ],
  "insights": [
@@ -22483,6 +22531,57 @@
      "url": "https://www.uscreditcardguide.com/citi-strata/",
      "title": "Citi Strata 信用卡【2026.12 更新：20k 开卡奖励 + $255 Rakuten 加赠】",
      "accessed": "2026-12-19"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261221_1",
+   "kind": "issuer_behavior",
+   "title": "BoA 老 75% 加成可能被延长到 2027 年，但未确认是否为错误",
+   "summary": "读者反馈 11 月和 12 月周年的老会员，75% 卡片加成被延长一年（到 2027 年 11、12 月再加三个月宽限）。BofA 邮件内容指向这是错误，但也有读者确认银行承认延长。升降级卡片不会丢失这个等级。",
+   "implication": "持有老 Preferred Rewards 等级、有 75% 加成的现金卡持卡人，先别降级或关卡，等 BofA 官方确认后再决定；不要因为这个传闻去新申请以为能拿到旧等级，新开卡仍按新等级计算。",
+   "action": "hold",
+   "cards": [
+    "boa_customized_cash",
+    "boa_unlimited_cash"
+   ],
+   "confidence": "likely",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/existing-bank-of-america-relationship-customers-will-keep-status-longer-than-expected-into-2028-for-some/",
+     "title": "(Update) Existing Bank of America Relationship Customers Will Keep Status Longer Than Expected (Into 2028 For Some)",
+     "accessed": "2026-12-21"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261221_2",
+   "kind": "rule_change",
+   "title": "Amex 白金酒店报销 2027 年起要求至少 2 晚入住",
+   "summary": "从 2027 年 1 月 1 日起，白金卡的 $300 酒店报销（含 FHR 和 THC）所有预订都要求至少连住 2 晚，FHR 以前可以订 1 晚的情况不再适用。",
+   "implication": "2026 年内订好的 1 晚 FHR 仍可用；2027 年的酒店预订要按 2 晚以上规划，否则拿不到报销。",
+   "action": "info",
+   "cards": [
+    "amex_platinum"
+   ],
+   "confidence": "confirmed",
+   "expect_by": "2027-01-01",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-21",
+   "updated": "2026-12-21",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/year-end-credit-card-checklist-for-2026-travel-credits-spend-reset-application-strategy-more/",
+     "title": "Year-End Credit Card Checklist for 2026: Travel Credits, Spend Reset, Application Strategy & More",
+     "accessed": "2026-12-21"
     }
    ],
    "updated_by": "bot"
