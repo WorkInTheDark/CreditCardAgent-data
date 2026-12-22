@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T21:46:08Z",
- "content_hash": "a4db19ba2ed839fa",
+ "generated_at": "2026-12-22T19:58:44Z",
+ "content_hash": "786f3ef485b70be8",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -20266,25 +20266,59 @@
    ],
    "last_verified": "2026-12-21",
    "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261222_1",
+   "title": "经 Rakuten 申请 Citi Double Cash 加赠 $275",
+   "category": "portal_stacking",
+   "description": "先通过 Rakuten 购物门户进入 Citi Double Cash 的申请页面，完成申请后由 Rakuten 发放额外现金返利，最高约 $275（文章 2026-12-19 更新数据）。Citi 本身的开卡奖励仍照常获得，两者可以叠加。返利比例因人而异，Rakuten 账户若设为赚 Amex MR 积分则无法享受此现金返利。申请前要确认 Rakuten 账户是现金返利模式，并先确认自己符合 Citi 的申请规则。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "medium",
+   "risk_notes": "返利比例因人而异，不保证每人都能拿到 $275；Rakuten 账户若是 MR 模式则无效；Citi 若批卡但不发奖励，Rakuten 返利也可能无法到账。奖励是否可用 Rakuten 门户追回以文章为准，文章未说明。",
+   "applicable_cards": [
+    "citi_double_cash"
+   ],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-22",
+   "expires": null,
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
+     "title": "Rakuten Adds More Citi Cards To Portal (Up To $350)",
+     "accessed": "2026-12-22"
+    }
+   ],
+   "last_verified": "2026-12-22",
+   "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261222_2",
+   "title": "Capital One Shopping 门户：Ace Hardware 限时高返现",
+   "category": "portal_stacking",
+   "description": "在 Capital One Shopping 门户或登录后的 Capital One Offers 页面进入 Ace Hardware，购物可拿最高 40% 返现，部分优惠上限为 $1,000 返现。文章还提到 Capital One Offers 里有 10% off $75+ 的促销码 AFCAP26（部分商品适用），以及 Saks Fifth Avenue 20%–35% 的加成返现。门槛和限制：发generators、礼品卡、配送和组装费不计入，返现是以各品牌礼品卡形式兑现而非现金。不需要持有 Capital One 卡或银行账户即可使用门户。适合：本来就要在 Ace Hardware 买东西、并能接受礼品卡形式返现的人。成本几乎为零，主要是时间成本。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "low",
+   "risk_notes": "返现率因人而异（文章中有人看到 20%、35x 或 40%），以到账为准；返现以礼品卡形式兑现，不是现金；优惠可能随时下架，且不是所有商品都计入。",
+   "applicable_cards": [],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-22",
+   "expires": null,
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/capital-one-shopping-offers-up-to-40-back-at-ace-hardware/",
+     "title": "Capital One Shopping/Offers: Up to 40% Back at Ace Hardware",
+     "accessed": "2026-12-22"
+    }
+   ],
+   "last_verified": "2026-12-22",
+   "updated_by": "bot"
   }
  ],
  "changelog": [
-  {
-   "date": "2026-12-02",
-   "kind": "technique_new",
-   "title": "Citi Strata Elite 经 Rakuten 申请加赠 $300，并跨年 triple dip 福利",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/citi-strata-elite-signup-bonus-75000-points-300-rakuten-cashback-triple-dip-opportunity/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "technique_new",
-   "title": "Discover it 2027 年第一季度 5% 类别：超市、家装、百货",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/discover-q1-2027-5-categories-grocery-stores-home-improvement-department-stores/",
-   "source_title": "Doctor of Credit"
-  },
   {
    "date": "2026-12-02",
    "kind": "technique_update",
@@ -20907,6 +20941,22 @@
    "title": "Office Depot/Max 购买 $300 Visa/MC 礼卡返 $15（12/20–12/26）",
    "card_id": null,
    "source_url": "https://www.doctorofcredit.com/best-posts-last-week-premium-hyatt-card-best-credit-card-bonuses-more/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "technique_new",
+   "title": "经 Rakuten 申请 Citi Double Cash 加赠 $275",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "technique_new",
+   "title": "Capital One Shopping 门户：Ace Hardware 限时高返现",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/capital-one-shopping-offers-up-to-40-back-at-ace-hardware/",
    "source_title": "Doctor of Credit"
   }
  ],
