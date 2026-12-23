@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T19:58:44Z",
- "content_hash": "786f3ef485b70be8",
+ "generated_at": "2026-12-23T19:39:55Z",
+ "content_hash": "8bf3dbfde566bc9b",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -20320,14 +20320,6 @@
  ],
  "changelog": [
   {
-   "date": "2026-12-02",
-   "kind": "technique_update",
-   "title": "「Amazon：Amex Offer 买 $150 送 1,200 MR ×3（12/5）+ 用 MR 付款 85 折（12/31）」：2026-12-01 更新：Amazon Shop With Points 用 MR 积分结账可打 15%/30%/40%/50% 折（最高减 $15/$30/$60/$80），目前多为定向（targeted）；部分版本需至少兑换 1,429 点（$10 积分，约 $0 成本）才能享受折扣，促销按钮到期同步失效，且近期效果不如以前稳定。",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/amazon-get-20-40-off-on-amazon-when-using-1-membership-rewards-point-max-30-40-discount/",
-   "source_title": "Doctor of Credit"
-  },
-  {
    "date": "2026-12-03",
    "kind": "insight_new",
    "title": "Citi AAdvantage Platinum 2027-01-24 改版：年费涨到 $150，机上福利改为报销（已确认）",
@@ -20957,6 +20949,14 @@
    "title": "Capital One Shopping 门户：Ace Hardware 限时高返现",
    "card_id": null,
    "source_url": "https://www.doctorofcredit.com/capital-one-shopping-offers-up-to-40-back-at-ace-hardware/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "insight_new",
+   "title": "U.S. Bank 积分开通转点伙伴（Flying Blue、Accor、Qantas、Ethiopian、JetBlue），JetBlue 为 1:0.833（已确认）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/u-s-bank-finally-adds-transfer-partners-accor-flying-blue-qantas-ethiopian/",
    "source_title": "Doctor of Credit"
   }
  ],
@@ -22632,6 +22632,29 @@
      "url": "https://www.doctorofcredit.com/year-end-credit-card-checklist-for-2026-travel-credits-spend-reset-application-strategy-more/",
      "title": "Year-End Credit Card Checklist for 2026: Travel Credits, Spend Reset, Application Strategy & More",
      "accessed": "2026-12-21"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261223_1",
+   "kind": "valuation",
+   "title": "U.S. Bank 积分开通转点伙伴（Flying Blue、Accor、Qantas、Ethiopian、JetBlue），JetBlue 为 1:0.833",
+   "summary": "U.S. Bank 的 Altitude Reserve 持卡人现在可以把积分转到 Air France KLM Flying Blue、Accor（2:1）、Ethiopian Sheba Rewards 和 Qantas Frequent Flyer，比例多为 1:1。12/22 新增 JetBlue，比例是 1:0.833。",
+   "implication": "us_bank_rewards 积分现在有了实际的转点出路，但伙伴不多，JetBlue 比例也打折。文章只写了 Altitude Reserve 持卡人可转，Altitude Connect 能否使用文章没有说明，申请前要先在自己的账户里确认。",
+   "action": "info",
+   "cards": [],
+   "confidence": "confirmed",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-23",
+   "updated": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/u-s-bank-finally-adds-transfer-partners-accor-flying-blue-qantas-ethiopian/",
+     "title": "[JetBlue Added] U.S. Bank Finally Adds Transfer Partners (Accor, Flying Blue, Qantas & Ethiopian)",
+     "accessed": "2026-12-23"
     }
    ],
    "updated_by": "bot"
