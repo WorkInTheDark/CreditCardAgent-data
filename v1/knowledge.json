@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T19:39:55Z",
- "content_hash": "8bf3dbfde566bc9b",
+ "generated_at": "2026-12-24T19:36:57Z",
+ "content_hash": "34a616d278ff3da5",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -20321,14 +20321,6 @@
  "changelog": [
   {
    "date": "2026-12-03",
-   "kind": "insight_new",
-   "title": "Citi AAdvantage Platinum 2027-01-24 改版：年费涨到 $150，机上福利改为报销（已确认）",
-   "card_id": "citi_aadvantage_platinum_select",
-   "source_url": "https://www.uscreditcardguide.com/citi-aadvantage-platinum-select/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-12-03",
    "kind": "offer_update",
    "title": "Delta SkyMiles Gold American Express Card 的 90,000 达美里程 offer 截止日更新为 2027-01-27",
    "card_id": "amex_delta_gold",
@@ -20957,6 +20949,14 @@
    "title": "U.S. Bank 积分开通转点伙伴（Flying Blue、Accor、Qantas、Ethiopian、JetBlue），JetBlue 为 1:0.833（已确认）",
    "card_id": null,
    "source_url": "https://www.doctorofcredit.com/u-s-bank-finally-adds-transfer-partners-accor-flying-blue-qantas-ethiopian/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "insight_new",
+   "title": "Aeroplan 卡 Pay Yourself Back 2027 年起的兑换比例未定（已确认）",
+   "card_id": "chase_aeroplan",
+   "source_url": "https://www.doctorofcredit.com/chase-aeroplan-card-refresh-115000-points-bonus-195-annual-fee-keeps-pyb-adds-air-canada-benefits/",
    "source_title": "Doctor of Credit"
   }
  ],
@@ -22655,6 +22655,31 @@
      "url": "https://www.doctorofcredit.com/u-s-bank-finally-adds-transfer-partners-accor-flying-blue-qantas-ethiopian/",
      "title": "[JetBlue Added] U.S. Bank Finally Adds Transfer Partners (Accor, Flying Blue, Qantas & Ethiopian)",
      "accessed": "2026-12-23"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261224_1",
+   "kind": "valuation",
+   "title": "Aeroplan 卡 Pay Yourself Back 2027 年起的兑换比例未定",
+   "summary": "PYB 的 1.25 美分/分兑换率 2026-12-31 结束，文章称不知道 2027 年的比例和类别。另外 10% 的 UR 转点奖励和超市/餐饮 3x 也在 12/31 到期。",
+   "implication": "2026 年内用 Aeroplan 积分按 PYB 抵消费的价值是 1.25 美分/分，之后未知，不要假设 2027 年还有同样的兑换价值。想用 PYB 的人可以在年底前规划好。",
+   "action": "info",
+   "cards": [
+    "chase_aeroplan"
+   ],
+   "confidence": "confirmed",
+   "expect_by": "2026-12-31",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-24",
+   "updated": "2026-12-24",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/chase-aeroplan-card-refresh-115000-points-bonus-195-annual-fee-keeps-pyb-adds-air-canada-benefits/",
+     "title": "(Update) Chase Aeroplan Card Refresh: 115,000 Points Bonus, $195 Annual Fee, Keeps PYB, Adds Air Canada Benefits",
+     "accessed": "2026-12-24"
     }
    ],
    "updated_by": "bot"
