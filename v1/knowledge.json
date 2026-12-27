@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T19:24:03Z",
- "content_hash": "93d3994c7ab13000",
+ "generated_at": "2026-12-27T18:32:10Z",
+ "content_hash": "4609e24cb873526d",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -15449,13 +15449,13 @@
    "is_all_time_high": false,
    "is_elevated": true,
    "typical_amount": null,
-   "expires": null,
+   "expires": "2026-11-11",
    "first_seen": "2026-09-10",
    "last_seen": "2026-11-08",
    "estimated_value_usd": 1050,
    "source_url": "https://www.uscreditcardguide.com/chase-aeroplan/",
    "notes": "完整 offer 为 75k + 40k（共 115k），后 40k 需开卡 12 个月内总消费 $20,000，估值只算前 75k。2026-09 同时改版涨年费。",
-   "updated_by": null
+   "updated_by": "bot"
   },
   {
    "id": "amex_platinum_2026-02_175k",
@@ -17108,7 +17108,7 @@
    "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/"
   }
  ],
- "offers_updated": "2026-12-16",
+ "offers_updated": "2026-12-27",
  "currencies": [
   {
    "id": "chase_ur",
@@ -20321,30 +20321,6 @@
  "changelog": [
   {
    "date": "2026-12-03",
-   "kind": "technique_update",
-   "title": "「Bilt 付房租：12/31 前决定是否保留 4% Bilt Cash 模式；Bilt→Hyatt 1:1 只到年底」：Bilt Cash 不再于 12/31 过期，改为滚动一年有效；但 12/31 前仍需手动选择是否保留旧版 Flexible Bilt Cash 选项",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/year-end-credit-card-checklist-for-2026-travel-credits-spend-reset-application-strategy-more/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-12-03",
-   "kind": "insight_update",
-   "title": "「西南航空三张卡 offer 高于常规，2026-12-02 截止」有更新",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/chase-southwest-plus/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-12-03",
-   "kind": "insight_update",
-   "title": "「万豪卡当前 offer 低于 3 月高点，Chase Boundless 有过 200,000 点」有更新",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-12-03",
    "kind": "insight_update",
    "title": "「Delta Gold 的 offer 降到 50,000，不急的话先等」不再适用：Delta Gold 11-27 已回到 90,000（定向，截止 2027-01-27），公开版仍是 50,000，「先等」的建议已被新数据推翻。",
    "card_id": null,
@@ -20958,6 +20934,30 @@
    "card_id": null,
    "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
    "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "offer_expire",
+   "title": "Chase Aeroplan 的 75,000 加航 Aeroplan offer已结束",
+   "card_id": "chase_aeroplan",
+   "source_url": "https://www.uscreditcardguide.com/chase-aeroplan/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "insight_new",
+   "title": "Chase Aeroplan 2026-12-31 后取消 UR 转 AC 10% bonus 和每月 500 点消费奖励（已确认）",
+   "card_id": "chase_aeroplan",
+   "source_url": "https://www.uscreditcardguide.com/chase-aeroplan/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "insight_new",
+   "title": "Chase Aeroplan 的 PYB 1.25c 兑换比例只到 2026-12-31，能否延期未定（很可能）",
+   "card_id": "chase_aeroplan",
+   "source_url": "https://www.uscreditcardguide.com/chase-aeroplan/",
+   "source_title": "美国信用卡指南"
   }
  ],
  "insights": [
@@ -22776,6 +22776,56 @@
      "url": "https://www.uscreditcardguide.com/amex-spg-luxury/",
      "title": "Marriott Bonvoy Brilliant American Express Card",
      "accessed": "2026-11-08"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261227_1",
+   "kind": "rule_change",
+   "title": "Chase Aeroplan 2026-12-31 后取消 UR 转 AC 10% bonus 和每月 500 点消费奖励",
+   "summary": "12/31 之后，从 Chase UR 转到 AC 里程的 10% 转点 bonus 和每月消费满 $2,000 送 500 点的福利都会取消。",
+   "implication": "想靠 UR 转点 bonus 给 AC 里程充值的人需要在 12/31 前完成转点；之后这部分加成没有了。",
+   "action": "apply_soon",
+   "cards": [
+    "chase_aeroplan"
+   ],
+   "confidence": "confirmed",
+   "expect_by": "2026-12-31",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/chase-aeroplan/",
+     "title": "Chase Aeroplan (AC) 信用卡【2026.12 更新：60k+20k 开卡奖励；PYB 即将过期】",
+     "accessed": "2026-12-27"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261227_2",
+   "kind": "valuation",
+   "title": "Chase Aeroplan 的 PYB 1.25c 兑换比例只到 2026-12-31，能否延期未定",
+   "summary": "Aeroplan 点数按 1.25c/点抵旅行消费的 PYB 比例目前只写到 2026-12-31。过去几年到期都延期了，但今年是否延期未知。",
+   "implication": "在 12/31 前不要指望 PYB 会继续延期；如果你依赖 PYB 兑换，要提前规划用掉或等官方确认后再决定。",
+   "action": "info",
+   "cards": [
+    "chase_aeroplan"
+   ],
+   "confidence": "likely",
+   "expect_by": "2027-01-01",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-27",
+   "updated": "2026-12-27",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/chase-aeroplan/",
+     "title": "Chase Aeroplan (AC) 信用卡【2026.12 更新：60k+20k 开卡奖励；PYB 即将过期】",
+     "accessed": "2026-12-27"
     }
    ],
    "updated_by": "bot"
