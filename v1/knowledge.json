@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T18:32:10Z",
- "content_hash": "4609e24cb873526d",
+ "generated_at": "2026-12-28T23:27:41Z",
+ "content_hash": "e73d11367e4d4f2b",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -4234,7 +4234,8 @@
     "2026-10-27 Bilt 宣布 2027 改版：$200 Bilt Cash + $400 酒店抵扣合并为卡周年日发放的 $600 Bilt Cash；2027 年 1 月起新批卡只有 Housing-Only。老卡人要保留 Flexible Bilt Cash 和旧的 credit 结构需主动选择——Doctor of Credit 说 2026-12-31 前在 app「Manage card > Bonus rewards」里选，Thrifty Traveler 说截止到卡周年日前一天（2026-02-07 批卡的截止 2027-02-06），两说冲突，待核实。",
     "官网（bilt.com/card/palladium）目前仍写 $200 Bilt Cash 开户时及每年 1 月 1 日发放，尚未反映 2027 改版。",
     "Bilt 点转 Hyatt 比例 2027 年起从 1:1 降为 4:3（美国信用卡指南 2026.10 更新）。",
-    "Bilt Rent Day 等每月活动不是固定福利，不收录。"
+    "Bilt Rent Day 等每月活动不是固定福利，不收录。",
+    "2027 起用 Bilt Cash 兑换酒店限每年 2 次（原为每月一次），单次上限 Palladium $200，即每年共 $400（Doctor of Credit 2026-12-28，AI 自动整理，待核实）"
    ],
    "sources": [
     {
@@ -4271,6 +4272,11 @@
      "url": "https://upgradedpoints.com/news/bilt-rewards-2027-changes-new-benefits/",
      "title": "Upgraded Points：Bilt 2027 changes",
      "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/",
+     "title": "(Repost) Bilt is Revamping Credit Card Benefits for 2027 (Discontinuing 4% Bilt Cash for New Applicants & More)",
+     "accessed": "2026-12-28"
     }
    ],
    "last_verified": "2026-11-08"
@@ -19918,7 +19924,7 @@
    "id": "auto_20261202_1",
    "title": "Citi Strata Elite 经 Rakuten 申请加赠 $300，并跨年 triple dip 福利",
    "category": "portal_stacking",
-   "description": "通过 Rakuten 链接申请 Citi Strata Elite，可额外拿到 $300 现金或 Bilt 积分（以 Rakuten 实际显示为准，作者提到可能只有 $225），与 75,000 ThankYou 点的开卡奖励叠加。若在 Rakuten 上通过 Membership Rewards 积分赚取，则看不到该加赠。跨年时，同一年费内可能拿到三次 $200 Splurge、三次 $300 酒店减免和 12 张 Admirals Club 通行证（3×4），以及四次 Blacklane 专车 $100，前提是在不同自然年内安排申请与年费入账时间。年费 $595，本身成本高，需按福利使用率计算是否划算。\n（12/7 更新：Rakuten 对 Citi Strata Elite 的加赠降到 $200（原为 $300），作者称仅为其个人账户所见；跨年 triple stack 机会仍在。）\n（12/16 更新：2026-12-16 起，经 Rakuten 申请 Citi Strata Elite 的加赠为 $300，与历史新高持平。原文注明返现比例因人而异，且对 Rakuten 账户赚 MR 积分的人无效。）",
+   "description": "通过 Rakuten 链接申请 Citi Strata Elite，可额外拿到 $300 现金或 Bilt 积分（以 Rakuten 实际显示为准，作者提到可能只有 $225），与 75,000 ThankYou 点的开卡奖励叠加。若在 Rakuten 上通过 Membership Rewards 积分赚取，则看不到该加赠。跨年时，同一年费内可能拿到三次 $200 Splurge、三次 $300 酒店减免和 12 张 Admirals Club 通行证（3×4），以及四次 Blacklane 专车 $100，前提是在不同自然年内安排申请与年费入账时间。年费 $595，本身成本高，需按福利使用率计算是否划算。\n（12/7 更新：Rakuten 对 Citi Strata Elite 的加赠降到 $200（原为 $300），作者称仅为其个人账户所见；跨年 triple stack 机会仍在。）\n（12/16 更新：2026-12-16 起，经 Rakuten 申请 Citi Strata Elite 的加赠为 $300，与历史新高持平。原文注明返现比例因人而异，且对 Rakuten 账户赚 MR 积分的人无效。）\n（12/28 更新：文章标题称 Citi Strata Elite 经 Rakuten 加赠 $350，与此前记录的 $300 不一致，需以 Rakuten 页面为准。）",
    "cost_percent": null,
    "status": "working",
    "risk": "medium",
@@ -19945,9 +19951,14 @@
      "url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
      "title": "Rakuten Adds More Citi Cards To Portal (Up To $300)",
      "accessed": "2026-12-16"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/best-posts-last-week-5-off-amazon-negative-amex-change-more/",
+     "title": "Best Posts Last Week: $5 Off Amazon, Negative AmEx Change & More",
+     "accessed": "2026-12-28"
     }
    ],
-   "last_verified": "2026-12-16",
+   "last_verified": "2026-12-28",
    "updated_by": "bot"
   },
   {
@@ -20247,7 +20258,7 @@
    "id": "auto_20261221_2",
    "title": "Office Depot/Max 购买 $300 Visa/MC 礼卡返 $15（12/20–12/26）",
    "category": "manufactured_spend",
-   "description": "在 Office Depot/Max 门店购买满 $300 的 Visa 或 Mastercard 礼卡，可立减 $15。活动窗口为 2026-12-20 至 12-26，属于短期活动。适合在有闲置消费额度、需要冲刺消费的人。收益约为 $15 减去礼卡变现损耗，具体以门店条款为准。",
+   "description": "在 Office Depot/Max 门店购买满 $300 的 Visa 或 Mastercard 礼卡，可立减 $15。活动窗口为 2026-12-20 至 12-26，属于短期活动。适合在有闲置消费额度、需要冲刺消费的人。收益约为 $15 减去礼卡变现损耗，具体以门店条款为准。\n（12/28 更新：Office Depot/Max 买 $300 Visa 礼卡返 $15 的活动更新为 12/27–1/2。）",
    "cost_percent": null,
    "status": "working",
    "risk": "medium",
@@ -20262,9 +20273,14 @@
      "url": "https://www.doctorofcredit.com/best-posts-last-week-premium-hyatt-card-best-credit-card-bonuses-more/",
      "title": "Best Posts Last Week: Premium Hyatt Card? Best Credit Card Bonuses & More",
      "accessed": "2026-12-21"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/best-posts-last-week-5-off-amazon-negative-amex-change-more/",
+     "title": "Best Posts Last Week: $5 Off Amazon, Negative AmEx Change & More",
+     "accessed": "2026-12-28"
     }
    ],
-   "last_verified": "2026-12-21",
+   "last_verified": "2026-12-28",
    "updated_by": "bot"
   },
   {
@@ -20319,54 +20335,6 @@
   }
  ],
  "changelog": [
-  {
-   "date": "2026-12-03",
-   "kind": "insight_update",
-   "title": "「Delta Gold 的 offer 降到 50,000，不急的话先等」不再适用：Delta Gold 11-27 已回到 90,000（定向，截止 2027-01-27），公开版仍是 50,000，「先等」的建议已被新数据推翻。",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-12-03",
-   "kind": "insight_update",
-   "title": "「Delta 三张卡里只有 Gold 的 offer 在 11 月被下调」有更新",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-12-03",
-   "kind": "insight_new",
-   "title": "英航、爱尔兰航 Avios 卡 11-30 回到 75,000，高 offer 已结束（很可能）",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-12-03",
-   "kind": "insight_new",
-   "title": "Atmos Summit 11-30 从 100,000 降到 80,000，持有人不必再等（很可能）",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/the-best-credit-card-sign-up-bonus/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-12-03",
-   "kind": "insight_new",
-   "title": "Citi Strata Elite 经 Rakuten 加赠 $300，跨年有 triple dip（很可能）",
-   "card_id": "citi_strata_elite",
-   "source_url": "https://www.uscreditcardguide.com/citi-strata-elite/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-12-04",
-   "kind": "offer_update",
-   "title": "Capital One Venture Rewards Credit Card 的 75,000 Capital One 里程 offer 截止日更新为 2026-12-07",
-   "card_id": "capital_one_venture",
-   "source_url": "https://www.uscreditcardguide.com/capital-one-venture/",
-   "source_title": "美国信用卡指南"
-  },
   {
    "date": "2026-12-04",
    "kind": "card_note",
@@ -20958,6 +20926,54 @@
    "card_id": "chase_aeroplan",
    "source_url": "https://www.uscreditcardguide.com/chase-aeroplan/",
    "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "card_note",
+   "title": "Bilt Palladium Card：2027 起用 Bilt Cash 兑换酒店限每年 2 次（原为每月一次），单次上限 Palladium $200，即每年共 $400",
+   "card_id": "bilt_palladium",
+   "source_url": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "insight_new",
+   "title": "2027 起 Bilt 卡升降级将失去 4% Bilt Cash 选项（已确认）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "insight_new",
+   "title": "Bilt 2027-01-15 推出 Daily Rewards 日常奖励计划（已确认）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "insight_new",
+   "title": "BoA 老会员身份保留时间比原先预期更长，部分人可到 2028 年（很可能）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/best-posts-last-week-5-off-amazon-negative-amex-change-more/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "technique_update",
+   "title": "「Office Depot/Max 购买 $300 Visa/MC 礼卡返 $15（12/20–12/26）」：Office Depot/Max 买 $300 Visa 礼卡返 $15 的活动更新为 12/27–1/2。",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/best-posts-last-week-5-off-amazon-negative-amex-change-more/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "technique_update",
+   "title": "「Citi Strata Elite 经 Rakuten 申请加赠 $300，并跨年 triple dip 福利」：文章标题称 Citi Strata Elite 经 Rakuten 加赠 $350，与此前记录的 $300 不一致，需以 Rakuten 页面为准。",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/best-posts-last-week-5-off-amazon-negative-amex-change-more/",
+   "source_title": "Doctor of Credit"
   }
  ],
  "insights": [
@@ -22826,6 +22842,83 @@
      "url": "https://www.uscreditcardguide.com/chase-aeroplan/",
      "title": "Chase Aeroplan (AC) 信用卡【2026.12 更新：60k+20k 开卡奖励；PYB 即将过期】",
      "accessed": "2026-12-27"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261228_1",
+   "kind": "rule_change",
+   "title": "2027 起 Bilt 卡升降级将失去 4% Bilt Cash 选项",
+   "summary": "2026 年 12 月 31 日前升级或降级 Bilt 卡仍可保留 Bilt Cash 选项，2027 年起升降级则失去该选项。",
+   "implication": "2026 年内若有换卡计划，应在 12/31 前完成；2027 年后不要随意升降级 Bilt 卡，以免失去 4% 选项。",
+   "action": "hold",
+   "cards": [
+    "bilt_palladium",
+    "bilt_blue",
+    "bilt_obsidian"
+   ],
+   "confidence": "confirmed",
+   "expect_by": "2026-12-31",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/",
+     "title": "(Repost) Bilt is Revamping Credit Card Benefits for 2027 (Discontinuing 4% Bilt Cash for New Applicants & More)",
+     "accessed": "2026-12-28"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261228_2",
+   "kind": "other",
+   "title": "Bilt 2027-01-15 推出 Daily Rewards 日常奖励计划",
+   "summary": "该计划将通过特定活动发放 Bilt 点、Bilt Cash，并提供大奖抽奖机会。",
+   "implication": "具体活动和规则尚未公布，目前不必因此改变申请或持卡决定，等细则出来再评估。",
+   "action": "info",
+   "cards": [
+    "bilt_palladium",
+    "bilt_blue",
+    "bilt_obsidian"
+   ],
+   "confidence": "confirmed",
+   "expect_by": "2027-01-15",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/",
+     "title": "(Repost) Bilt is Revamping Credit Card Benefits for 2027 (Discontinuing 4% Bilt Cash for New Applicants & More)",
+     "accessed": "2026-12-28"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261228_3",
+   "kind": "issuer_behavior",
+   "title": "BoA 老会员身份保留时间比原先预期更长，部分人可到 2028 年",
+   "summary": "文章称 BoA 现有关系客户保留身份的时间比预期长，部分人可延续到 2028 年。",
+   "implication": "持有 BoA 卡的老客户暂时不要因为旧规则降级或关卡，等官方细则确认后再决定。",
+   "action": "hold",
+   "cards": [],
+   "confidence": "likely",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/best-posts-last-week-5-off-amazon-negative-amex-change-more/",
+     "title": "Best Posts Last Week: $5 Off Amazon, Negative AmEx Change & More",
+     "accessed": "2026-12-28"
     }
    ],
    "updated_by": "bot"
