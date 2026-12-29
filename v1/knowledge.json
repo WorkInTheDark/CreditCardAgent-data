@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T23:27:41Z",
- "content_hash": "e73d11367e4d4f2b",
+ "generated_at": "2026-12-29T20:53:58Z",
+ "content_hash": "77ad0efd79a1e02a",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -20332,33 +20332,63 @@
    ],
    "last_verified": "2026-12-22",
    "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261229_1",
+   "title": "Chase Travel 300 美元报销与 The Edit 酒店报销可叠加",
+   "category": "credit_usage",
+   "description": "在 Chase Travel 订 The Edit 酒店时，Chase 300 美元年度旅行报销和 The Edit 酒店报销是两个并列的 credit，互不影响，可以同时拿到。若只消费 250 美元，会收到两笔 -250 的抵扣，即 The Edit 一笔、Chase 300 美元旅行报销一笔，剩余 50 美元可用于任意旅行消费。论坛用户称两者都会触发，并提到可以 double dip。适合会在 Chase Travel 订 The Edit 酒店、年内还有未用完旅行报销的持卡人。成本取决于酒店价格，无额外费用，但该玩法目前只是论坛用户的经验分享，规则可能随时变化。",
+   "cost_percent": null,
+   "status": "ymmv",
+   "risk": "medium",
+   "risk_notes": "论坛多位用户的数据点，因人而异。仅为论坛用户的经验分享，Chase 可能调整规则。报销到账前需确认两笔抵扣是否都正常发放；如果订单有取消或退款，报销可能被追回。",
+   "applicable_cards": [
+    "chase_sapphire_reserve"
+   ],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-29",
+   "expires": null,
+   "sources": [
+    {
+     "url": "https://www.uscardforum.com/t/topic/556744",
+     "title": "chase credit抵扣顺序的问题",
+     "accessed": "2026-12-29"
+    }
+   ],
+   "last_verified": "2026-12-29",
+   "updated_by": "bot"
+  },
+  {
+   "id": "auto_20261229_2",
+   "title": "IHG 积分房：用有卡人账户订房并加 2nd guest（国内需提前 7 天报身份证号）",
+   "category": "other",
+   "description": "有 IHG 卡的人可以在自己的账户里订积分房，再把无卡的人加为第二位住客（2nd guest）。论坛用户反馈，需要在入住日前 7 天在账户里添加 2nd guest，并在入住前 7 天把对方的中国身份证号告诉酒店前台。账户里的钻石福利只给本人，别人替你订的房通常没有钻石待遇（早餐、升房等）。适合在大中华区想用积分免费住、但自己没有 IHG 卡的人。",
+   "cost_percent": null,
+   "status": "ymmv",
+   "risk": "medium",
+   "risk_notes": "论坛多位用户的数据点，因人而异。规则和执行依赖酒店前台，提前 7 天没报身份证号可能无法入住；只有通过账户订的房才可能有部分会员待遇，别人替你代订的房通常没有钻石福利。论坛里的做法是个人经验，未经官方确认。",
+   "applicable_cards": [
+    "chase_ihg_premier",
+    "chase_ihg_premier_select",
+    "chase_ihg_traveler"
+   ],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2026-12-29",
+   "expires": null,
+   "sources": [
+    {
+     "url": "https://www.uscardforum.com/t/topic/556723",
+     "title": "IHG无卡怎么才能订四免一？",
+     "accessed": "2026-12-29"
+    }
+   ],
+   "last_verified": "2026-12-29",
+   "updated_by": "bot"
   }
  ],
  "changelog": [
-  {
-   "date": "2026-12-04",
-   "kind": "card_note",
-   "title": "Capital One Venture X Rewards Credit Card：自 2027-01-06 起，不包含在权益内的 Priority Pass 休息室访问（含付费客人）每人每次收费 $38",
-   "card_id": "capital_one_venture_x",
-   "source_url": "https://www.doctorofcredit.com/credit-cards-increasing-priority-pass-guest-fees-from-35-to-38/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-12-04",
-   "kind": "card_note",
-   "title": "The Platinum Card from American Express：自 2027-01-06 起，不包含在会员权益内的 Priority Pass 休息室访问（含付费客人）每人每次收费 $38；会员包含的免费次数不变",
-   "card_id": "amex_platinum",
-   "source_url": "https://www.doctorofcredit.com/credit-cards-increasing-priority-pass-guest-fees-from-35-to-38/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-12-06",
-   "kind": "insight_new",
-   "title": "Chase Sapphire 推荐限制：2027-01-07 起，被推荐人已有其他 Sapphire 卡时推荐人不拿奖励（很可能）",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/refer-a-friend/",
-   "source_title": "美国信用卡指南"
-  },
   {
    "date": "2026-12-06",
    "kind": "technique_new",
@@ -20974,6 +21004,30 @@
    "card_id": null,
    "source_url": "https://www.doctorofcredit.com/best-posts-last-week-5-off-amazon-negative-amex-change-more/",
    "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "insight_new",
+   "title": "Bilt 取消每月 1 日（rent day）双倍积分福利，2027-01-01 为最后一天（已确认）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/bilt-credit-card-ending-the-rent-day-double-points-benefit-ending-after-1-1-27/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "technique_new",
+   "title": "Chase Travel 300 美元报销与 The Edit 酒店报销可叠加",
+   "card_id": null,
+   "source_url": "https://www.uscardforum.com/t/topic/556744",
+   "source_title": "美卡论坛"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "technique_new",
+   "title": "IHG 积分房：用有卡人账户订房并加 2nd guest（国内需提前 7 天报身份证号）",
+   "card_id": null,
+   "source_url": "https://www.uscardforum.com/t/topic/556723",
+   "source_title": "美卡论坛"
   }
  ],
  "insights": [
@@ -22919,6 +22973,33 @@
      "url": "https://www.doctorofcredit.com/best-posts-last-week-5-off-amazon-negative-amex-change-more/",
      "title": "Best Posts Last Week: $5 Off Amazon, Negative AmEx Change & More",
      "accessed": "2026-12-28"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261229_1",
+   "kind": "rule_change",
+   "title": "Bilt 取消每月 1 日（rent day）双倍积分福利，2027-01-01 为最后一天",
+   "summary": "Bilt 宣布每月 1 日的双倍积分福利即将结束。2027 年 1 月 1 日是最后一次可以在除房贷/房租外的所有类别拿双倍积分，上限 1,000 点奖励积分。该福利 2024 年已从 10,000 点上限降到 1,000 点，现在完全取消。",
+   "implication": "2027 年起 Bilt 卡在每月 1 日不再有双倍积分，平时刷卡的积分收益会降低。计划靠 rent day 攒点的持卡人，应在 2026-12-31 前把 1 月 1 日这次用完。新申请者不要再把这项福利算进收益。",
+   "action": "info",
+   "cards": [
+    "bilt_blue",
+    "bilt_obsidian",
+    "bilt_palladium"
+   ],
+   "confidence": "confirmed",
+   "expect_by": "2027-01-01",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-29",
+   "updated": "2026-12-29",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/bilt-credit-card-ending-the-rent-day-double-points-benefit-ending-after-1-1-27/",
+     "title": "Bilt Credit Card Ending the Rent Day Double Points Benefit (Ending after 1/1/27)",
+     "accessed": "2026-12-29"
     }
    ],
    "updated_by": "bot"
