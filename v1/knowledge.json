@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T20:53:58Z",
- "content_hash": "77ad0efd79a1e02a",
+ "generated_at": "2026-12-30T23:42:19Z",
+ "content_hash": "ba3fc022f26a7d07",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -20391,14 +20391,6 @@
  "changelog": [
   {
    "date": "2026-12-06",
-   "kind": "technique_new",
-   "title": "Bilt 推荐好友：每成功推荐 2,500 点，终身最多 50 人",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/refer-a-friend/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-12-06",
    "kind": "insight_new",
    "title": "传闻 Chase 将推出介于 CSP 与 CSR 之间的 Sapphire Vista 中端卡（传闻）",
    "card_id": null,
@@ -21028,6 +21020,14 @@
    "card_id": null,
    "source_url": "https://www.uscardforum.com/t/topic/556723",
    "source_title": "美卡论坛"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "insight_new",
+   "title": "Aeroplan 卡 PYB 1.25c 兑换比例历来延期，但确认时间很晚（很可能）",
+   "card_id": "chase_aeroplan",
+   "source_url": "https://www.uscreditcardguide.com/chase-aeroplan/",
+   "source_title": "美国信用卡指南"
   }
  ],
  "insights": [
@@ -23000,6 +23000,31 @@
      "url": "https://www.doctorofcredit.com/bilt-credit-card-ending-the-rent-day-double-points-benefit-ending-after-1-1-27/",
      "title": "Bilt Credit Card Ending the Rent Day Double Points Benefit (Ending after 1/1/27)",
      "accessed": "2026-12-29"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261230_1",
+   "kind": "issuer_behavior",
+   "title": "Aeroplan 卡 PYB 1.25c 兑换比例历来延期，但确认时间很晚",
+   "summary": "PYB 旅行类别 1.25c/点的兑换比例目前只到 2026-12-31。过去几年到期都延期了，最近两年都是到 1 月 1 日才确认延期。今年是否延期还不确定。",
+   "implication": "不要因为这项比例到期就急着在 12/31 前兑换，但也不能指望延期，可以先按原计划处理。等到 1 月初看官方是否确认，再决定剩余点数的用法。",
+   "action": "info",
+   "cards": [
+    "chase_aeroplan"
+   ],
+   "confidence": "likely",
+   "expect_by": "2027-01-01",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/chase-aeroplan/",
+     "title": "Chase Aeroplan (AC) 信用卡【2026.12 更新：60k+20k 开卡奖励；PYB 即将过期】",
+     "accessed": "2026-12-30"
     }
    ],
    "updated_by": "bot"
