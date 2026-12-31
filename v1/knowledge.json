@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T23:42:19Z",
- "content_hash": "ba3fc022f26a7d07",
+ "generated_at": "2026-12-31T20:38:31Z",
+ "content_hash": "b2aa9509ba3c11a0",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -20390,46 +20390,6 @@
  ],
  "changelog": [
   {
-   "date": "2026-12-06",
-   "kind": "insight_new",
-   "title": "传闻 Chase 将推出介于 CSP 与 CSR 之间的 Sapphire Vista 中端卡（传闻）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/rumor-chase-to-launch-new-card-chase-sapphire-vista-mid-tier/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-12-07",
-   "kind": "insight_new",
-   "title": "Chase Sapphire 推荐奖励 2027-01-07 起不再适用于已持有 Sapphire 卡的人（已确认）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/chase-to-restrict-referrals-across-chase-sapphire-products/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-12-07",
-   "kind": "technique_update",
-   "title": "「经 Rakuten 申请 Citi Strata Premier 加赠 $170（2026-11 起）」：2026-12-07 起，经 Rakuten 申请 Citi Strata Premier 的加赠涨到 $200，为历史最高。",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/rakuten-100-bonus-for-citi-strata-premier-signup/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-12-07",
-   "kind": "technique_update",
-   "title": "「Citi Strata Elite 经 Rakuten 申请加赠 $300，并跨年 triple dip 福利」：Rakuten 对 Citi Strata Elite 的加赠降到 $200（原为 $300），作者称仅为其个人账户所见；跨年 triple stack 机会仍在。",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/best-posts-last-week-virgin-red-75k-offer-triple-stack-citi-strata-elite-year-end-checklist-more/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-12-07",
-   "kind": "technique_update",
-   "title": "「Amex Offers 酒店大额返现：Marriott $300 返 $150（11/30）、Hilton $200 送 2 万分（12/31）」：出现定向 Amex Offer：Marriott 消费满 $450 返 $200，属于另一档酒店大额返现。",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/best-posts-last-week-virgin-red-75k-offer-triple-stack-citi-strata-elite-year-end-checklist-more/",
-   "source_title": "Doctor of Credit"
-  },
-  {
    "date": "2026-12-07",
    "kind": "technique_update",
    "title": "「Amazon：Amex Offer 买 $150 送 1,200 MR ×3（12/5）+ 用 MR 付款 85 折（12/31）」：Amazon 用 Amex Membership Rewards 付款出现 50% 折扣（文章称最高优惠 $80），与原有 85 折的 MR 付款优惠并存。",
@@ -21028,6 +20988,46 @@
    "card_id": "chase_aeroplan",
    "source_url": "https://www.uscreditcardguide.com/chase-aeroplan/",
    "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "insight_new",
+   "title": "传闻 Chase Sapphire Preferred 年费涨到 $150 且福利不变（传闻）",
+   "card_id": "chase_sapphire_preferred",
+   "source_url": "https://www.doctorofcredit.com/new-credit-cards-for-2026-launched-announced-rumored/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "insight_new",
+   "title": "传闻 Citi Strata Premier 年费将涨到 $195（传闻）",
+   "card_id": "citi_strata_premier",
+   "source_url": "https://www.doctorofcredit.com/new-credit-cards-for-2026-launched-announced-rumored/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "insight_new",
+   "title": "BoA 与 Alaska Air 扩大合作，暗示新卡和卡面更新（很可能）",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/new-credit-cards-for-2026-launched-announced-rumored/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "insight_new",
+   "title": "传闻 Chase 将推出高端 Premium Aeroplan 卡（传闻）",
+   "card_id": "chase_aeroplan",
+   "source_url": "https://www.doctorofcredit.com/new-credit-cards-for-2026-launched-announced-rumored/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "insight_new",
+   "title": "传闻 Discover it 可能因 Capital One 收购而改版（传闻）",
+   "card_id": "discover_it",
+   "source_url": "https://www.doctorofcredit.com/new-credit-cards-for-2026-launched-announced-rumored/",
+   "source_title": "Doctor of Credit"
   }
  ],
  "insights": [
@@ -23025,6 +23025,132 @@
      "url": "https://www.uscreditcardguide.com/chase-aeroplan/",
      "title": "Chase Aeroplan (AC) 信用卡【2026.12 更新：60k+20k 开卡奖励；PYB 即将过期】",
      "accessed": "2026-12-30"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261231_1",
+   "kind": "valuation",
+   "title": "传闻 Chase Sapphire Preferred 年费涨到 $150 且福利不变",
+   "summary": "文章列出 Chase 可能将 Sapphire Preferred 年费涨到 $150 且不增加福利的传闻，作者认为除非同时加新福利，否则不太可能发生。",
+   "implication": "目前只是传闻，不必因此提前关卡或降级。若想在涨费前持有，可先按现在的年费和福利评估是否继续持有。",
+   "action": "info",
+   "cards": [
+    "chase_sapphire_preferred"
+   ],
+   "confidence": "rumor",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/new-credit-cards-for-2026-launched-announced-rumored/",
+     "title": "New Credit Cards For 2026 (Launched, Announced & Rumored)",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261231_2",
+   "kind": "card_refresh",
+   "title": "传闻 Citi Strata Premier 年费将涨到 $195",
+   "summary": "文章提到 Citi 调查过 Strata Premier 的改动，其中包括把年费涨到 $195，属于现有卡的改版而非新卡。",
+   "implication": "这是调查中的改动，尚未确认。若已持有该卡，可关注 Citi 的正式通知；若打算申请，可以不必因此急于申请。",
+   "action": "info",
+   "cards": [
+    "citi_strata_premier"
+   ],
+   "confidence": "rumor",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/new-credit-cards-for-2026-launched-announced-rumored/",
+     "title": "New Credit Cards For 2026 (Launched, Announced & Rumored)",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261231_3",
+   "kind": "issuer_behavior",
+   "title": "BoA 与 Alaska Air 扩大合作，暗示新卡和卡面更新",
+   "summary": "文章称 Bank of America 与 Alaska Air 宣布扩大合作关系，并暗示会有新卡和现有卡的更新。",
+   "implication": "Alaska 系列 BoA 卡可能会有新版本或改版，计划申请 Alaska 卡的人可以留意后续公告，再决定是否现在申请。",
+   "action": "wait",
+   "cards": [
+    "boa_alaska_atmos_ascent",
+    "boa_alaska_atmos_summit"
+   ],
+   "confidence": "likely",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/new-credit-cards-for-2026-launched-announced-rumored/",
+     "title": "New Credit Cards For 2026 (Launched, Announced & Rumored)",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261231_4",
+   "kind": "card_refresh",
+   "title": "传闻 Chase 将推出高端 Premium Aeroplan 卡",
+   "summary": "文章把 Chase Premium Aeroplan 卡列为传闻，与 Hyatt 高端卡传闻类似，但没有 Aeroplan 方面的官方确认。",
+   "implication": "目前仅为传闻，不值得为此改变申请计划。若将来真的推出，可以再对比它与现有 Aeroplan 卡的权益。",
+   "action": "info",
+   "cards": [
+    "chase_aeroplan"
+   ],
+   "confidence": "rumor",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/new-credit-cards-for-2026-launched-announced-rumored/",
+     "title": "New Credit Cards For 2026 (Launched, Announced & Rumored)",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20261231_5",
+   "kind": "card_refresh",
+   "title": "传闻 Discover it 可能因 Capital One 收购而改版",
+   "summary": "文章称 Discover it 不算新卡，但因 Capital One 收购，该卡有可能会做出改动。",
+   "implication": "这只是可能性，尚无具体改动。计划申请 Discover it 的人可以先按现在的条款申请，并留意收购后的通知。",
+   "action": "info",
+   "cards": [
+    "discover_it"
+   ],
+   "confidence": "rumor",
+   "expect_by": null,
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2026-12-31",
+   "updated": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.doctorofcredit.com/new-credit-cards-for-2026-launched-announced-rumored/",
+     "title": "New Credit Cards For 2026 (Launched, Announced & Rumored)",
+     "accessed": "2026-12-31"
     }
    ],
    "updated_by": "bot"
