@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T20:38:31Z",
- "content_hash": "b2aa9509ba3c11a0",
+ "generated_at": "2027-01-01T20:57:42Z",
+ "content_hash": "8bf1df8d4cc7b241",
  "cards": [
   {
    "id": "amex_blue_cash_everyday",
@@ -6158,7 +6158,8 @@
     "2026-09-10 改版：卡名改为 Air Canada Aeroplan Card，年费 $95 → $195，新增自动 25K 会籍、里程票 85 折、每年 $100 Air Canada 返现、加油 2x；超市/餐饮 3x、月消费奖励、UR 转点 10% 奖励 2026-12-31 后取消。老持卡人新福利当天生效",
     "老持卡人何时开始收 $195：View from the Wing 称 2026-12-01 及之后的续卡年费按新价，NerdWallet 称 2027 年周年日，待核实",
     "开卡奖励是两段式：前 3 个月消费 $4,000 得 75,000，开卡 12 个月内消费 $20,000 再得 40,000",
-    "常见的降级/转卡路径未见可靠数据点，待核实"
+    "常见的降级/转卡路径未见可靠数据点，待核实",
+    "2027-01-01 确认：Pay Yourself Back 旅行类别延期到 2027-12-31，兑换比例 1.25 c/点，每年上限 200k AC 里程（$2,500）（美国信用卡指南 2027-01-01，AI 自动整理，待核实）"
    ],
    "sources": [
     {
@@ -6185,6 +6186,11 @@
      "url": "https://thepointsguy.com/credit-cards/reviews/chase-aeroplan-world-elite-mastercard-review/",
      "title": "TPG：Chase Aeroplan World Elite Mastercard（卡组织）",
      "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.uscreditcardguide.com/chase-aeroplan-card-pay-yourself-back/",
+     "title": "Chase Aeroplan 信用卡 Pay Yourself Back (PYB) 简介【2027.1 更新：PYB 旅行类别继续，依然是 1.25 c/p】",
+     "accessed": "2027-01-01"
     }
    ],
    "last_verified": "2026-11-08"
@@ -9350,7 +9356,8 @@
     "2026-01-01 起 The Edit 报销由每半年 $250 改为每自然年 $500（每笔最多 $250）",
     "2026-10-01 起 DoorDash 每月优惠由 $5 餐厅券 + 2×$10 非餐厅券，改为 $15 任意订单券 + 2×$10 非餐厅券（每月共 $35）",
     "Exclusive Tables（OpenTable）计划条款写明有效期至 2030-06-30",
-    "来源冲突：美国信用卡指南仍写 DoorDash 每月 $25 共 $300（正文旧数据），其 2026.9 更新段落和 Chase 官网均为每月 $35，本文件以官网为准"
+    "来源冲突：美国信用卡指南仍写 DoorDash 每月 $25 共 $300（正文旧数据），其 2026.9 更新段落和 Chase 官网均为每月 $35，本文件以官网为准",
+    "2027 年第一季度起，Pay Yourself Back 兑换比例主要降为每点 1.10 美分（餐饮、超市、加油、水电、健身房、顶级品牌度假屋）；年费消费仍为 1.25 美分，慈善类为 1.5 美分。（Doctor of Credit 2027-01-01，AI 自动整理，待核实）"
    ],
    "sources": [
     {
@@ -9372,6 +9379,11 @@
      "url": "https://www.doctorofcredit.com/year-end-credit-card-checklist-for-2025-travel-credits-spend-reset-application-strategy-more/",
      "title": "DoC：年底信用卡福利检查清单（各报销的重置周期）",
      "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.doctorofcredit.com/chase-sapphire-reserve-1-10-pay-yourself-back-categories-grocery-dining-gas-more-q1-2027/",
+     "title": "Chase Sapphire Reserve 1.10% Pay Yourself Back Categories: Grocery, Dining, Gas & More (Q1 2027)",
+     "accessed": "2027-01-01"
     }
    ],
    "last_verified": "2026-11-08"
@@ -18839,7 +18851,7 @@
    "id": "bilt_rent_flexible_cash_deadline",
    "title": "Bilt 付房租：12/31 前决定是否保留 4% Bilt Cash 模式；Bilt→Hyatt 1:1 只到年底",
    "category": "bill_pay",
-   "description": "Bilt 2.0（Blue/Obsidian/Palladium）付房租/房贷无手续费，两种模式：① Housing-Only：按当期非房租消费占房租的比例，房租最高 1.25x；② Flexible Bilt Cash：日常消费返 4% Bilt Cash，房租本身不给分，可用 $3 Bilt Cash 换 100 点（上限=房租金额）。2026-10-27 Bilt 宣布：2027 起新卡只有 Housing-Only；老卡人想保留 Flexible 要在 2026-12-31 前在 App「Manage card > Bonus rewards > Moving to > Flexible Bilt Cash」手动选（DoC；另有说法是到卡周年日前一天，按早的做）。2027 起切到 Housing 就不能再切回。Bilt Cash 现在获得后滚动 12 个月有效。另：Bilt 转 Hyatt 2027-01-01 起从 1:1 变 4:3，有明确 Hyatt 计划的点数年底前转。\n（12/3 更新：Bilt Cash 不再于 12/31 过期，改为滚动一年有效；但 12/31 前仍需手动选择是否保留旧版 Flexible Bilt Cash 选项）\n（12/18 更新：2027-01-01 起新开的 Bilt Blue、Obsidian、Palladium 取消日常消费攒 4% Bilt Cash，付房租只剩无手续费的选项一；2026 年开的老卡 anniversary 前可选择攒点方式为 Flexible Bilt Cash 并在 Bilt App 主动 opt out 新版福利以保留 4%，留旧版后可反悔换新版，但换新版后不可回退。）",
+   "description": "Bilt 2.0（Blue/Obsidian/Palladium）付房租/房贷无手续费，两种模式：① Housing-Only：按当期非房租消费占房租的比例，房租最高 1.25x；② Flexible Bilt Cash：日常消费返 4% Bilt Cash，房租本身不给分，可用 $3 Bilt Cash 换 100 点（上限=房租金额）。2026-10-27 Bilt 宣布：2027 起新卡只有 Housing-Only；老卡人想保留 Flexible 要在 2026-12-31 前在 App「Manage card > Bonus rewards > Moving to > Flexible Bilt Cash」手动选（DoC；另有说法是到卡周年日前一天，按早的做）。2027 起切到 Housing 就不能再切回。Bilt Cash 现在获得后滚动 12 个月有效。另：Bilt 转 Hyatt 2027-01-01 起从 1:1 变 4:3，有明确 Hyatt 计划的点数年底前转。\n（12/3 更新：Bilt Cash 不再于 12/31 过期，改为滚动一年有效；但 12/31 前仍需手动选择是否保留旧版 Flexible Bilt Cash 选项）\n（12/18 更新：2027-01-01 起新开的 Bilt Blue、Obsidian、Palladium 取消日常消费攒 4% Bilt Cash，付房租只剩无手续费的选项一；2026 年开的老卡 anniversary 前可选择攒点方式为 Flexible Bilt Cash 并在 Bilt App 主动 opt out 新版福利以保留 4%，留旧版后可反悔换新版，但换新版后不可回退。）\n（1/1 更新：2027-01-01 起 Bilt 转 Hyatt 比例已从 1:1 降为 4:3，原文的 1:1 只保留到 2026 年底。）",
    "cost_percent": 0,
    "status": "working",
    "risk": "low",
@@ -18879,9 +18891,14 @@
      "url": "https://www.uscreditcardguide.com/bilt-xinyongka-2027-nianfuligaidong/",
      "title": "Bilt 信用卡 2027 年福利改动",
      "accessed": "2026-12-18"
+    },
+    {
+     "url": "https://www.uscreditcardguide.com/bilt-points/",
+     "title": "Bilt Points 简介：能转点给Hyatt/AS/JL/UA等的点数系统【2027.1 更新：转Hyatt比例降低到 4:3 了】",
+     "accessed": "2027-01-01"
     }
    ],
-   "last_verified": "2026-12-18",
+   "last_verified": "2027-01-01",
    "updated_by": "bot"
   },
   {
@@ -20386,121 +20403,35 @@
    ],
    "last_verified": "2026-12-29",
    "updated_by": "bot"
+  },
+  {
+   "id": "auto_20270101_1",
+   "title": "Chase Aeroplan PYB 旅行类别：AC 里程按 1.25c 报销旅行消费（2027 年）",
+   "category": "credit_usage",
+   "description": "登录 Chase 网银，进入 Aeroplan 卡的里程余额页，选择 Use Aeroplan points with Pay Yourself Back，可报销最近 90 天内的旅行类消费，可全额也可部分报销。旅行类别包括机票、酒店、租车、Uber，甚至停车费和过路费。门槛是只能用符合条款来源的里程：Aeroplan 飞行赚取、Aeroplan 卡赚取（含开卡奖励）和 Chase UR 转入的里程；Amex MR、Capital One、Bilt、万豪等转入的 AC 里程不能用于 PYB。适合手里有符合来源的 AC 里程、用不掉的人，作为保底价值的兑换方式。",
+   "cost_percent": null,
+   "status": "working",
+   "risk": "medium",
+   "risk_notes": "文章提醒：用非合格来源（如 Amex MR、Capital One 转入）的 AC 里程做 PYB 即使系统允许，也可能被 AC 封号或被 Chase 关全家；曾有人兑现万美元以上规模的转入里程被关卡。报销上限为每年 200k AC 里程，超出无法兑换，且 2027 年底后能否继续未知。",
+   "applicable_cards": [
+    "chase_aeroplan"
+   ],
+   "requires_business": false,
+   "tags": [],
+   "first_seen": "2027-01-01",
+   "expires": "2027-12-31",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/chase-aeroplan-card-pay-yourself-back/",
+     "title": "Chase Aeroplan 信用卡 Pay Yourself Back (PYB) 简介【2027.1 更新：PYB 旅行类别继续，依然是 1.25 c/p】",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "last_verified": "2027-01-01",
+   "updated_by": "bot"
   }
  ],
  "changelog": [
-  {
-   "date": "2026-12-07",
-   "kind": "technique_update",
-   "title": "「Amazon：Amex Offer 买 $150 送 1,200 MR ×3（12/5）+ 用 MR 付款 85 折（12/31）」：Amazon 用 Amex Membership Rewards 付款出现 50% 折扣（文章称最高优惠 $80），与原有 85 折的 MR 付款优惠并存。",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/best-posts-last-week-virgin-red-75k-offer-triple-stack-citi-strata-elite-year-end-checklist-more/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-12-07",
-   "kind": "technique_update",
-   "title": "「Chase 每月小额：DoorDash $10、Instacart $10、打车 $5」：Chase 每月 $15 餐饮报销可选 DoorDash 配送，再用 DoorDash Double Dash 凑够 $60 起送门槛，同时还能用 $10 杂货报销（论坛用户描述，未经官方确认）。",
-   "card_id": null,
-   "source_url": "https://www.uscardforum.com/t/topic/552071",
-   "source_title": "美卡论坛"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "technique_new",
-   "title": "Delta 系列 NLL 定向链接：以前拿过奖励也能再 churn",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/amex-delta-xiliexinyongka-churnable-targeted-offermeiyouyibeiziyicixianzhi/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "technique_new",
-   "title": "Amex Offer：Delta 直订航班满 $2,000 返 $250（定向，到 12/31）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/amex-offer-delta-airlines-via-amex-travel-spend-2000-receive-250-statement-credit/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "technique_new",
-   "title": "Chase Ink / CSR for Business 推荐 40k UR，2026-12-31 前有效",
-   "card_id": null,
-   "source_url": "https://www.uscreditcardguide.com/refer-a-friend/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "card_note",
-   "title": "Wyndham Rewards Earner Premier Card：2026-06-17 首发，年费 $395，位于 Earner Plus 之上",
-   "card_id": "barclays_wyndham_earner_premier",
-   "source_url": "https://www.uscreditcardguide.com/recently-released-new-credit-cards/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-12-09",
-   "kind": "insight_new",
-   "title": "Rewards Network 餐饮返利计划 2027 年起取消 VIP 高返利档，改按活跃度计算（已确认）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/changes-to-rewards-network-dining-programs/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-12-09",
-   "kind": "insight_new",
-   "title": "Rewards Network 餐饮联动计划 2027 年起取消 VIP 餐饮资格，基础回馈改为按活跃度计算（已确认）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/rewards-network-dining-card-link-program-including-airlines-announce-negative-changes/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-12-09",
-   "kind": "insight_new",
-   "title": "Citi Custom Cash 已于 2026 年 5 月绝版（已确认）",
-   "card_id": "citi_custom_cash",
-   "source_url": "https://www.uscreditcardguide.com/recently-discontinued-credit-cards/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-12-11",
-   "kind": "insight_new",
-   "title": "Bilt 新增汉莎 Miles & More 为 1:1 转点伙伴（已确认）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/bilt-adds-lufthansa-as-11-transfer-partner/",
-   "source_title": "Doctor of Credit"
-  },
-  {
-   "date": "2026-12-11",
-   "kind": "card_note",
-   "title": "United Quest Card：Instacart 福利（每月 $10 Instacart Credit 加 $5 福利，合计 $180）将于 2027 年底结束",
-   "card_id": "chase_united_quest",
-   "source_url": "https://www.uscreditcardguide.com/chase-ua-quest-xinyongkaxiangxifenxi/",
-   "source_title": "美国信用卡指南"
-  },
-  {
-   "date": "2026-12-11",
-   "kind": "technique_update",
-   "title": "「Delta 卡：Delta Stays 年度报销 + 每月 $10 网约车」：Delta Stays 报销按扣款（charge）日期归属年份，不看入住/退房日期：12/31 前订并扣款算当年额度，跨年入住不影响；想用下一年额度需 1/1 之后再订。",
-   "card_id": null,
-   "source_url": "https://www.uscardforum.com/t/topic/552862",
-   "source_title": "美卡论坛"
-  },
-  {
-   "date": "2026-12-11",
-   "kind": "insight_new",
-   "title": "Delta Gold、Platinum 的高 offer 是定向的，先看自己 app 里有没有（很可能）",
-   "card_id": null,
-   "source_url": "https://www.doctorofcredit.com/best-current-credit-card-sign-bonuses/",
-   "source_title": "AI 每周回顾"
-  },
-  {
-   "date": "2026-12-11",
-   "kind": "insight_new",
-   "title": "Capital One Venture 的 75,000 offer 截止日是 2026-12-07，已过（很可能）",
-   "card_id": "capital_one_venture",
-   "source_url": "https://www.doctorofcredit.com/capital-one-adds-terms-combining-venture-venture-x-cards-signup-bonus-48-month-eligibility",
-   "source_title": "AI 每周回顾"
-  },
   {
    "date": "2026-12-11",
    "kind": "insight_new",
@@ -21028,6 +20959,118 @@
    "card_id": "discover_it",
    "source_url": "https://www.doctorofcredit.com/new-credit-cards-for-2026-launched-announced-rumored/",
    "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "card_note",
+   "title": "Chase Sapphire Reserve：2027 年第一季度起，Pay Yourself Back 兑换比例主要降为每点 1.10 美分（餐饮、超市、加油、水电、健身房、顶级品牌度假屋）；年费消费仍为 1.25 美分，慈善类为 1.5 美分。",
+   "card_id": "chase_sapphire_reserve",
+   "source_url": "https://www.doctorofcredit.com/chase-sapphire-reserve-1-10-pay-yourself-back-categories-grocery-dining-gas-more-q1-2027/",
+   "source_title": "Doctor of Credit"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "card_note",
+   "title": "Air Canada Aeroplan Card：2027-01-01 确认：Pay Yourself Back 旅行类别延期到 2027-12-31，兑换比例 1.25 c/点，每年上限 200k AC 里程（$2,500）",
+   "card_id": "chase_aeroplan",
+   "source_url": "https://www.uscreditcardguide.com/chase-aeroplan-card-pay-yourself-back/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "technique_new",
+   "title": "Chase Aeroplan PYB 旅行类别：AC 里程按 1.25c 报销旅行消费（2027 年）",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/chase-aeroplan-card-pay-yourself-back/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "technique_update",
+   "title": "「Bilt 付房租：12/31 前决定是否保留 4% Bilt Cash 模式；Bilt→Hyatt 1:1 只到年底」：2027-01-01 起 Bilt 转 Hyatt 比例已从 1:1 降为 4:3，原文的 1:1 只保留到 2026 年底。",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/bilt-points/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "insight_new",
+   "title": "Bilt App 绑定他卡付房租不再保证获得 Bilt 点数（2027-01-15 起）（已确认）",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/bilt-points/",
+   "source_title": "美国信用卡指南"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "insight_update",
+   "title": "「Chase Aeroplan 2026-12-31 后取消 UR 转 AC 10% bonus 和每月 500 点消费奖励」不再适用：2026-12-31 已过，UR 转 AC 10% bonus 和每月 500 点消费奖励已按计划取消，「尽快申」的时间窗口已不存在。",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/chase-aeroplan/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "insight_update",
+   "title": "「2027 起 Bilt 卡升降级将失去 4% Bilt Cash 选项」不再适用：2026-12-31 已过，升降级保留 Bilt Cash 选项的窗口已关闭。",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "insight_update",
+   "title": "「Bilt 2027 改版，老卡人 2026-12-31 前要在 app 里选择」不再适用：2026-12-31 的选择期限已过，Bilt 转 Hyatt 已于 2027-01-01 起降为 4:3，这条提醒已发生。",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "insight_update",
+   "title": "「2027 年起新开 Bilt Blue、Obsidian、Palladium 不再有 4% Bilt Cash 攒点」不再适用：2027-01-01 已到，新开 Bilt 三张卡已取消 4% Bilt Cash，「年底前申」的窗口已过。",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/bilt-xinyongka-2027-nianfuligaidong/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "insight_update",
+   "title": "「Chase Aeroplan 的 PYB 1.25c 兑换比例只到 2026-12-31，能否延期未定」不再适用：2027-01-01 已确认 Aeroplan 卡 PYB 旅行类别延期到 2027-12-31，比例 1.25 c/点，不再是未定。",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/chase-aeroplan/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "insight_update",
+   "title": "「Aeroplan 卡 PYB 1.25c 兑换比例历来延期，但确认时间很晚」不再适用：2027-01-01 已确认延期到 2027-12-31，「是否延期未定」不再适用。",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/chase-aeroplan/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "insight_update",
+   "title": "「Aeroplan 卡 Pay Yourself Back 2027 年起的兑换比例未定」不再适用：2027 年 PYB 比例已确认延期，1.25 c/点，不再未定。",
+   "card_id": null,
+   "source_url": "https://www.doctorofcredit.com/chase-aeroplan-card-refresh-115000-points-bonus-195-annual-fee-keeps-pyb-adds-air-canada-benefits/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "insight_update",
+   "title": "「Citi Costco 75 美元返现是史高，2027-01-05 截止」不再适用：距截止日 2027-01-05 仅剩几天，已无规划空间，只是临近提醒。",
+   "card_id": null,
+   "source_url": "https://www.uscreditcardguide.com/citi-costco/",
+   "source_title": "AI 每周回顾"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "insight_update",
+   "title": "「Chase Aeroplan 福利 2026-12-31 后取消，续费前评估是否留卡」有更新",
+   "card_id": null,
+   "source_url": "https://thepointsguy.com/credit-cards/reviews/chase-aeroplan-world-elite-mastercard-review/",
+   "source_title": "AI 每周回顾"
   }
  ],
  "insights": [
@@ -21268,10 +21311,10 @@
    ],
    "confidence": "likely",
    "expect_by": "2026-12-31",
-   "status": "open",
-   "resolved_reason": null,
+   "status": "resolved",
+   "resolved_reason": "2026-12-31 的选择期限已过，Bilt 转 Hyatt 已于 2027-01-01 起降为 4:3，这条提醒已发生。",
    "first_seen": "2026-11-12",
-   "updated": "2026-11-12",
+   "updated": "2027-01-01",
    "sources": [
     {
      "url": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/",
@@ -22473,10 +22516,10 @@
    ],
    "confidence": "confirmed",
    "expect_by": "2027-01-01",
-   "status": "open",
-   "resolved_reason": null,
+   "status": "resolved",
+   "resolved_reason": "2027-01-01 已到，新开 Bilt 三张卡已取消 4% Bilt Cash，「年底前申」的窗口已过。",
    "first_seen": "2026-12-18",
-   "updated": "2026-12-18",
+   "updated": "2027-01-01",
    "sources": [
     {
      "url": "https://www.uscreditcardguide.com/bilt-xinyongka-2027-nianfuligaidong/",
@@ -22577,10 +22620,10 @@
    ],
    "confidence": "confirmed",
    "expect_by": "2027-01-05",
-   "status": "open",
-   "resolved_reason": null,
+   "status": "resolved",
+   "resolved_reason": "距截止日 2027-01-05 仅剩几天，已无规划空间，只是临近提醒。",
    "first_seen": "2026-12-18",
-   "updated": "2026-12-18",
+   "updated": "2027-01-01",
    "sources": [
     {
      "url": "https://www.uscreditcardguide.com/citi-costco/",
@@ -22594,8 +22637,8 @@
    "id": "ins_20261218_6",
    "kind": "rule_change",
    "title": "Chase Aeroplan 福利 2026-12-31 后取消，续费前评估是否留卡",
-   "summary": "Aeroplan 卡 2026-09-10 改版，年费 $95 升到 $195，超市/餐饮 3x、月消费奖励、UR 转点 10% 奖励 2026-12-31 后取消。老卡人何时开始收 $195 有两种说法：2026-12-01 起的续费，或 2027 年周年日。目前公开 offer 是 75,000 加航 Aeroplan。",
-   "implication": "老卡持有人在下次续费前看账单上的年费是多少；如果主要靠超市/餐饮 3x，2026-12-31 后价值会下降，续费前要比较新福利和 $195 是否划算。新申请人需要把 $195 年费计入成本。",
+   "summary": "Aeroplan 卡 2026-09-10 改版，年费从 $95 升到 $195；超市/餐饮 3x、月消费奖励、UR 转点 10% 奖励已于 2026-12-31 取消。2027-01-01 确认 Pay Yourself Back 旅行类别延期到 2027-12-31，比例 1.25 c/点。老卡人何时开始收 $195 有两种说法：2026-12-01 起的续费，或 2027 年周年日。",
+   "implication": "旅行类 PYB 保留，但 3x 和月奖励已没了；续费账单出来前先核实年费，再决定留、降还是关。",
    "action": "hold",
    "cards": [
     "chase_aeroplan"
@@ -22605,7 +22648,7 @@
    "status": "open",
    "resolved_reason": null,
    "first_seen": "2026-12-18",
-   "updated": "2026-12-18",
+   "updated": "2027-01-01",
    "sources": [
     {
      "url": "https://media.chase.com/news/the-chase-air-canada-aeroplan-credit-card-refresh",
@@ -22621,6 +22664,11 @@
      "url": "https://www.uscreditcardguide.com/chase-aeroplan/",
      "title": "Air Canada Aeroplan Card",
      "accessed": "2026-11-08"
+    },
+    {
+     "url": "https://www.uscreditcardguide.com/chase-aeroplan-card-pay-yourself-back/",
+     "title": "Chase Aeroplan 信用卡 Pay Yourself Back (PYB) 简介【2027.1 更新：PYB 旅行类别继续，依然是 1.25 c/p】",
+     "accessed": "2027-01-01"
     }
    ],
    "updated_by": "bot"
@@ -22741,10 +22789,10 @@
    ],
    "confidence": "confirmed",
    "expect_by": "2026-12-31",
-   "status": "open",
-   "resolved_reason": null,
+   "status": "resolved",
+   "resolved_reason": "2027 年 PYB 比例已确认延期，1.25 c/点，不再未定。",
    "first_seen": "2026-12-24",
-   "updated": "2026-12-24",
+   "updated": "2027-01-01",
    "sources": [
     {
      "url": "https://www.doctorofcredit.com/chase-aeroplan-card-refresh-115000-points-bonus-195-annual-fee-keeps-pyb-adds-air-canada-benefits/",
@@ -22862,10 +22910,10 @@
    ],
    "confidence": "confirmed",
    "expect_by": "2026-12-31",
-   "status": "open",
-   "resolved_reason": null,
+   "status": "resolved",
+   "resolved_reason": "2026-12-31 已过，UR 转 AC 10% bonus 和每月 500 点消费奖励已按计划取消，「尽快申」的时间窗口已不存在。",
    "first_seen": "2026-12-27",
-   "updated": "2026-12-27",
+   "updated": "2027-01-01",
    "sources": [
     {
      "url": "https://www.uscreditcardguide.com/chase-aeroplan/",
@@ -22887,10 +22935,10 @@
    ],
    "confidence": "likely",
    "expect_by": "2027-01-01",
-   "status": "open",
-   "resolved_reason": null,
+   "status": "resolved",
+   "resolved_reason": "2027-01-01 已确认 Aeroplan 卡 PYB 旅行类别延期到 2027-12-31，比例 1.25 c/点，不再是未定。",
    "first_seen": "2026-12-27",
-   "updated": "2026-12-27",
+   "updated": "2027-01-01",
    "sources": [
     {
      "url": "https://www.uscreditcardguide.com/chase-aeroplan/",
@@ -22914,10 +22962,10 @@
    ],
    "confidence": "confirmed",
    "expect_by": "2026-12-31",
-   "status": "open",
-   "resolved_reason": null,
+   "status": "resolved",
+   "resolved_reason": "2026-12-31 已过，升降级保留 Bilt Cash 选项的窗口已关闭。",
    "first_seen": "2026-12-28",
-   "updated": "2026-12-28",
+   "updated": "2027-01-01",
    "sources": [
     {
      "url": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/",
@@ -23016,10 +23064,10 @@
    ],
    "confidence": "likely",
    "expect_by": "2027-01-01",
-   "status": "open",
-   "resolved_reason": null,
+   "status": "resolved",
+   "resolved_reason": "2027-01-01 已确认延期到 2027-12-31，「是否延期未定」不再适用。",
    "first_seen": "2026-12-30",
-   "updated": "2026-12-30",
+   "updated": "2027-01-01",
    "sources": [
     {
      "url": "https://www.uscreditcardguide.com/chase-aeroplan/",
@@ -23151,6 +23199,29 @@
      "url": "https://www.doctorofcredit.com/new-credit-cards-for-2026-launched-announced-rumored/",
      "title": "New Credit Cards For 2026 (Launched, Announced & Rumored)",
      "accessed": "2026-12-31"
+    }
+   ],
+   "updated_by": "bot"
+  },
+  {
+   "id": "ins_20270101_1",
+   "kind": "rule_change",
+   "title": "Bilt App 绑定他卡付房租不再保证获得 Bilt 点数（2027-01-15 起）",
+   "summary": "文章说，用 Bilt Rewards App 绑定其他信用卡付房租，从 2027 年 1 月 15 日起不再保证获得 Bilt 点数。",
+   "implication": "如果打算靠他卡付房租攒 Bilt 点数，要在 1 月 15 日前完成，之后不能再依赖这条路径，最好改用 Bilt 卡付房租。",
+   "action": "info",
+   "cards": [],
+   "confidence": "confirmed",
+   "expect_by": "2027-01-15",
+   "status": "open",
+   "resolved_reason": null,
+   "first_seen": "2027-01-01",
+   "updated": "2027-01-01",
+   "sources": [
+    {
+     "url": "https://www.uscreditcardguide.com/bilt-points/",
+     "title": "Bilt Points 简介：能转点给Hyatt/AS/JL/UA等的点数系统【2027.1 更新：转Hyatt比例降低到 4:3 了】",
+     "accessed": "2027-01-01"
     }
    ],
    "updated_by": "bot"
